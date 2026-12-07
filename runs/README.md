@@ -27,7 +27,7 @@ Gemini 4 Argon was only run on the 5 tasks that were in OriginBench 1.0.
 
 ## Files
 
-192 of the 195 runs have logs. The 3 without logs are GPT-6.1 on toml11 (see "Not included" below).
+All 195 runs have logs. For GPT-6.1 on 5 tasks the logs come from runs made on this machine rather than the scored runs (see "Notes on GPT-6.1 logs" below).
 
 - `results.csv`: one row per run, with reward, solved, wall time, shell calls, token counts, cost in USD (list price, where known) and the path to its logs.
 - `summary.csv`: mean reward, best reward and solved count per task and model.
@@ -43,10 +43,12 @@ Gemini 4 Argon was only run on the 5 tasks that were in OriginBench 1.0.
 
 Large files are gzipped. The agent's working copy of the repo and its build output are left out. Home-directory paths have been replaced with `/home/user`.
 
-## Not included
+## Notes on GPT-6.1 logs
 
-- The scored GPT-6.1 runs on comrak, fmt, pugixml, tml and toml11 were made on another machine, and their logs are not here.
+- The scored GPT-6.1 runs on comrak, fmt, pugixml, tml and toml11 were made on another machine, and their logs are not here. The rewards in `results.csv` are those scored runs; the logs come from GPT-6.1 runs on this machine.
   - For **pugixml, tml and fmt**, `<task>/gpt-6.1/` holds the 3 GPT-6.1 runs made on this machine instead. pugixml scored exactly the same (0.95, 0.90, 0.95). tml scored 0.98, 0.98, 0.93 against 0.98, 0.97, 0.98 scored. fmt scored 0.90, 0.90, 0.87 against 0.84, 0.80, 0.84 scored. The `logs_note` column in `results.csv` says this on each row.
   - For **comrak**, `comrak-v059-release/gpt-6.1/` holds 3 GPT-6.1 reruns made on this machine on 2026-12-07 (same model, medium effort). They scored 0.73, 0.73, 0.72 against 0.74, 0.75, 0.77 scored.
-  - For **toml11** there are no GPT-6.1 logs yet. A rerun is in progress. Its `logs` column is empty.
+  - For **toml11**, `toml11-v440-release/gpt-6.1/` holds 3 GPT-6.1 reruns made on this machine on 2026-12-07 (same model, medium effort). They scored 0.76, 0.76, 0.78 against 0.76, 0.75, 0.76 scored.
+
+## Other gaps
 - Muse Wonder and Muse Spark have no cost figure. GPT-6.1 on those 5 tasks has no token or time figures.

@@ -785,9 +785,10 @@
   "run": 1,
   "reward": 0.7613,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only for now: GPT-6.1 rerun on this machine in progress; the scored run was made on another machine"
+  "trial": "toml11-v440-release__uF4zw67",
+  "logs": "toml11-v440-release/gpt-6.1/run-1",
+  "note": "logs are from a GPT-6.1 rerun on 2026-12-07 (same model, medium effort) that scored 0.7613; the reward in results.csv is from the original scored run on the other machine",
+  "logs_reward": 0.7613
  },
  {
   "model": "GPT-6.1",
@@ -795,9 +796,10 @@
   "run": 2,
   "reward": 0.7527,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only for now: GPT-6.1 rerun on this machine in progress; the scored run was made on another machine"
+  "trial": "toml11-v440-release__gaxWDQG",
+  "logs": "toml11-v440-release/gpt-6.1/run-2",
+  "note": "logs are from a GPT-6.1 rerun on 2026-12-07 (same model, medium effort) that scored 0.7613; the reward in results.csv is from the original scored run on the other machine",
+  "logs_reward": 0.7613
  },
  {
   "model": "GPT-6.1",
@@ -805,9 +807,10 @@
   "run": 3,
   "reward": 0.7613,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only for now: GPT-6.1 rerun on this machine in progress; the scored run was made on another machine"
+  "trial": "toml11-v440-release__JUfNBjD",
+  "logs": "toml11-v440-release/gpt-6.1/run-3",
+  "note": "logs are from a GPT-6.1 rerun on 2026-12-07 (same model, medium effort) that scored 0.7752; the reward in results.csv is from the original scored run on the other machine",
+  "logs_reward": 0.7752
  },
  {
   "model": "GPT-6.1",
