@@ -1,0 +1,18 @@
+{
+    "task": {
+        "path": "tasks/tml-v1332-release"
+    },
+    "trial_name": "tml-v1332-release__SMN2pxh",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/gpt61-tml-v1332-release",
+    "agent": {
+        "name": "gpt_agent:Gpt61Agent",
+        "model_name": "gpt-6.1-sol",
+        "kwargs": {
+            "effort": "medium"
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "e614f229-3bbd-453b-a9bb-5439fbee785a"
+}

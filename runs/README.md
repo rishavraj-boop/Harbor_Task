@@ -27,6 +27,9 @@ Gemini 4 Argon was only run on the 5 tasks that were in OriginBench 1.0.
 
 ## Files
 
+189 of the 195 runs have logs. The 6 without logs are GPT-6.1 on comrak and toml11 (see "Not included" below).
+
+
 - `results.csv`: one row per run, with reward, solved, wall time, shell calls, token counts, cost in USD (list price, where known) and the path to its logs.
 - `summary.csv`: mean reward, best reward and solved count per task and model.
 - `manifest.json`: maps each run to the Harbor trial it came from.
@@ -43,5 +46,7 @@ Large files are gzipped. The agent's working copy of the repo and its build outp
 
 ## Not included
 
-- The 10 GPT-6.1 runs on comrak, fmt, pugixml, tml and toml11 were made on another machine. Their rewards are in `results.csv`, but their logs are not here (the `logs` column is empty).
+- The scored GPT-6.1 runs on comrak, fmt, pugixml, tml and toml11 were made on another machine, and their logs are not here.
+  - For **pugixml, tml and fmt**, `<task>/gpt-6.1/` holds the 3 GPT-6.1 runs made on this machine instead. pugixml scored exactly the same (0.95, 0.90, 0.95). tml scored 0.98, 0.98, 0.93 against 0.98, 0.97, 0.98 scored. fmt scored 0.90, 0.90, 0.87 against 0.84, 0.80, 0.84 scored. The `logs_note` column in `results.csv` says this on each row.
+  - For **comrak and toml11** there are no GPT-6.1 logs. The local comrak runs failed before starting (network outage), and toml11 was never run here. Their `logs` column is empty.
 - Muse Wonder and Muse Spark have no cost figure. GPT-6.1 on those 5 tasks has no token or time figures.

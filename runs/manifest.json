@@ -547,7 +547,7 @@
   "solved": 0,
   "trial": null,
   "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "note": "reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine"
  },
  {
   "model": "GPT-6.1",
@@ -557,7 +557,7 @@
   "solved": 0,
   "trial": null,
   "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "note": "reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine"
  },
  {
   "model": "GPT-6.1",
@@ -567,7 +567,7 @@
   "solved": 0,
   "trial": null,
   "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "note": "reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine"
  },
  {
   "model": "GPT-6.1",
@@ -575,9 +575,10 @@
   "run": 1,
   "reward": 0.8393,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "trial": "fmt-v1220-release__qGbgJuv",
+  "logs": "fmt-v1220-release/gpt-6.1/run-1",
+  "note": "logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine (logged run scored 0.9018)",
+  "logs_reward": 0.9018
  },
  {
   "model": "GPT-6.1",
@@ -585,9 +586,10 @@
   "run": 2,
   "reward": 0.8036,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "trial": "fmt-v1220-release__t7h9Zuv",
+  "logs": "fmt-v1220-release/gpt-6.1/run-2",
+  "note": "logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine (logged run scored 0.9018)",
+  "logs_reward": 0.9018
  },
  {
   "model": "GPT-6.1",
@@ -595,9 +597,10 @@
   "run": 3,
   "reward": 0.8393,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "trial": "fmt-v1220-release__tKkzKR9",
+  "logs": "fmt-v1220-release/gpt-6.1/run-3",
+  "note": "logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine (logged run scored 0.8661)",
+  "logs_reward": 0.8661
  },
  {
   "model": "GPT-6.1",
@@ -713,9 +716,10 @@
   "run": 1,
   "reward": 0.95,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "trial": "pugixml-v116-release__QJiQvec",
+  "logs": "pugixml-v116-release/gpt-6.1/run-1",
+  "note": "logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine",
+  "logs_reward": 0.95
  },
  {
   "model": "GPT-6.1",
@@ -723,9 +727,10 @@
   "run": 2,
   "reward": 0.9,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "trial": "pugixml-v116-release__GtSJ3QY",
+  "logs": "pugixml-v116-release/gpt-6.1/run-2",
+  "note": "logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine",
+  "logs_reward": 0.9
  },
  {
   "model": "GPT-6.1",
@@ -733,9 +738,10 @@
   "run": 3,
   "reward": 0.95,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "trial": "pugixml-v116-release__yuVB2jD",
+  "logs": "pugixml-v116-release/gpt-6.1/run-3",
+  "note": "logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine",
+  "logs_reward": 0.95
  },
  {
   "model": "GPT-6.1",
@@ -743,9 +749,10 @@
   "run": 1,
   "reward": 0.9806,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "trial": "tml-v1332-release__aagUr5f",
+  "logs": "tml-v1332-release/gpt-6.1/run-1",
+  "note": "logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine",
+  "logs_reward": 0.9806
  },
  {
   "model": "GPT-6.1",
@@ -753,9 +760,10 @@
   "run": 2,
   "reward": 0.9742,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "trial": "tml-v1332-release__MTU7MzF",
+  "logs": "tml-v1332-release/gpt-6.1/run-2",
+  "note": "logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine (logged run scored 0.9806)",
+  "logs_reward": 0.9806
  },
  {
   "model": "GPT-6.1",
@@ -763,9 +771,10 @@
   "run": 3,
   "reward": 0.9806,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "trial": "tml-v1332-release__SMN2pxh",
+  "logs": "tml-v1332-release/gpt-6.1/run-3",
+  "note": "logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine (logged run scored 0.9342)",
+  "logs_reward": 0.9342
  },
  {
   "model": "GPT-6.1",
@@ -775,7 +784,7 @@
   "solved": 0,
   "trial": null,
   "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "note": "reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine"
  },
  {
   "model": "GPT-6.1",
@@ -785,7 +794,7 @@
   "solved": 0,
   "trial": null,
   "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "note": "reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine"
  },
  {
   "model": "GPT-6.1",
@@ -795,7 +804,7 @@
   "solved": 0,
   "trial": null,
   "logs": null,
-  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+  "note": "reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine"
  },
  {
   "model": "GPT-6.1",
