@@ -1,0 +1,19 @@
+{
+    "task": {
+        "path": "tasks/ocamlformat-v029-release"
+    },
+    "trial_name": "ocamlformat-v029-release__YohgVqW",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-agy-ocamlformat-v029-release",
+    "agent_timeout_multiplier": 4.0,
+    "agent": {
+        "name": "agy_agent:AgyAgent",
+        "kwargs": {
+            "effort": "medium",
+            "timeout_sec": 3600
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "55e1b488-8c8a-427e-adbe-25e52b750335"
+}

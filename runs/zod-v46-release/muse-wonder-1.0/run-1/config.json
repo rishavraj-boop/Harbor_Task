@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "tasks/zod-v46-release"
+    },
+    "trial_name": "zod-v46-release__kUSRXD3",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-wonder-zod-v46-release",
+    "agent": {
+        "name": "muse_agent:MuseAgent",
+        "model_name": "muse-wonder-1.0"
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "5ac5e5a6-eb58-4f2c-a803-d4227d27f12b"
+}

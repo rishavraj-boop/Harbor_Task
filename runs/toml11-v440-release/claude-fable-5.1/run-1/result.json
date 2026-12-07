@@ -1,0 +1,118 @@
+{
+    "id": "a9bda646-a186-41f6-814c-8ba6923b5411",
+    "task_name": "swe-evo-tb/toml11-v440-release",
+    "trial_name": "toml11-v440-release__mnW5uFC",
+    "trial_uri": "file:///home/user/DataOrigin/swe-evo-tb/jobs/mx-fable-toml11-v440-release/toml11-v440-release__mnW5uFC",
+    "task_id": {
+        "path": "tasks/toml11-v440-release"
+    },
+    "source": null,
+    "task_checksum": "b1f85ef53dffdab7282d57591c924acd18b2c4a48b0db68b923f1c6362fdcbad",
+    "config": {
+        "task": {
+            "path": "tasks/toml11-v440-release",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "toml11-v440-release__mnW5uFC",
+        "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-fable-toml11-v440-release",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude_agent:ClaudeAgent",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "effort": "medium"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "harbor_env_unshared:DockerWithoutSharedFolders",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "e6de4a24-b908-4c0f-828a-384a7aeec8af",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "swe-evo-claude-code",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": 2347656,
+        "n_cache_tokens": 2346882,
+        "n_output_tokens": 142569,
+        "cost_usd": 11.5575,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-11-20T05:34:14.116393Z",
+    "finished_at": "2026-11-20T06:38:25.523100Z",
+    "environment_setup": {
+        "started_at": "2026-11-20T05:34:14.631710Z",
+        "finished_at": "2026-11-20T05:34:25.574055Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-20T05:34:25.574194Z",
+        "finished_at": "2026-11-20T05:34:25.574396Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-20T05:34:25.574610Z",
+        "finished_at": "2026-11-20T06:34:20.966292Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-20T06:34:44.058156Z",
+        "finished_at": "2026-11-20T06:38:25.520073Z"
+    },
+    "step_results": null
+}

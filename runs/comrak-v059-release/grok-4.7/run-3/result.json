@@ -1,0 +1,119 @@
+{
+    "id": "b8f16534-ac75-4df4-91d9-c2d247c0ff18",
+    "task_name": "swe-evo-tb/comrak-v059-release",
+    "trial_name": "comrak-v059-release__UKNHdM8",
+    "trial_uri": "file:///home/user/DataOrigin/swe-evo-tb/jobs/mx-grok60-comrak-v059-release-fix/comrak-v059-release__UKNHdM8",
+    "task_id": {
+        "path": "tasks/comrak-v059-release"
+    },
+    "source": null,
+    "task_checksum": "5002c1170a5324e4760e13e3d8ba2ffd8a9ab5e0e514c0ddc926d34c66ae62f2",
+    "config": {
+        "task": {
+            "path": "tasks/comrak-v059-release",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "comrak-v059-release__UKNHdM8",
+        "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-grok60-comrak-v059-release-fix",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 2.2,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "grok_agent:GrokAgent",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "effort": "medium",
+                "timeout_sec": 3600
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "harbor_env_unshared:DockerWithoutSharedFolders",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "c7bba42f-7c46-4af9-ae6a-53b3a054a7d4",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "swe-evo-grok-build",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": 32892974,
+        "n_cache_tokens": 32183424,
+        "n_output_tokens": 204515,
+        "cost_usd": 19.8402,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.5502
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-11-23T18:19:12.066761Z",
+    "finished_at": "2026-11-23T19:21:37.799773Z",
+    "environment_setup": {
+        "started_at": "2026-11-23T18:19:12.274276Z",
+        "finished_at": "2026-11-23T18:19:18.917093Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-23T18:19:18.917230Z",
+        "finished_at": "2026-11-23T18:19:18.917335Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-23T18:19:18.917424Z",
+        "finished_at": "2026-11-23T19:19:21.437096Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-23T19:19:32.166575Z",
+        "finished_at": "2026-11-23T19:21:37.799694Z"
+    },
+    "step_results": null
+}

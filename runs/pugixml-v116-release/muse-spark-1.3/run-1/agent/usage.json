@@ -1,0 +1,33 @@
+{
+ "model": "muse-spark-1.3",
+ "effort": "medium",
+ "cli_version": "Muse Code 1.4.7 (1.4.7-R6101.1)",
+ "completed": true,
+ "timed_out": false,
+ "wall_seconds": 1135.4,
+ "shell_calls": 99,
+ "usage": null,
+ "returned_model_ids": [
+  "muse-spark-1.3"
+ ],
+ "errors": [
+  {
+   "command_id": "a2fdc9bd-02f0-476c-a6a6-26f3cbcf2297",
+   "event": {
+    "kind": "failed",
+    "reason": "No such file or directory (os error 2); requested absolute path \"/workspace/spec/INTERFACE-NOTES.md\"; resolved candidate \"/workspace/spec/INTERFACE-NOTES.md\"; Active Workspace Root \"/home/runner/work\". Relative paths resolve from the Active Workspace Root. Shell `cd`/`workdir` affects only that shell call and does not change this root. Absolute paths may be used only when the current filesystem policy allows them.",
+    "task_id": "01a1dd0b-b2b8-7a83-a128-9f6a0ce6f063"
+   },
+   "kind": "task_lifecycle",
+   "run_stream": {
+    "id": "a2fdc9bd-02f0-476c-a6a6-26f3cbcf2297",
+    "kind": "run"
+   },
+   "task_id": "01a1dd0b-b2b8-7a83-a128-9f6a0ce6f063",
+   "task_stream": {
+    "id": "01a1dd0b-b2b8-7a83-a128-9f6a0ce6f063",
+    "kind": "task"
+   }
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "tasks/pugixml-v116-release"
+    },
+    "trial_name": "pugixml-v116-release__HYvNnoP",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-spark-pugixml-v116-release",
+    "agent": {
+        "name": "muse_agent:MuseAgent",
+        "model_name": "muse-spark-1.3"
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "a15bfb4e-a4dd-48c3-bfa7-63b6490ac074"
+}

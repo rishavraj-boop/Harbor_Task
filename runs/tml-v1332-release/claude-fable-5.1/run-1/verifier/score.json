@@ -1,0 +1,11 @@
+{
+ "reward": 0.9535,
+ "features": {
+  "codec-decode-and-exact": 0.968,
+  "combinators": 1.0,
+  "bimap": 1.0,
+  "parser": 0.8,
+  "toml-type-printer-and-keys": 1.0
+ },
+ "regression": 1.0
+}

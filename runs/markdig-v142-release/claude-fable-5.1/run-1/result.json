@@ -1,0 +1,118 @@
+{
+    "id": "412e857c-475c-47c9-a70d-635cf8de00c7",
+    "task_name": "swe-evo-tb/markdig-v142-release",
+    "trial_name": "markdig-v142-release__jVWKDAg",
+    "trial_uri": "file:///home/user/DataOrigin/swe-evo-tb/jobs/mx-fable-markdig-v142-release/markdig-v142-release__jVWKDAg",
+    "task_id": {
+        "path": "tasks/markdig-v142-release"
+    },
+    "source": null,
+    "task_checksum": "391601ca4e2f1fb7c091a9b78599003541593d8ee74bd22738f737473bc9690c",
+    "config": {
+        "task": {
+            "path": "tasks/markdig-v142-release",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "markdig-v142-release__jVWKDAg",
+        "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-fable-markdig-v142-release",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude_agent:ClaudeAgent",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "effort": "medium"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "harbor_env_unshared:DockerWithoutSharedFolders",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "81f5855f-08d2-49f5-a968-87d3961142ed",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "swe-evo-claude-code",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": 3094409,
+        "n_cache_tokens": 3093031,
+        "n_output_tokens": 60684,
+        "cost_usd": 6.4186,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.2369
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-10-23T16:50:41.885740Z",
+    "finished_at": "2026-10-23T17:15:22.237804Z",
+    "environment_setup": {
+        "started_at": "2026-10-23T16:50:42.831181Z",
+        "finished_at": "2026-10-23T16:50:55.122203Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-10-23T16:50:55.122346Z",
+        "finished_at": "2026-10-23T16:50:55.122609Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-10-23T16:50:55.122844Z",
+        "finished_at": "2026-10-23T17:11:49.165961Z"
+    },
+    "verifier": {
+        "started_at": "2026-10-23T17:12:13.756526Z",
+        "finished_at": "2026-10-23T17:15:22.235690Z"
+    },
+    "step_results": null
+}

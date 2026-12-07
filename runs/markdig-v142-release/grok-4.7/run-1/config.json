@@ -1,0 +1,19 @@
+{
+    "task": {
+        "path": "tasks/markdig-v142-release"
+    },
+    "trial_name": "markdig-v142-release__4CjZ32j",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-grok60-markdig-v142-release",
+    "agent_timeout_multiplier": 2.2,
+    "agent": {
+        "name": "grok_agent:GrokAgent",
+        "kwargs": {
+            "effort": "medium",
+            "timeout_sec": 3600
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "3e5983b8-0e6c-4d21-a83d-1c3e9efcdf22"
+}

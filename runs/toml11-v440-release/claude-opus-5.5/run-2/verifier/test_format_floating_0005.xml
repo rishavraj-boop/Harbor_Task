@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="/workspace/repo/build/test_format_floating" errors="0" failures="8" tests="8" time="0.001315" timestamp="2026-11-13T20:43:32Z" doctest_version="2.4.11">
+    <testcase classname="/workspace/repo/tests/test_format_floating.cpp" name="testing suffix + scientific" time="0.001315" status="run">
+      <failure message="1.000000e+00_m, 1e+00_m" type="CHECK_EQ">
+/workspace/repo/tests/test_format_floating.cpp:135:
+CHECK_EQ( format_as( 1.0 , "m" ), toml::format(toml::value( 1.0 , fmt("m" )), s) ) is NOT correct!
+  values: CHECK_EQ( 1.000000e+00_m, 1e+00_m )
+
+      </failure>
+      <failure message="1.000000e-01_m, 1e-01_m" type="CHECK_EQ">
+/workspace/repo/tests/test_format_floating.cpp:136:
+CHECK_EQ( format_as( 0.1 , "m" ), toml::format(toml::value( 0.1 , fmt("m" )), s) ) is NOT correct!
+  values: CHECK_EQ( 1.000000e-01_m, 1e-01_m )
+
+      </failure>
+      <failure message="1.000000e-03_mm, 1e-03_mm" type="CHECK_EQ">
+/workspace/repo/tests/test_format_floating.cpp:137:
+CHECK_EQ( format_as( 0.001 , "mm" ), toml::format(toml::value( 0.001 , fmt("mm" )), s) ) is NOT correct!
+  values: CHECK_EQ( 1.000000e-03_mm, 1e-03_mm )
+
+      </failure>
+      <failure message="1.000000e-01_mm, 1e-01_mm" type="CHECK_EQ">
+/workspace/repo/tests/test_format_floating.cpp:138:
+CHECK_EQ( format_as( 0.1 , "mm" ), toml::format(toml::value( 0.1 , fmt("mm" )), s) ) is NOT correct!
+  values: CHECK_EQ( 1.000000e-01_mm, 1e-01_mm )
+
+      </failure>
+      <failure message="3.140000e+00_rad, 3.14e+00_rad" type="CHECK_EQ">
+/workspace/repo/tests/test_format_floating.cpp:139:
+CHECK_EQ( format_as( 3.14 , "rad"), toml::format(toml::value( 3.14 , fmt("rad")), s) ) is NOT correct!
+  values: CHECK_EQ( 3.140000e+00_rad, 3.14e+00_rad )
+
+      </failure>
+      <failure message="-3.140000e+00_rad, -3.14e+00_rad" type="CHECK_EQ">
+/workspace/repo/tests/test_format_floating.cpp:140:
+CHECK_EQ( format_as(-3.14 , "rad"), toml::format(toml::value(-3.14 , fmt("rad")), s) ) is NOT correct!
+  values: CHECK_EQ( -3.140000e+00_rad, -3.14e+00_rad )
+
+      </failure>
+      <failure message="3.141593e+00_rad, 3.141592653589e+00_rad" type="CHECK_EQ">
+/workspace/repo/tests/test_format_floating.cpp:141:
+CHECK_EQ( format_as( 3.141592653589, "rad"), toml::format(toml::value( 3.141592653589, fmt("rad")), s) ) is NOT correct!
+  values: CHECK_EQ( 3.141593e+00_rad, 3.141592653589e+00_rad )
+
+      </failure>
+      <failure message="-3.141593e+00_rad, -3.141592653589e+00_rad" type="CHECK_EQ">
+/workspace/repo/tests/test_format_floating.cpp:142:
+CHECK_EQ( format_as(-3.141592653589, "rad"), toml::format(toml::value(-3.141592653589, fmt("rad")), s) ) is NOT correct!
+  values: CHECK_EQ( -3.141593e+00_rad, -3.141592653589e+00_rad )
+
+      </failure>
+    </testcase>
+  </testsuite>
+</testsuites>

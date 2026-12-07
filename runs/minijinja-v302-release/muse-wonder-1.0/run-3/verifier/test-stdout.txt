@@ -1,0 +1,12 @@
+{
+ "reward": 0.6823,
+ "features": {
+  "templates-and-snapshots": 0.338,
+  "value-model": 0.774,
+  "state-and-callbacks": 0.633,
+  "filters-and-formatting": 0.912,
+  "syntax-and-engine": 0.909
+ },
+ "regression": 0.9565
+}
+reward 0.6823

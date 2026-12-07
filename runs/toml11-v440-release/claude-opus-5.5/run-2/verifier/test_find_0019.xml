@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="/workspace/repo/build/test_find" errors="0" failures="3" tests="33" time="0.000654" timestamp="2026-11-13T20:43:32Z" doctest_version="2.4.11">
+    <testcase classname="/workspace/repo/tests/test_find.cpp" name="testing toml::find&lt;optional>" time="0.000654" status="run">
+      <failure type="CHECK_THROWS_AS">
+/workspace/repo/tests/test_find.cpp:1069:
+CHECK_THROWS_AS( toml::find&lt;std::optional&lt;double>>(v1, "foo", 1), toml::type_error ) did NOT throw at all!
+
+      </failure>
+      <failure type="CHECK_THROWS_AS">
+/workspace/repo/tests/test_find.cpp:1070:
+CHECK_THROWS_AS( toml::find&lt;std::optional&lt;double>>(v1, "foo", "bar", "baz"), toml::type_error ) did NOT throw at all!
+
+      </failure>
+      <failure type="CHECK_THROWS_AS">
+/workspace/repo/tests/test_find.cpp:1101:
+CHECK_THROWS_AS( toml::find&lt;std::optional&lt;int>>(v1, "foo", "bar", "baz"), toml::type_error ) did NOT throw at all!
+
+      </failure>
+    </testcase>
+  </testsuite>
+</testsuites>

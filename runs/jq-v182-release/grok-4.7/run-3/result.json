@@ -1,0 +1,119 @@
+{
+    "id": "4f4d032e-0756-4a6d-b312-7ca8d1dfc633",
+    "task_name": "swe-evo-tb/jq-v182-release",
+    "trial_name": "jq-v182-release__2bGV9Du",
+    "trial_uri": "file:///home/user/DataOrigin/swe-evo-tb/jobs/mx-grok60-jq-v182-release/jq-v182-release__2bGV9Du",
+    "task_id": {
+        "path": "tasks/jq-v182-release"
+    },
+    "source": null,
+    "task_checksum": "1f907a177d6ad2bb8cbb0277e5ba696ac2e48a19a1c1c242f290a315d6d4d891",
+    "config": {
+        "task": {
+            "path": "tasks/jq-v182-release",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "jq-v182-release__2bGV9Du",
+        "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-grok60-jq-v182-release",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 2.2,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "grok_agent:GrokAgent",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "effort": "medium",
+                "timeout_sec": 3600
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "harbor_env_unshared:DockerWithoutSharedFolders",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "2fe9ee8e-b924-4ded-8fd1-cc47a3fc80c1",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "swe-evo-grok-build",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": 28299600,
+        "n_cache_tokens": 27629824,
+        "n_output_tokens": 221279,
+        "cost_usd": 17.9801,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-10-26T12:19:25.072781Z",
+    "finished_at": "2026-10-26T13:22:14.612679Z",
+    "environment_setup": {
+        "started_at": "2026-10-26T12:19:25.496098Z",
+        "finished_at": "2026-10-26T12:19:36.094117Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-10-26T12:19:36.094355Z",
+        "finished_at": "2026-10-26T12:19:36.094750Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-10-26T12:19:36.095290Z",
+        "finished_at": "2026-10-26T13:19:55.093672Z"
+    },
+    "verifier": {
+        "started_at": "2026-10-26T13:20:17.453087Z",
+        "finished_at": "2026-10-26T13:22:14.612640Z"
+    },
+    "step_results": null
+}

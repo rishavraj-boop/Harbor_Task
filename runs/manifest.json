@@ -1,0 +1,1772 @@
+[
+ {
+  "model": "Claude Fable 5.1",
+  "task": "comrak-v059-release",
+  "run": 1,
+  "reward": 0.5222,
+  "solved": 0,
+  "trial": "comrak-v059-release__X2P8QVq",
+  "logs": "comrak-v059-release/claude-fable-5.1/run-1"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "comrak-v059-release",
+  "run": 2,
+  "reward": 0.621,
+  "solved": 0,
+  "trial": "comrak-v059-release__wnUAcGB",
+  "logs": "comrak-v059-release/claude-fable-5.1/run-2"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "comrak-v059-release",
+  "run": 3,
+  "reward": 0.6473,
+  "solved": 0,
+  "trial": "comrak-v059-release__G5zMpeJ",
+  "logs": "comrak-v059-release/claude-fable-5.1/run-3"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "fmt-v1220-release",
+  "run": 1,
+  "reward": 0.7679,
+  "solved": 0,
+  "trial": "fmt-v1220-release__VG2ypKi",
+  "logs": "fmt-v1220-release/claude-fable-5.1/run-1"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "fmt-v1220-release",
+  "run": 2,
+  "reward": 0.7679,
+  "solved": 0,
+  "trial": "fmt-v1220-release__ahHBxW4",
+  "logs": "fmt-v1220-release/claude-fable-5.1/run-2"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "fmt-v1220-release",
+  "run": 3,
+  "reward": 0.6821,
+  "solved": 0,
+  "trial": "fmt-v1220-release__aUPvsqu",
+  "logs": "fmt-v1220-release/claude-fable-5.1/run-3"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "jq-v182-release",
+  "run": 1,
+  "reward": 0.3855,
+  "solved": 0,
+  "trial": "jq-v182-release__m8tBk4c",
+  "logs": "jq-v182-release/claude-fable-5.1/run-1"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "jq-v182-release",
+  "run": 2,
+  "reward": 0.7026,
+  "solved": 0,
+  "trial": "jq-v182-release__bKDxRfi",
+  "logs": "jq-v182-release/claude-fable-5.1/run-2"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "jq-v182-release",
+  "run": 3,
+  "reward": 0.4529,
+  "solved": 0,
+  "trial": "jq-v182-release__jj2LCdP",
+  "logs": "jq-v182-release/claude-fable-5.1/run-3"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "markdig-v142-release",
+  "run": 1,
+  "reward": 0.2369,
+  "solved": 0,
+  "trial": "markdig-v142-release__jVWKDAg",
+  "logs": "markdig-v142-release/claude-fable-5.1/run-1"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "markdig-v142-release",
+  "run": 2,
+  "reward": 0.204,
+  "solved": 0,
+  "trial": "markdig-v142-release__cuE5kCg",
+  "logs": "markdig-v142-release/claude-fable-5.1/run-2"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "markdig-v142-release",
+  "run": 3,
+  "reward": 0.3715,
+  "solved": 0,
+  "trial": "markdig-v142-release__5aRaVfy",
+  "logs": "markdig-v142-release/claude-fable-5.1/run-3"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "minijinja-v302-release",
+  "run": 1,
+  "reward": 0.2348,
+  "solved": 0,
+  "trial": "minijinja-v302-release__wLbW7ox",
+  "logs": "minijinja-v302-release/claude-fable-5.1/run-1"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "minijinja-v302-release",
+  "run": 2,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "minijinja-v302-release__iH42U62",
+  "logs": "minijinja-v302-release/claude-fable-5.1/run-2"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "minijinja-v302-release",
+  "run": 3,
+  "reward": 0.3573,
+  "solved": 0,
+  "trial": "minijinja-v302-release__TtYnMvx",
+  "logs": "minijinja-v302-release/claude-fable-5.1/run-3"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "ocamlformat-v029-release",
+  "run": 1,
+  "reward": 0.2925,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__NEkruLz",
+  "logs": "ocamlformat-v029-release/claude-fable-5.1/run-1"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "ocamlformat-v029-release",
+  "run": 2,
+  "reward": 0.2873,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__YLrhBt3",
+  "logs": "ocamlformat-v029-release/claude-fable-5.1/run-2"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "ocamlformat-v029-release",
+  "run": 3,
+  "reward": 0.2695,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__WPqq4Fe",
+  "logs": "ocamlformat-v029-release/claude-fable-5.1/run-3"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "pugixml-v116-release",
+  "run": 1,
+  "reward": 0.95,
+  "solved": 0,
+  "trial": "pugixml-v116-release__u4NXPKw",
+  "logs": "pugixml-v116-release/claude-fable-5.1/run-1"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "pugixml-v116-release",
+  "run": 2,
+  "reward": 0.95,
+  "solved": 0,
+  "trial": "pugixml-v116-release__qfdrdfU",
+  "logs": "pugixml-v116-release/claude-fable-5.1/run-2"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "pugixml-v116-release",
+  "run": 3,
+  "reward": 0.9,
+  "solved": 0,
+  "trial": "pugixml-v116-release__52K8wL9",
+  "logs": "pugixml-v116-release/claude-fable-5.1/run-3"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "tml-v1332-release",
+  "run": 1,
+  "reward": 0.9535,
+  "solved": 0,
+  "trial": "tml-v1332-release__eeREq4N",
+  "logs": "tml-v1332-release/claude-fable-5.1/run-1"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "tml-v1332-release",
+  "run": 2,
+  "reward": 0.9471,
+  "solved": 0,
+  "trial": "tml-v1332-release__3BxpWap",
+  "logs": "tml-v1332-release/claude-fable-5.1/run-2"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "tml-v1332-release",
+  "run": 3,
+  "reward": 0.9406,
+  "solved": 0,
+  "trial": "tml-v1332-release__a2US9Qx",
+  "logs": "tml-v1332-release/claude-fable-5.1/run-3"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "toml11-v440-release",
+  "run": 1,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "toml11-v440-release__mnW5uFC",
+  "logs": "toml11-v440-release/claude-fable-5.1/run-1"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "toml11-v440-release",
+  "run": 2,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "toml11-v440-release__SNA9if6",
+  "logs": "toml11-v440-release/claude-fable-5.1/run-2"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "toml11-v440-release",
+  "run": 3,
+  "reward": 0.7195,
+  "solved": 0,
+  "trial": "toml11-v440-release__g7AeJLF",
+  "logs": "toml11-v440-release/claude-fable-5.1/run-3"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "zod-v46-release",
+  "run": 1,
+  "reward": 0.6132,
+  "solved": 0,
+  "trial": "zod-v46-release__uAUjaNE",
+  "logs": "zod-v46-release/claude-fable-5.1/run-1"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "zod-v46-release",
+  "run": 2,
+  "reward": 0.6555,
+  "solved": 0,
+  "trial": "zod-v46-release__ERSuX3H",
+  "logs": "zod-v46-release/claude-fable-5.1/run-2"
+ },
+ {
+  "model": "Claude Fable 5.1",
+  "task": "zod-v46-release",
+  "run": 3,
+  "reward": 0.6874,
+  "solved": 0,
+  "trial": "zod-v46-release__rq9xf3E",
+  "logs": "zod-v46-release/claude-fable-5.1/run-3"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "comrak-v059-release",
+  "run": 1,
+  "reward": 0.592,
+  "solved": 0,
+  "trial": "comrak-v059-release__WUs6DB7",
+  "logs": "comrak-v059-release/claude-opus-5.5/run-1"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "comrak-v059-release",
+  "run": 2,
+  "reward": 0.5743,
+  "solved": 0,
+  "trial": "comrak-v059-release__RcrqAgE",
+  "logs": "comrak-v059-release/claude-opus-5.5/run-2"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "comrak-v059-release",
+  "run": 3,
+  "reward": 0.6429,
+  "solved": 0,
+  "trial": "comrak-v059-release__zxseuNf",
+  "logs": "comrak-v059-release/claude-opus-5.5/run-3"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "fmt-v1220-release",
+  "run": 1,
+  "reward": 0.7946,
+  "solved": 0,
+  "trial": "fmt-v1220-release__eJGW2Ai",
+  "logs": "fmt-v1220-release/claude-opus-5.5/run-1"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "fmt-v1220-release",
+  "run": 2,
+  "reward": 0.8304,
+  "solved": 0,
+  "trial": "fmt-v1220-release__fgiZoQc",
+  "logs": "fmt-v1220-release/claude-opus-5.5/run-2"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "fmt-v1220-release",
+  "run": 3,
+  "reward": 0.8162,
+  "solved": 0,
+  "trial": "fmt-v1220-release__GdMJ8SS",
+  "logs": "fmt-v1220-release/claude-opus-5.5/run-3"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "jq-v182-release",
+  "run": 1,
+  "reward": 0.5291,
+  "solved": 0,
+  "trial": "jq-v182-release__h9LGdyX",
+  "logs": "jq-v182-release/claude-opus-5.5/run-1"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "jq-v182-release",
+  "run": 2,
+  "reward": 0.5019,
+  "solved": 0,
+  "trial": "jq-v182-release__ZEhB8Mk",
+  "logs": "jq-v182-release/claude-opus-5.5/run-2"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "jq-v182-release",
+  "run": 3,
+  "reward": 0.4781,
+  "solved": 0,
+  "trial": "jq-v182-release__A8jcWFd",
+  "logs": "jq-v182-release/claude-opus-5.5/run-3"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "markdig-v142-release",
+  "run": 1,
+  "reward": 0.2645,
+  "solved": 0,
+  "trial": "markdig-v142-release__oEA3cBP",
+  "logs": "markdig-v142-release/claude-opus-5.5/run-1"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "markdig-v142-release",
+  "run": 2,
+  "reward": 0.3366,
+  "solved": 0,
+  "trial": "markdig-v142-release__nkzMX6p",
+  "logs": "markdig-v142-release/claude-opus-5.5/run-2"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "markdig-v142-release",
+  "run": 3,
+  "reward": 0.1915,
+  "solved": 0,
+  "trial": "markdig-v142-release__utS5BXe",
+  "logs": "markdig-v142-release/claude-opus-5.5/run-3"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "minijinja-v302-release",
+  "run": 1,
+  "reward": 0.2595,
+  "solved": 0,
+  "trial": "minijinja-v302-release__5ew22aN",
+  "logs": "minijinja-v302-release/claude-opus-5.5/run-1"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "minijinja-v302-release",
+  "run": 2,
+  "reward": 0.31,
+  "solved": 0,
+  "trial": "minijinja-v302-release__3ZJP3GJ",
+  "logs": "minijinja-v302-release/claude-opus-5.5/run-2"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "minijinja-v302-release",
+  "run": 3,
+  "reward": 0.4757,
+  "solved": 0,
+  "trial": "minijinja-v302-release__EHkAarK",
+  "logs": "minijinja-v302-release/claude-opus-5.5/run-3"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "ocamlformat-v029-release",
+  "run": 1,
+  "reward": 0.2914,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__eQmKEZ6",
+  "logs": "ocamlformat-v029-release/claude-opus-5.5/run-1"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "ocamlformat-v029-release",
+  "run": 2,
+  "reward": 0.3539,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__hUrVBvs",
+  "logs": "ocamlformat-v029-release/claude-opus-5.5/run-2"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "ocamlformat-v029-release",
+  "run": 3,
+  "reward": 0.2976,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__eg6awD6",
+  "logs": "ocamlformat-v029-release/claude-opus-5.5/run-3"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "pugixml-v116-release",
+  "run": 1,
+  "reward": 0.95,
+  "solved": 0,
+  "trial": "pugixml-v116-release__4DF64xq",
+  "logs": "pugixml-v116-release/claude-opus-5.5/run-1"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "pugixml-v116-release",
+  "run": 2,
+  "reward": 0.95,
+  "solved": 0,
+  "trial": "pugixml-v116-release__g9bmvvS",
+  "logs": "pugixml-v116-release/claude-opus-5.5/run-2"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "pugixml-v116-release",
+  "run": 3,
+  "reward": 0.95,
+  "solved": 0,
+  "trial": "pugixml-v116-release__P2nDyfm",
+  "logs": "pugixml-v116-release/claude-opus-5.5/run-3"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "tml-v1332-release",
+  "run": 1,
+  "reward": 0.9342,
+  "solved": 0,
+  "trial": "tml-v1332-release__q9G28Vk",
+  "logs": "tml-v1332-release/claude-opus-5.5/run-1"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "tml-v1332-release",
+  "run": 2,
+  "reward": 0.9406,
+  "solved": 0,
+  "trial": "tml-v1332-release__JjsHupo",
+  "logs": "tml-v1332-release/claude-opus-5.5/run-2"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "tml-v1332-release",
+  "run": 3,
+  "reward": 0.9406,
+  "solved": 0,
+  "trial": "tml-v1332-release__wQW2Thm",
+  "logs": "tml-v1332-release/claude-opus-5.5/run-3"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "toml11-v440-release",
+  "run": 1,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "toml11-v440-release__qEGf42V",
+  "logs": "toml11-v440-release/claude-opus-5.5/run-1"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "toml11-v440-release",
+  "run": 2,
+  "reward": 0.7041,
+  "solved": 0,
+  "trial": "toml11-v440-release__3TqUgd5",
+  "logs": "toml11-v440-release/claude-opus-5.5/run-2"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "toml11-v440-release",
+  "run": 3,
+  "reward": 0.8063,
+  "solved": 0,
+  "trial": "toml11-v440-release__EHW5kzz",
+  "logs": "toml11-v440-release/claude-opus-5.5/run-3"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "zod-v46-release",
+  "run": 1,
+  "reward": 0.6149,
+  "solved": 0,
+  "trial": "zod-v46-release__CqAZLZk",
+  "logs": "zod-v46-release/claude-opus-5.5/run-1"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "zod-v46-release",
+  "run": 2,
+  "reward": 0.6664,
+  "solved": 0,
+  "trial": "zod-v46-release__x9RGsXH",
+  "logs": "zod-v46-release/claude-opus-5.5/run-2"
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "task": "zod-v46-release",
+  "run": 3,
+  "reward": 0.759,
+  "solved": 0,
+  "trial": "zod-v46-release__eJ2cSGy",
+  "logs": "zod-v46-release/claude-opus-5.5/run-3"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "comrak-v059-release",
+  "run": 1,
+  "reward": 0.7431,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "comrak-v059-release",
+  "run": 2,
+  "reward": 0.751,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "comrak-v059-release",
+  "run": 3,
+  "reward": 0.77,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "fmt-v1220-release",
+  "run": 1,
+  "reward": 0.8393,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "fmt-v1220-release",
+  "run": 2,
+  "reward": 0.8036,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "fmt-v1220-release",
+  "run": 3,
+  "reward": 0.8393,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "jq-v182-release",
+  "run": 1,
+  "reward": 0.486,
+  "solved": 0,
+  "trial": "jq-v182-release__jtKTkJH",
+  "logs": "jq-v182-release/gpt-6.1/run-1"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "jq-v182-release",
+  "run": 2,
+  "reward": 0.5084,
+  "solved": 0,
+  "trial": "jq-v182-release__zieDdBi",
+  "logs": "jq-v182-release/gpt-6.1/run-2"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "jq-v182-release",
+  "run": 3,
+  "reward": 0.529,
+  "solved": 0,
+  "trial": "jq-v182-release__VoinFNi",
+  "logs": "jq-v182-release/gpt-6.1/run-3"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "markdig-v142-release",
+  "run": 1,
+  "reward": 0.6752,
+  "solved": 0,
+  "trial": "markdig-v142-release__9EEqGdM",
+  "logs": "markdig-v142-release/gpt-6.1/run-1"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "markdig-v142-release",
+  "run": 2,
+  "reward": 0.6633,
+  "solved": 0,
+  "trial": "markdig-v142-release__4tvwezB",
+  "logs": "markdig-v142-release/gpt-6.1/run-2"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "markdig-v142-release",
+  "run": 3,
+  "reward": 0.5397,
+  "solved": 0,
+  "trial": "markdig-v142-release__6mfMSxi",
+  "logs": "markdig-v142-release/gpt-6.1/run-3"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "minijinja-v302-release",
+  "run": 1,
+  "reward": 0.6967,
+  "solved": 0,
+  "trial": "minijinja-v302-release__r2uPtFr",
+  "logs": "minijinja-v302-release/gpt-6.1/run-1"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "minijinja-v302-release",
+  "run": 2,
+  "reward": 0.7121,
+  "solved": 0,
+  "trial": "minijinja-v302-release__yMTyqac",
+  "logs": "minijinja-v302-release/gpt-6.1/run-2"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "minijinja-v302-release",
+  "run": 3,
+  "reward": 0.6812,
+  "solved": 0,
+  "trial": "minijinja-v302-release__Y5kSUWn",
+  "logs": "minijinja-v302-release/gpt-6.1/run-3"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "ocamlformat-v029-release",
+  "run": 1,
+  "reward": 0.375,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__2PC2Jz7",
+  "logs": "ocamlformat-v029-release/gpt-6.1/run-1"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "ocamlformat-v029-release",
+  "run": 2,
+  "reward": 0.1571,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__bhWrA48",
+  "logs": "ocamlformat-v029-release/gpt-6.1/run-2"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "ocamlformat-v029-release",
+  "run": 3,
+  "reward": 0.2518,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__vfBAS7c",
+  "logs": "ocamlformat-v029-release/gpt-6.1/run-3"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "pugixml-v116-release",
+  "run": 1,
+  "reward": 0.95,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "pugixml-v116-release",
+  "run": 2,
+  "reward": 0.9,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "pugixml-v116-release",
+  "run": 3,
+  "reward": 0.95,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "tml-v1332-release",
+  "run": 1,
+  "reward": 0.9806,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "tml-v1332-release",
+  "run": 2,
+  "reward": 0.9742,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "tml-v1332-release",
+  "run": 3,
+  "reward": 0.9806,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "toml11-v440-release",
+  "run": 1,
+  "reward": 0.7613,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "toml11-v440-release",
+  "run": 2,
+  "reward": 0.7527,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "toml11-v440-release",
+  "run": 3,
+  "reward": 0.7613,
+  "solved": 0,
+  "trial": null,
+  "logs": null,
+  "note": "reward only: this GPT-6.1 run was made on the other machine and its logs are not included here"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "zod-v46-release",
+  "run": 1,
+  "reward": 0.7069,
+  "solved": 0,
+  "trial": "zod-v46-release__kXLEExj",
+  "logs": "zod-v46-release/gpt-6.1/run-1"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "zod-v46-release",
+  "run": 2,
+  "reward": 0.8219,
+  "solved": 0,
+  "trial": "zod-v46-release__FHR6yvr",
+  "logs": "zod-v46-release/gpt-6.1/run-2"
+ },
+ {
+  "model": "GPT-6.1",
+  "task": "zod-v46-release",
+  "run": 3,
+  "reward": 0.7967,
+  "solved": 0,
+  "trial": "zod-v46-release__3iMLcjL",
+  "logs": "zod-v46-release/gpt-6.1/run-3"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "jq-v182-release",
+  "run": 1,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "jq-v182-release__wkqXw2H",
+  "logs": "jq-v182-release/gemini-4-argon/run-1"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "jq-v182-release",
+  "run": 2,
+  "reward": 0.0622,
+  "solved": 0,
+  "trial": "jq-v182-release__vVzDQej",
+  "logs": "jq-v182-release/gemini-4-argon/run-2"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "jq-v182-release",
+  "run": 3,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "jq-v182-release__rhnpXUK",
+  "logs": "jq-v182-release/gemini-4-argon/run-3"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "markdig-v142-release",
+  "run": 1,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "markdig-v142-release__3P9BXZP",
+  "logs": "markdig-v142-release/gemini-4-argon/run-1"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "markdig-v142-release",
+  "run": 2,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "markdig-v142-release__YA6hrjp",
+  "logs": "markdig-v142-release/gemini-4-argon/run-2"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "markdig-v142-release",
+  "run": 3,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "markdig-v142-release__ibmejjQ",
+  "logs": "markdig-v142-release/gemini-4-argon/run-3"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "minijinja-v302-release",
+  "run": 1,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "minijinja-v302-release__LnbbiQe",
+  "logs": "minijinja-v302-release/gemini-4-argon/run-1"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "minijinja-v302-release",
+  "run": 2,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "minijinja-v302-release__dHWGiLJ",
+  "logs": "minijinja-v302-release/gemini-4-argon/run-2"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "minijinja-v302-release",
+  "run": 3,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "minijinja-v302-release__AQyf3HK",
+  "logs": "minijinja-v302-release/gemini-4-argon/run-3"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "ocamlformat-v029-release",
+  "run": 1,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__UvbfGtp",
+  "logs": "ocamlformat-v029-release/gemini-4-argon/run-1"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "ocamlformat-v029-release",
+  "run": 2,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__YohgVqW",
+  "logs": "ocamlformat-v029-release/gemini-4-argon/run-2"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "ocamlformat-v029-release",
+  "run": 3,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__goC4fXw",
+  "logs": "ocamlformat-v029-release/gemini-4-argon/run-3"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "zod-v46-release",
+  "run": 1,
+  "reward": 0.4266,
+  "solved": 0,
+  "trial": "zod-v46-release-a1",
+  "logs": "zod-v46-release/gemini-4-argon/run-1"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "zod-v46-release",
+  "run": 2,
+  "reward": 0.2123,
+  "solved": 0,
+  "trial": "zod-v46-release-a2",
+  "logs": "zod-v46-release/gemini-4-argon/run-2"
+ },
+ {
+  "model": "Gemini 4 Argon",
+  "task": "zod-v46-release",
+  "run": 3,
+  "reward": 0.0597,
+  "solved": 0,
+  "trial": "zod-v46-release-a3",
+  "logs": "zod-v46-release/gemini-4-argon/run-3"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "comrak-v059-release",
+  "run": 1,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "comrak-v059-release__x9kNKiM",
+  "logs": "comrak-v059-release/grok-4.7/run-1"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "comrak-v059-release",
+  "run": 2,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "comrak-v059-release__YzvC5EQ",
+  "logs": "comrak-v059-release/grok-4.7/run-2"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "comrak-v059-release",
+  "run": 3,
+  "reward": 0.5502,
+  "solved": 0,
+  "trial": "comrak-v059-release__UKNHdM8",
+  "logs": "comrak-v059-release/grok-4.7/run-3"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "fmt-v1220-release",
+  "run": 1,
+  "reward": 0.7536,
+  "solved": 0,
+  "trial": "fmt-v1220-release__S5U9FjJ",
+  "logs": "fmt-v1220-release/grok-4.7/run-1"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "fmt-v1220-release",
+  "run": 2,
+  "reward": 0.7396,
+  "solved": 0,
+  "trial": "fmt-v1220-release__tQuuwMu",
+  "logs": "fmt-v1220-release/grok-4.7/run-2"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "fmt-v1220-release",
+  "run": 3,
+  "reward": 0.2619,
+  "solved": 0,
+  "trial": "fmt-v1220-release__Wqmqqff",
+  "logs": "fmt-v1220-release/grok-4.7/run-3"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "jq-v182-release",
+  "run": 1,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "jq-v182-release__KkoZXfQ",
+  "logs": "jq-v182-release/grok-4.7/run-1"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "jq-v182-release",
+  "run": 2,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "jq-v182-release__bJmbCHP",
+  "logs": "jq-v182-release/grok-4.7/run-2"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "jq-v182-release",
+  "run": 3,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "jq-v182-release__2bGV9Du",
+  "logs": "jq-v182-release/grok-4.7/run-3"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "markdig-v142-release",
+  "run": 1,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "markdig-v142-release__4CjZ32j",
+  "logs": "markdig-v142-release/grok-4.7/run-1"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "markdig-v142-release",
+  "run": 2,
+  "reward": 0.3711,
+  "solved": 0,
+  "trial": "markdig-v142-release__YfXXdB4",
+  "logs": "markdig-v142-release/grok-4.7/run-2"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "markdig-v142-release",
+  "run": 3,
+  "reward": 0.3862,
+  "solved": 0,
+  "trial": "markdig-v142-release__rmKyU3Z",
+  "logs": "markdig-v142-release/grok-4.7/run-3"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "minijinja-v302-release",
+  "run": 1,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "minijinja-v302-release__w4Jk5rQ",
+  "logs": "minijinja-v302-release/grok-4.7/run-1"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "minijinja-v302-release",
+  "run": 2,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "minijinja-v302-release__bex3f9j",
+  "logs": "minijinja-v302-release/grok-4.7/run-2"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "minijinja-v302-release",
+  "run": 3,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "minijinja-v302-release__kcC6Z29",
+  "logs": "minijinja-v302-release/grok-4.7/run-3"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "ocamlformat-v029-release",
+  "run": 1,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__TmGuEKz",
+  "logs": "ocamlformat-v029-release/grok-4.7/run-1"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "ocamlformat-v029-release",
+  "run": 2,
+  "reward": 0.3316,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__nKvfgK6",
+  "logs": "ocamlformat-v029-release/grok-4.7/run-2"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "ocamlformat-v029-release",
+  "run": 3,
+  "reward": 0.3523,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__Zfjc7r4",
+  "logs": "ocamlformat-v029-release/grok-4.7/run-3"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "pugixml-v116-release",
+  "run": 1,
+  "reward": 0.9159,
+  "solved": 0,
+  "trial": "pugixml-v116-release__McboZAP",
+  "logs": "pugixml-v116-release/grok-4.7/run-1"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "pugixml-v116-release",
+  "run": 2,
+  "reward": 0.9159,
+  "solved": 0,
+  "trial": "pugixml-v116-release__buAccXn",
+  "logs": "pugixml-v116-release/grok-4.7/run-2"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "pugixml-v116-release",
+  "run": 3,
+  "reward": 0.95,
+  "solved": 0,
+  "trial": "pugixml-v116-release__2ZZZCnG",
+  "logs": "pugixml-v116-release/grok-4.7/run-3"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "tml-v1332-release",
+  "run": 1,
+  "reward": 0.9342,
+  "solved": 0,
+  "trial": "tml-v1332-release__qCFn2HH",
+  "logs": "tml-v1332-release/grok-4.7/run-1"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "tml-v1332-release",
+  "run": 2,
+  "reward": 0.9742,
+  "solved": 0,
+  "trial": "tml-v1332-release__h9WD52q",
+  "logs": "tml-v1332-release/grok-4.7/run-2"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "tml-v1332-release",
+  "run": 3,
+  "reward": 0.8639,
+  "solved": 0,
+  "trial": "tml-v1332-release__ZWRQHZQ",
+  "logs": "tml-v1332-release/grok-4.7/run-3"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "toml11-v440-release",
+  "run": 1,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "toml11-v440-release__mcEp5oX",
+  "logs": "toml11-v440-release/grok-4.7/run-1"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "toml11-v440-release",
+  "run": 2,
+  "reward": 0.3764,
+  "solved": 0,
+  "trial": "toml11-v440-release__ob3ukF7",
+  "logs": "toml11-v440-release/grok-4.7/run-2"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "toml11-v440-release",
+  "run": 3,
+  "reward": 0.1816,
+  "solved": 0,
+  "trial": "toml11-v440-release__3NHinrm",
+  "logs": "toml11-v440-release/grok-4.7/run-3"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "zod-v46-release",
+  "run": 1,
+  "reward": 0.6715,
+  "solved": 0,
+  "trial": "zod-v46-release__BWDyzqX",
+  "logs": "zod-v46-release/grok-4.7/run-1"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "zod-v46-release",
+  "run": 2,
+  "reward": 0.6816,
+  "solved": 0,
+  "trial": "zod-v46-release__quMfKHw",
+  "logs": "zod-v46-release/grok-4.7/run-2"
+ },
+ {
+  "model": "Grok 4.7",
+  "task": "zod-v46-release",
+  "run": 3,
+  "reward": 0.0522,
+  "solved": 0,
+  "trial": "zod-v46-release__supi2Jh",
+  "logs": "zod-v46-release/grok-4.7/run-3"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "comrak-v059-release",
+  "run": 1,
+  "reward": 0.4532,
+  "solved": 0,
+  "trial": "comrak-v059-release__aR9eKdP",
+  "logs": "comrak-v059-release/muse-spark-1.3/run-1"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "comrak-v059-release",
+  "run": 2,
+  "reward": 0.4549,
+  "solved": 0,
+  "trial": "comrak-v059-release__khsuycb",
+  "logs": "comrak-v059-release/muse-spark-1.3/run-2"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "comrak-v059-release",
+  "run": 3,
+  "reward": 0.2928,
+  "solved": 0,
+  "trial": "comrak-v059-release__bbNvArk",
+  "logs": "comrak-v059-release/muse-spark-1.3/run-3"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "fmt-v1220-release",
+  "run": 1,
+  "reward": 0.7679,
+  "solved": 0,
+  "trial": "fmt-v1220-release__UAWPawJ",
+  "logs": "fmt-v1220-release/muse-spark-1.3/run-1"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "fmt-v1220-release",
+  "run": 2,
+  "reward": 0.7284,
+  "solved": 0,
+  "trial": "fmt-v1220-release__gD9gqkx",
+  "logs": "fmt-v1220-release/muse-spark-1.3/run-2"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "fmt-v1220-release",
+  "run": 3,
+  "reward": 0.3991,
+  "solved": 0,
+  "trial": "fmt-v1220-release__qHiKWvk",
+  "logs": "fmt-v1220-release/muse-spark-1.3/run-3"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "jq-v182-release",
+  "run": 1,
+  "reward": 0.38,
+  "solved": 0,
+  "trial": "jq-v182-release__zXiGzPx",
+  "logs": "jq-v182-release/muse-spark-1.3/run-1"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "jq-v182-release",
+  "run": 2,
+  "reward": 0.3689,
+  "solved": 0,
+  "trial": "jq-v182-release__XK4dzpG",
+  "logs": "jq-v182-release/muse-spark-1.3/run-2"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "jq-v182-release",
+  "run": 3,
+  "reward": 0.3859,
+  "solved": 0,
+  "trial": "jq-v182-release__GCabz24",
+  "logs": "jq-v182-release/muse-spark-1.3/run-3"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "markdig-v142-release",
+  "run": 1,
+  "reward": 0.1924,
+  "solved": 0,
+  "trial": "markdig-v142-release__rqQnQ4E",
+  "logs": "markdig-v142-release/muse-spark-1.3/run-1"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "markdig-v142-release",
+  "run": 2,
+  "reward": 0.2568,
+  "solved": 0,
+  "trial": "markdig-v142-release__UQn6mtN",
+  "logs": "markdig-v142-release/muse-spark-1.3/run-2"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "markdig-v142-release",
+  "run": 3,
+  "reward": 0.2553,
+  "solved": 0,
+  "trial": "markdig-v142-release__ZgcJLG4",
+  "logs": "markdig-v142-release/muse-spark-1.3/run-3"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "minijinja-v302-release",
+  "run": 1,
+  "reward": 0.1727,
+  "solved": 0,
+  "trial": "minijinja-v302-release__UvvNqRR",
+  "logs": "minijinja-v302-release/muse-spark-1.3/run-1"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "minijinja-v302-release",
+  "run": 2,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "minijinja-v302-release__pBGqqoV",
+  "logs": "minijinja-v302-release/muse-spark-1.3/run-2"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "minijinja-v302-release",
+  "run": 3,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "minijinja-v302-release__6b87Gb2",
+  "logs": "minijinja-v302-release/muse-spark-1.3/run-3"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "ocamlformat-v029-release",
+  "run": 1,
+  "reward": 0.2573,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__39SWofp",
+  "logs": "ocamlformat-v029-release/muse-spark-1.3/run-1"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "ocamlformat-v029-release",
+  "run": 2,
+  "reward": 0.4406,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__UY72u52",
+  "logs": "ocamlformat-v029-release/muse-spark-1.3/run-2"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "ocamlformat-v029-release",
+  "run": 3,
+  "reward": 0.279,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__9VcKnQB",
+  "logs": "ocamlformat-v029-release/muse-spark-1.3/run-3"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "pugixml-v116-release",
+  "run": 1,
+  "reward": 0.9159,
+  "solved": 0,
+  "trial": "pugixml-v116-release__U6iU4pj",
+  "logs": "pugixml-v116-release/muse-spark-1.3/run-1"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "pugixml-v116-release",
+  "run": 2,
+  "reward": 0.9159,
+  "solved": 0,
+  "trial": "pugixml-v116-release__HYvNnoP",
+  "logs": "pugixml-v116-release/muse-spark-1.3/run-2"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "pugixml-v116-release",
+  "run": 3,
+  "reward": 0.9159,
+  "solved": 0,
+  "trial": "pugixml-v116-release__JLyig3k",
+  "logs": "pugixml-v116-release/muse-spark-1.3/run-3"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "tml-v1332-release",
+  "run": 1,
+  "reward": 0.9677,
+  "solved": 0,
+  "trial": "tml-v1332-release__HB3Ss25",
+  "logs": "tml-v1332-release/muse-spark-1.3/run-1"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "tml-v1332-release",
+  "run": 2,
+  "reward": 0.9806,
+  "solved": 0,
+  "trial": "tml-v1332-release__EaN9Cyg",
+  "logs": "tml-v1332-release/muse-spark-1.3/run-2"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "tml-v1332-release",
+  "run": 3,
+  "reward": 0.9277,
+  "solved": 0,
+  "trial": "tml-v1332-release__6BdrLhc",
+  "logs": "tml-v1332-release/muse-spark-1.3/run-3"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "toml11-v440-release",
+  "run": 1,
+  "reward": 0.7368,
+  "solved": 0,
+  "trial": "toml11-v440-release__Sa4jxEn",
+  "logs": "toml11-v440-release/muse-spark-1.3/run-1"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "toml11-v440-release",
+  "run": 2,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "toml11-v440-release__bKdiJEK",
+  "logs": "toml11-v440-release/muse-spark-1.3/run-2"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "toml11-v440-release",
+  "run": 3,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "toml11-v440-release__MfKPUb6",
+  "logs": "toml11-v440-release/muse-spark-1.3/run-3"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "zod-v46-release",
+  "run": 1,
+  "reward": 0.6961,
+  "solved": 0,
+  "trial": "zod-v46-release__zjQw7dh",
+  "logs": "zod-v46-release/muse-spark-1.3/run-1"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "zod-v46-release",
+  "run": 2,
+  "reward": 0.5704,
+  "solved": 0,
+  "trial": "zod-v46-release__Ewd3zXv",
+  "logs": "zod-v46-release/muse-spark-1.3/run-2"
+ },
+ {
+  "model": "Muse Spark 1.3",
+  "task": "zod-v46-release",
+  "run": 3,
+  "reward": 0.732,
+  "solved": 0,
+  "trial": "zod-v46-release__C9frxoZ",
+  "logs": "zod-v46-release/muse-spark-1.3/run-3"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "comrak-v059-release",
+  "run": 1,
+  "reward": 0.5892,
+  "solved": 0,
+  "trial": "comrak-v059-release__mzcEB4M",
+  "logs": "comrak-v059-release/muse-wonder-1.0/run-1"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "comrak-v059-release",
+  "run": 2,
+  "reward": 0.6401,
+  "solved": 0,
+  "trial": "comrak-v059-release__2AVtXfZ",
+  "logs": "comrak-v059-release/muse-wonder-1.0/run-2"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "comrak-v059-release",
+  "run": 3,
+  "reward": 0.6437,
+  "solved": 0,
+  "trial": "comrak-v059-release__WMaRNyK",
+  "logs": "comrak-v059-release/muse-wonder-1.0/run-3"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "fmt-v1220-release",
+  "run": 1,
+  "reward": 0.8161,
+  "solved": 0,
+  "trial": "fmt-v1220-release__5PcdVTs",
+  "logs": "fmt-v1220-release/muse-wonder-1.0/run-1"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "fmt-v1220-release",
+  "run": 2,
+  "reward": 0.6554,
+  "solved": 0,
+  "trial": "fmt-v1220-release__GNSZTrb",
+  "logs": "fmt-v1220-release/muse-wonder-1.0/run-2"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "fmt-v1220-release",
+  "run": 3,
+  "reward": 0.7536,
+  "solved": 0,
+  "trial": "fmt-v1220-release__ryp5Uvd",
+  "logs": "fmt-v1220-release/muse-wonder-1.0/run-3"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "jq-v182-release",
+  "run": 1,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "jq-v182-release__SLfcHBU",
+  "logs": "jq-v182-release/muse-wonder-1.0/run-1"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "jq-v182-release",
+  "run": 2,
+  "reward": 0.3221,
+  "solved": 0,
+  "trial": "jq-v182-release__hSDwZxm",
+  "logs": "jq-v182-release/muse-wonder-1.0/run-2"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "jq-v182-release",
+  "run": 3,
+  "reward": 0.4216,
+  "solved": 0,
+  "trial": "jq-v182-release__x82NY9v",
+  "logs": "jq-v182-release/muse-wonder-1.0/run-3"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "markdig-v142-release",
+  "run": 1,
+  "reward": 0.278,
+  "solved": 0,
+  "trial": "markdig-v142-release__jwbH3AH",
+  "logs": "markdig-v142-release/muse-wonder-1.0/run-1"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "markdig-v142-release",
+  "run": 2,
+  "reward": 0.315,
+  "solved": 0,
+  "trial": "markdig-v142-release__AZpYbNn",
+  "logs": "markdig-v142-release/muse-wonder-1.0/run-2"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "markdig-v142-release",
+  "run": 3,
+  "reward": 0.2561,
+  "solved": 0,
+  "trial": "markdig-v142-release__8sAMA6N",
+  "logs": "markdig-v142-release/muse-wonder-1.0/run-3"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "minijinja-v302-release",
+  "run": 1,
+  "reward": 0.6546,
+  "solved": 0,
+  "trial": "minijinja-v302-release__HXHbnWn",
+  "logs": "minijinja-v302-release/muse-wonder-1.0/run-1"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "minijinja-v302-release",
+  "run": 2,
+  "reward": 0.6556,
+  "solved": 0,
+  "trial": "minijinja-v302-release__cMKgCCR",
+  "logs": "minijinja-v302-release/muse-wonder-1.0/run-2"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "minijinja-v302-release",
+  "run": 3,
+  "reward": 0.6823,
+  "solved": 0,
+  "trial": "minijinja-v302-release__whch6Uu",
+  "logs": "minijinja-v302-release/muse-wonder-1.0/run-3"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "ocamlformat-v029-release",
+  "run": 1,
+  "reward": 0.3457,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__m8BnP5F",
+  "logs": "ocamlformat-v029-release/muse-wonder-1.0/run-1"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "ocamlformat-v029-release",
+  "run": 2,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__Jy4N9d5",
+  "logs": "ocamlformat-v029-release/muse-wonder-1.0/run-2"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "ocamlformat-v029-release",
+  "run": 3,
+  "reward": 0.4572,
+  "solved": 0,
+  "trial": "ocamlformat-v029-release__5d73tSA",
+  "logs": "ocamlformat-v029-release/muse-wonder-1.0/run-3"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "pugixml-v116-release",
+  "run": 1,
+  "reward": 0.9159,
+  "solved": 0,
+  "trial": "pugixml-v116-release__GxbpxCF",
+  "logs": "pugixml-v116-release/muse-wonder-1.0/run-1"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "pugixml-v116-release",
+  "run": 2,
+  "reward": 0.9159,
+  "solved": 0,
+  "trial": "pugixml-v116-release__iEE2aCi",
+  "logs": "pugixml-v116-release/muse-wonder-1.0/run-2"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "pugixml-v116-release",
+  "run": 3,
+  "reward": 0.9159,
+  "solved": 0,
+  "trial": "pugixml-v116-release__XFDdg9R",
+  "logs": "pugixml-v116-release/muse-wonder-1.0/run-3"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "tml-v1332-release",
+  "run": 1,
+  "reward": 0.9806,
+  "solved": 0,
+  "trial": "tml-v1332-release__DMxAYNn",
+  "logs": "tml-v1332-release/muse-wonder-1.0/run-1"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "tml-v1332-release",
+  "run": 2,
+  "reward": 0.9742,
+  "solved": 0,
+  "trial": "tml-v1332-release__CzcdtF2",
+  "logs": "tml-v1332-release/muse-wonder-1.0/run-2"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "tml-v1332-release",
+  "run": 3,
+  "reward": 0.9806,
+  "solved": 0,
+  "trial": "tml-v1332-release__kcA6JBy",
+  "logs": "tml-v1332-release/muse-wonder-1.0/run-3"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "toml11-v440-release",
+  "run": 1,
+  "reward": 0.7134,
+  "solved": 0,
+  "trial": "toml11-v440-release__VkDaRbx",
+  "logs": "toml11-v440-release/muse-wonder-1.0/run-1"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "toml11-v440-release",
+  "run": 2,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "toml11-v440-release__xL7b2ka",
+  "logs": "toml11-v440-release/muse-wonder-1.0/run-2"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "toml11-v440-release",
+  "run": 3,
+  "reward": 0.0,
+  "solved": 0,
+  "trial": "toml11-v440-release__seUEaSZ",
+  "logs": "toml11-v440-release/muse-wonder-1.0/run-3"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "zod-v46-release",
+  "run": 1,
+  "reward": 0.7495,
+  "solved": 0,
+  "trial": "zod-v46-release__kUSRXD3",
+  "logs": "zod-v46-release/muse-wonder-1.0/run-1"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "zod-v46-release",
+  "run": 2,
+  "reward": 0.8217,
+  "solved": 0,
+  "trial": "zod-v46-release__AqJcFXd",
+  "logs": "zod-v46-release/muse-wonder-1.0/run-2"
+ },
+ {
+  "model": "Muse Wonder 1.0",
+  "task": "zod-v46-release",
+  "run": 3,
+  "reward": 0.8029,
+  "solved": 0,
+  "trial": "zod-v46-release__T7QaeqP",
+  "logs": "zod-v46-release/muse-wonder-1.0/run-3"
+ }
+]

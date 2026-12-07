@@ -1,0 +1,17 @@
+{
+    "task": {
+        "path": "tasks/zod-v46-release"
+    },
+    "trial_name": "zod-v46-release__eJ2cSGy",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-opus-zod-v46-release",
+    "agent": {
+        "name": "claude_agent:ClaudeAgent",
+        "kwargs": {
+            "effort": "medium"
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "cbf06820-6f36-4849-b4f7-0de9a3e35d5b"
+}

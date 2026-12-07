@@ -1,0 +1,19 @@
+{
+    "task": {
+        "path": "tasks/markdig-v142-release"
+    },
+    "trial_name": "markdig-v142-release__YA6hrjp",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-agy-markdig-v142-release",
+    "agent_timeout_multiplier": 4.0,
+    "agent": {
+        "name": "agy_agent:AgyAgent",
+        "kwargs": {
+            "effort": "medium",
+            "timeout_sec": 3600
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "b07409e2-8fc0-41fb-80fb-e7857e852fe0"
+}

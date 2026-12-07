@@ -1,0 +1,20 @@
+{
+ "mcpServers": {
+  "task": {
+   "command": "python3",
+   "args": [
+    "/home/user/DataOrigin/swe-evo-50/harness/cli_root/sandbox_mcp.py",
+    "--container",
+    "ac59b676bd6f",
+    "--context",
+    "default",
+    "--log-dir",
+    "/home/user/DataOrigin/swe-evo-tb/jobs/mx-agy-jq-v182-release/jq-v182-release__wkqXw2H/agent/session/tools",
+    "--workdir",
+    "/workspace/repo",
+    "--max-actions",
+    "300"
+   ]
+  }
+ }
+}

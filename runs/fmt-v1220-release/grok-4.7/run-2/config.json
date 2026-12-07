@@ -1,0 +1,19 @@
+{
+    "task": {
+        "path": "tasks/fmt-v1220-release"
+    },
+    "trial_name": "fmt-v1220-release__tQuuwMu",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-grok60-fmt-v1220-release",
+    "agent_timeout_multiplier": 2.2,
+    "agent": {
+        "name": "grok_agent:GrokAgent",
+        "kwargs": {
+            "effort": "medium",
+            "timeout_sec": 3600
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "06eb2ddc-0cb6-441f-aaed-c19762dcc0e0"
+}

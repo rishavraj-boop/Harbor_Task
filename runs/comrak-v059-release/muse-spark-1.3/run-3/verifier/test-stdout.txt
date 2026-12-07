@@ -1,0 +1,13 @@
+{
+ "reward": 0.2928,
+ "features": {
+  "attributes-and-directives": 0.091,
+  "math-and-autolink": 0.314,
+  "commonmark-html-and-output": 0.356,
+  "obsidian-callouts-comments-wikilinks": 0.162,
+  "plugins-cancel-heex": 0.667,
+  "sourcepos": 0.167
+ },
+ "regression": 1.0
+}
+reward 0.2928

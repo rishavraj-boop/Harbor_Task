@@ -1,0 +1,20 @@
+{
+ "model": "gpt-6.1-sol",
+ "effort": "medium",
+ "cli_version": "0.162.1",
+ "completed": false,
+ "timed_out": true,
+ "accepted": false,
+ "wall_seconds": 2402.1,
+ "elapsed_seconds": 2401.432,
+ "shell_calls": 92,
+ "usage": {},
+ "api_equivalent_usd": 0.0,
+ "prices_per_mtok": {
+  "input": 2.0,
+  "cached_input": 0.2,
+  "output": 10.0
+ },
+ "session_id": "01a1672d-b134-7c62-bb48-97ac727f042c",
+ "errors": []
+}

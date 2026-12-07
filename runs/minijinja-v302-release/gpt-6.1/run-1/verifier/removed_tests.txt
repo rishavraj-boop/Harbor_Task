@@ -1,0 +1,3 @@
+minijinja/tests/test_tuples.rs (5 fns)
+minijinja/tests/test_value.rs (4 fns)
+minijinja/tests/test_vm.rs

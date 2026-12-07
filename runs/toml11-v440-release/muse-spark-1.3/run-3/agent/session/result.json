@@ -1,0 +1,14 @@
+{
+ "returned_model_ids": [
+  "muse-spark-1.3"
+ ],
+ "completed": false,
+ "terminal": null,
+ "final_response": "",
+ "usage": null,
+ "errors": [],
+ "exit_code": 137,
+ "timed_out": true,
+ "elapsed_seconds": 2400.795,
+ "requested_model_id": "muse-spark-1.3"
+}

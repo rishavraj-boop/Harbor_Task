@@ -1,0 +1,12 @@
+{
+ "reward": 0.3715,
+ "features": {
+  "parser-fixes": 0.311,
+  "links-and-html": 0.176,
+  "emphasis-and-emoji": 0.387,
+  "definition-lists": 0.16,
+  "normalize-and-roundtrip": 0.366,
+  "gfm-strict-tables": 0.845
+ },
+ "regression": 0.9927
+}

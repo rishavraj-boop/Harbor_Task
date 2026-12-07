@@ -1,0 +1,33 @@
+{
+ "returned_model_ids": [
+  "muse-spark-1.3"
+ ],
+ "completed": false,
+ "terminal": null,
+ "final_response": "",
+ "usage": null,
+ "errors": [
+  {
+   "command_id": "fb6747f8-5917-4cac-88d7-356398c949dc",
+   "event": {
+    "kind": "failed",
+    "reason": "No such file or directory (os error 2); requested absolute path \"/workspace/repo/include/toml11/error_info.hpp\"; resolved candidate \"/workspace/repo/include/toml11/error_info.hpp\"; Active Workspace Root \"/home/runner/work\". Relative paths resolve from the Active Workspace Root. Shell `cd`/`workdir` affects only that shell call and does not change this root. Absolute paths may be used only when the current filesystem policy allows them.",
+    "task_id": "01a20645-8cb3-7282-b9a5-614ab72c6f8c"
+   },
+   "kind": "task_lifecycle",
+   "run_stream": {
+    "id": "fb6747f8-5917-4cac-88d7-356398c949dc",
+    "kind": "run"
+   },
+   "task_id": "01a20645-8cb3-7282-b9a5-614ab72c6f8c",
+   "task_stream": {
+    "id": "01a20645-8cb3-7282-b9a5-614ab72c6f8c",
+    "kind": "task"
+   }
+  }
+ ],
+ "exit_code": 137,
+ "timed_out": true,
+ "elapsed_seconds": 2400.797,
+ "requested_model_id": "muse-spark-1.3"
+}

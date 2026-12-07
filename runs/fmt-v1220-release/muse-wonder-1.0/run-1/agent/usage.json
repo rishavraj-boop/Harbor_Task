@@ -1,0 +1,51 @@
+{
+ "model": "muse-wonder-1.0",
+ "effort": "medium",
+ "cli_version": "Muse Code 1.4.7 (1.4.7-R6101.1)",
+ "completed": false,
+ "timed_out": true,
+ "wall_seconds": 2401.0,
+ "shell_calls": 194,
+ "usage": null,
+ "returned_model_ids": [
+  "muse-wonder-1.0"
+ ],
+ "errors": [
+  {
+   "command_id": "d003f647-5fbb-42e2-832c-a30809292e96",
+   "event": {
+    "kind": "failed",
+    "reason": "No such file or directory (os error 2); requested absolute path \"/workspace/spec/RELEASE-NOTES.md\"; resolved candidate \"/workspace/spec/RELEASE-NOTES.md\"; Active Workspace Root \"/home/runner/work\". Relative paths resolve from the Active Workspace Root. Shell `cd`/`workdir` affects only that shell call and does not change this root. Absolute paths may be used only when the current filesystem policy allows them.",
+    "task_id": "01a20622-7fc5-7ad2-a30b-05718c2db456"
+   },
+   "kind": "task_lifecycle",
+   "run_stream": {
+    "id": "d003f647-5fbb-42e2-832c-a30809292e96",
+    "kind": "run"
+   },
+   "task_id": "01a20622-7fc5-7ad2-a30b-05718c2db456",
+   "task_stream": {
+    "id": "01a20622-7fc5-7ad2-a30b-05718c2db456",
+    "kind": "task"
+   }
+  },
+  {
+   "command_id": "d003f647-5fbb-42e2-832c-a30809292e96",
+   "event": {
+    "kind": "failed",
+    "reason": "No such file or directory (os error 2); requested absolute path \"/workspace/spec/INTERFACE-NOTES.md\"; resolved candidate \"/workspace/spec/INTERFACE-NOTES.md\"; Active Workspace Root \"/home/runner/work\". Relative paths resolve from the Active Workspace Root. Shell `cd`/`workdir` affects only that shell call and does not change this root. Absolute paths may be used only when the current filesystem policy allows them.",
+    "task_id": "01a20622-7fd8-7072-b566-fa92ad85235d"
+   },
+   "kind": "task_lifecycle",
+   "run_stream": {
+    "id": "d003f647-5fbb-42e2-832c-a30809292e96",
+    "kind": "run"
+   },
+   "task_id": "01a20622-7fd8-7072-b566-fa92ad85235d",
+   "task_stream": {
+    "id": "01a20622-7fd8-7072-b566-fa92ad85235d",
+    "kind": "task"
+   }
+  }
+ ]
+}

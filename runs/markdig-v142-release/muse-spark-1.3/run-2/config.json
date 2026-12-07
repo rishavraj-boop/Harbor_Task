@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "tasks/markdig-v142-release"
+    },
+    "trial_name": "markdig-v142-release__UQn6mtN",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-spark-markdig-v142-release",
+    "agent": {
+        "name": "muse_agent:MuseAgent",
+        "model_name": "muse-spark-1.3"
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "dfe09878-8e2e-46ca-b799-5ac89071dff2"
+}

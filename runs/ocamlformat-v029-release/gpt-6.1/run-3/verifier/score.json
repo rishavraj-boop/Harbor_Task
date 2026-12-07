@@ -1,0 +1,10 @@
+{
+ "reward": 0.2518,
+ "features": {
+  "ahrefs-profile": 0.225,
+  "default-profile": 0.167,
+  "janestreet-profile": 0.417,
+  "ocamlformat-profile": 0.205
+ },
+ "regression": 0.9937
+}

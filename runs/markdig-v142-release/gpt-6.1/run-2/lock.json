@@ -1,0 +1,40 @@
+{
+    "schema_version": 2,
+    "task": {
+        "name": "markdig-v142-release",
+        "version": "0.1.0",
+        "type": "local",
+        "digest": "sha256:da51dd9d7da09781827975cdcf1d0e9807d71d5d0852be50c5c65cbc3441fb2c",
+        "path": "tasks/markdig-v142-release"
+    },
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent": {
+        "name": "gpt_agent:Gpt61Agent",
+        "model_name": "gpt-6.1-sol",
+        "skills": [],
+        "resume_trajectory": false,
+        "extra_allowed_hosts": [],
+        "kwargs": {
+            "effort": "medium"
+        },
+        "mcp_servers": []
+    },
+    "bridge_inputs": {},
+    "skills": [],
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders",
+        "force_build": false,
+        "delete": true,
+        "stream": false,
+        "cpu_enforcement_policy": "auto",
+        "memory_enforcement_policy": "auto",
+        "extra_docker_compose": [],
+        "kwargs": {},
+        "extra_allowed_hosts": []
+    },
+    "verifier": {
+        "disable": false,
+        "environment_mode": "separate"
+    }
+}

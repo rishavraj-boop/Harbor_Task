@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "tasks/markdig-v142-release"
+    },
+    "trial_name": "markdig-v142-release__8sAMA6N",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-wonder-markdig-v142-release",
+    "agent": {
+        "name": "muse_agent:MuseAgent",
+        "model_name": "muse-wonder-1.0"
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "88ea7ad3-7201-46a4-bda6-3e834090b309"
+}

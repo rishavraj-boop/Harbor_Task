@@ -1,0 +1,18 @@
+{
+    "task": {
+        "path": "tasks/jq-v182-release"
+    },
+    "trial_name": "jq-v182-release__jtKTkJH",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/gpt61-jq-v182-release",
+    "agent": {
+        "name": "gpt_agent:Gpt61Agent",
+        "model_name": "gpt-6.1-sol",
+        "kwargs": {
+            "effort": "medium"
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "eb0f6321-38a9-4777-b4eb-0314552d0e7d"
+}

@@ -1,0 +1,47 @@
+{
+ "model": "claude-fable-5-1",
+ "effort": "medium",
+ "cli_version": "2.1.301",
+ "completed": true,
+ "timed_out": false,
+ "accepted": true,
+ "wall_seconds": 1402.1,
+ "elapsed_seconds": 1402.094,
+ "shell_calls": 40,
+ "usage": {
+  "input_tokens": 1282,
+  "cache_creation_input_tokens": 150363,
+  "cache_read_input_tokens": 3831944,
+  "output_tokens": 73587,
+  "output_tokens_details": {
+   "thinking_tokens": 26271
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 150363,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "api_equivalent_usd": 7.6574,
+ "prices_per_mtok": {
+  "input": 10.0,
+  "output": 50.0,
+  "cache_read": 0.25,
+  "cache_write": 12.5,
+  "cache_write_1h": 20.0
+ },
+ "returned_model_ids": [
+  "claude-fable-5-1"
+ ],
+ "session_id": "8b8cac98-1e5f-4411-8b44-0ec20c9114cb",
+ "errors": [],
+ "identity_ok_ignoring_synthetic": true
+}

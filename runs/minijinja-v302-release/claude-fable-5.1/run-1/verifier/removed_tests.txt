@@ -1,0 +1,10 @@
+minijinja/tests/test_filters.rs
+minijinja/tests/test_lexer.rs (3 fns)
+minijinja/tests/test_tuples.rs
+minijinja/tests/test_state.rs (20 fns)
+minijinja/tests/test_vm.rs
+minijinja/tests/test_parser.rs (1 fns)
+minijinja/tests/test_templates.rs
+minijinja/tests/test_loader.rs
+minijinja/tests/test_value.rs (25 fns)
+minijinja/tests/test_macros.rs (8 fns)

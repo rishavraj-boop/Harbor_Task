@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "tasks/fmt-v1220-release"
+    },
+    "trial_name": "fmt-v1220-release__gD9gqkx",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-spark-fmt-v1220-release",
+    "agent": {
+        "name": "muse_agent:MuseAgent",
+        "model_name": "muse-spark-1.3"
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "a38d94f1-ed5d-4018-b1d8-99742a2b23dd"
+}

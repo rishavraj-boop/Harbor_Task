@@ -1,0 +1,26 @@
+{
+ "returned_model_ids": [
+  "muse-spark-1.3"
+ ],
+ "completed": false,
+ "terminal": "failed",
+ "final_response": "",
+ "usage": null,
+ "errors": [
+  {
+   "command_id": "10a3c47f-21af-4128-bbd9-ce76eacca835",
+   "kind": "run_terminal",
+   "reason": "invalid run configuration: Required MCP server `task` failed during startup: the process could not be started or the server could not be reached.",
+   "run_stream": {
+    "id": "10a3c47f-21af-4128-bbd9-ce76eacca835",
+    "kind": "run"
+   },
+   "terminal": "failed",
+   "text": ""
+  }
+ ],
+ "exit_code": 1,
+ "timed_out": false,
+ "elapsed_seconds": 0.985,
+ "requested_model_id": "muse-spark-1.3"
+}

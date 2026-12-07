@@ -1,0 +1,19 @@
+{
+    "task": {
+        "path": "tasks/minijinja-v302-release"
+    },
+    "trial_name": "minijinja-v302-release__w4Jk5rQ",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-grok60-minijinja-v302-release",
+    "agent_timeout_multiplier": 2.2,
+    "agent": {
+        "name": "grok_agent:GrokAgent",
+        "kwargs": {
+            "effort": "medium",
+            "timeout_sec": 3600
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "a736a207-c2f2-47a4-8530-4810fd461288"
+}

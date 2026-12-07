@@ -1,0 +1,18 @@
+{
+    "task": {
+        "path": "tasks/minijinja-v302-release"
+    },
+    "trial_name": "minijinja-v302-release__r2uPtFr",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/gpt61-minijinja-v302-release",
+    "agent": {
+        "name": "gpt_agent:Gpt61Agent",
+        "model_name": "gpt-6.1-sol",
+        "kwargs": {
+            "effort": "medium"
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "d04762fc-1277-4353-b816-20100102dfa5"
+}
