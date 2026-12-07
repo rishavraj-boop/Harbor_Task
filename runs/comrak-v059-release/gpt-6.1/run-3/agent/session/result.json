@@ -1,0 +1,23 @@
+{
+  "session_id": "01a251ad-0b23-7593-a214-51fb966612b7",
+  "returned_model_ids": [],
+  "requested_model_id": "gpt-6.1-sol",
+  "completed": true,
+  "final_response": "Updated the 0.59.0 manifest/API, extensions, parser/rendering behavior, plugins, cancellation, source positions, CLI, and regression tests.\n\nValidation:\n- `cargo test --offline`: 569 passed, 1 ignored; 203 doctests passed.\n- No-default-feature tests and syntect-fancy check passed.\n- Fuzz check blocked by uncached `libfuzzer-sys`.\n- Full all-feature run timed out during doctests.\n\nRemoved build artifacts.",
+  "tools": null,
+  "usage": {
+    "input_tokens": 11635961,
+    "cached_input_tokens": 11450240,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 51492,
+    "reasoning_output_tokens": 17648
+  },
+  "errors": [],
+  "exit_code": 0,
+  "timed_out": false,
+  "elapsed_seconds": 2367.263,
+  "identity_evidence": "explicit CLI model request; response ID unavailable",
+  "identity_valid": true,
+  "tool_inventory_valid": true,
+  "accepted": true
+}

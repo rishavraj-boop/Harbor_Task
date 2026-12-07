@@ -1,0 +1,26 @@
+{
+ "model": "gpt-6.1-sol",
+ "effort": "medium",
+ "cli_version": "0.162.1",
+ "completed": true,
+ "timed_out": false,
+ "accepted": true,
+ "wall_seconds": 2368.0,
+ "elapsed_seconds": 2367.263,
+ "shell_calls": 89,
+ "usage": {
+  "input_tokens": 11635961,
+  "cached_input_tokens": 11450240,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 51492,
+  "reasoning_output_tokens": 17648
+ },
+ "api_equivalent_usd": 3.1764,
+ "prices_per_mtok": {
+  "input": 2.0,
+  "cached_input": 0.2,
+  "output": 10.0
+ },
+ "session_id": "01a251ad-0b23-7593-a214-51fb966612b7",
+ "errors": []
+}

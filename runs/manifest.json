@@ -545,9 +545,10 @@
   "run": 1,
   "reward": 0.7431,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine"
+  "trial": "comrak-v059-release__becUMaQ",
+  "logs": "comrak-v059-release/gpt-6.1/run-1",
+  "note": "logs are from a GPT-6.1 rerun on 2026-12-07 (same model, medium effort) that scored 0.7305; the reward in results.csv is from the original scored run on the other machine",
+  "logs_reward": 0.7305
  },
  {
   "model": "GPT-6.1",
@@ -555,9 +556,10 @@
   "run": 2,
   "reward": 0.751,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine"
+  "trial": "comrak-v059-release__aSSJVx2",
+  "logs": "comrak-v059-release/gpt-6.1/run-2",
+  "note": "logs are from a GPT-6.1 rerun on 2026-12-07 (same model, medium effort) that scored 0.7343; the reward in results.csv is from the original scored run on the other machine",
+  "logs_reward": 0.7343
  },
  {
   "model": "GPT-6.1",
@@ -565,9 +567,10 @@
   "run": 3,
   "reward": 0.77,
   "solved": 0,
-  "trial": null,
-  "logs": null,
-  "note": "reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine"
+  "trial": "comrak-v059-release__MUsQKLU",
+  "logs": "comrak-v059-release/gpt-6.1/run-3",
+  "note": "logs are from a GPT-6.1 rerun on 2026-12-07 (same model, medium effort) that scored 0.7241; the reward in results.csv is from the original scored run on the other machine",
+  "logs_reward": 0.7241
  },
  {
   "model": "GPT-6.1",
@@ -784,7 +787,7 @@
   "solved": 0,
   "trial": null,
   "logs": null,
-  "note": "reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine"
+  "note": "reward only for now: GPT-6.1 rerun on this machine in progress; the scored run was made on another machine"
  },
  {
   "model": "GPT-6.1",
@@ -794,7 +797,7 @@
   "solved": 0,
   "trial": null,
   "logs": null,
-  "note": "reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine"
+  "note": "reward only for now: GPT-6.1 rerun on this machine in progress; the scored run was made on another machine"
  },
  {
   "model": "GPT-6.1",
@@ -804,7 +807,7 @@
   "solved": 0,
   "trial": null,
   "logs": null,
-  "note": "reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine"
+  "note": "reward only for now: GPT-6.1 rerun on this machine in progress; the scored run was made on another machine"
  },
  {
   "model": "GPT-6.1",

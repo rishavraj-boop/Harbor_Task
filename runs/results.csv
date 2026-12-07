@@ -1,7 +1,7 @@
 model,task,tier,run,reward,solved,wall_seconds,shell_calls,input_tokens,cache_read_tokens,cache_write_tokens,output_tokens,cost_usd,grader,logs,logs_note
-GPT-6.1,comrak-v059-release,Hard,1,0.7431,0,,,,,,,,project,,reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine
-GPT-6.1,comrak-v059-release,Hard,2,0.751,0,,,,,,,,project,,reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine
-GPT-6.1,comrak-v059-release,Hard,3,0.77,0,,,,,,,,project,,reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine
+GPT-6.1,comrak-v059-release,Hard,1,0.7431,0,,,,,,,,project,runs/comrak-v059-release/gpt-6.1/run-1,"logs are from a GPT-6.1 rerun on 2026-12-07 (same model, medium effort) that scored 0.7305; the reward in results.csv is from the original scored run on the other machine"
+GPT-6.1,comrak-v059-release,Hard,2,0.751,0,,,,,,,,project,runs/comrak-v059-release/gpt-6.1/run-2,"logs are from a GPT-6.1 rerun on 2026-12-07 (same model, medium effort) that scored 0.7343; the reward in results.csv is from the original scored run on the other machine"
+GPT-6.1,comrak-v059-release,Hard,3,0.77,0,,,,,,,,project,runs/comrak-v059-release/gpt-6.1/run-3,"logs are from a GPT-6.1 rerun on 2026-12-07 (same model, medium effort) that scored 0.7241; the reward in results.csv is from the original scored run on the other machine"
 GPT-6.1,fmt-v1220-release,Medium,1,0.8393,0,,,,,,,,project,runs/fmt-v1220-release/gpt-6.1/run-1,logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine (logged run scored 0.9018)
 GPT-6.1,fmt-v1220-release,Medium,2,0.8036,0,,,,,,,,project,runs/fmt-v1220-release/gpt-6.1/run-2,logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine (logged run scored 0.9018)
 GPT-6.1,fmt-v1220-release,Medium,3,0.8393,0,,,,,,,,project,runs/fmt-v1220-release/gpt-6.1/run-3,logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine (logged run scored 0.8661)
@@ -23,9 +23,9 @@ GPT-6.1,pugixml-v116-release,Easy,3,0.95,0,,,,,,,,project,runs/pugixml-v116-rele
 GPT-6.1,tml-v1332-release,Easy,1,0.9806,0,,,,,,,,project,runs/tml-v1332-release/gpt-6.1/run-1,logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine
 GPT-6.1,tml-v1332-release,Easy,2,0.9742,0,,,,,,,,project,runs/tml-v1332-release/gpt-6.1/run-2,logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine (logged run scored 0.9806)
 GPT-6.1,tml-v1332-release,Easy,3,0.9806,0,,,,,,,,project,runs/tml-v1332-release/gpt-6.1/run-3,logs are from the local GPT-6.1 run on this machine; the reward in results.csv is from the scored run on the other machine (logged run scored 0.9342)
-GPT-6.1,toml11-v440-release,Hard,1,0.7613,0,,,,,,,,project,,reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine
-GPT-6.1,toml11-v440-release,Hard,2,0.7527,0,,,,,,,,project,,reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine
-GPT-6.1,toml11-v440-release,Hard,3,0.7613,0,,,,,,,,project,,reward only: the local GPT-6.1 runs on comrak failed before starting (network outage) and toml11 was never run locally; the scored runs were made on another machine
+GPT-6.1,toml11-v440-release,Hard,1,0.7613,0,,,,,,,,project,,reward only for now: GPT-6.1 rerun on this machine in progress; the scored run was made on another machine
+GPT-6.1,toml11-v440-release,Hard,2,0.7527,0,,,,,,,,project,,reward only for now: GPT-6.1 rerun on this machine in progress; the scored run was made on another machine
+GPT-6.1,toml11-v440-release,Hard,3,0.7613,0,,,,,,,,project,,reward only for now: GPT-6.1 rerun on this machine in progress; the scored run was made on another machine
 GPT-6.1,zod-v46-release,Medium,1,0.7069,0,1882.5,59,189092,5831808,0,31294,1.8575,project,runs/zod-v46-release/gpt-6.1/run-1,
 GPT-6.1,zod-v46-release,Medium,2,0.8219,0,2003.4,83,258413,11255808,0,50911,3.2771,project,runs/zod-v46-release/gpt-6.1/run-2,
 GPT-6.1,zod-v46-release,Medium,3,0.7967,0,2290.0,61,193676,6302976,0,30782,1.9558,project,runs/zod-v46-release/gpt-6.1/run-3,
