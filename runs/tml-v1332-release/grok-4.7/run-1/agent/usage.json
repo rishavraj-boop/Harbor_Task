@@ -1,0 +1,42 @@
+{
+ "model": "grok-4.7",
+ "effort": "medium",
+ "cli_version": "grok 1.0.62 (1474f9cbdd91) [stable]",
+ "completed": true,
+ "timed_out": false,
+ "accepted": true,
+ "stop_reason": "end_turn",
+ "wall_seconds": 3013.5,
+ "elapsed_seconds": 3013.183,
+ "shell_calls": 147,
+ "usage": {
+  "input_tokens": 716846,
+  "output_tokens": 157521,
+  "cache_read_input_tokens": 14375040,
+  "cache_creation_input_tokens": 0,
+  "reasoning_tokens": 117747
+ },
+ "api_equivalent_usd": 10.1993,
+ "cli_reported_cost_usd": 10.199342,
+ "cost_basis": "list price per request (docs.x.ai: $2 in / $0.50 cached / $6 out, doubled for 200k+ prompts)",
+ "end_event_usage": {
+  "input_tokens": 716846,
+  "cache_read_input_tokens": 14375040,
+  "cache_creation_input_tokens": 0,
+  "output_tokens": 157521,
+  "reasoning_tokens": 117747,
+  "total_tokens": 15249407
+ },
+ "returned_model_ids": [
+  "grok-4.7-build"
+ ],
+ "returned_model_id": "grok-4.7-build",
+ "identity_valid": true,
+ "tool_inventory_valid": true,
+ "tools_called": [
+  "search_tool",
+  "use_tool"
+ ],
+ "session_id": "a1554d50-ea87-458c-b682-dfcef70c6329",
+ "errors": []
+}

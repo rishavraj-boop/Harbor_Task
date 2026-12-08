@@ -1,0 +1,26 @@
+{
+ "model": "claude-fable-5-1",
+ "effort": "medium",
+ "cli_version": "2.1.301",
+ "completed": false,
+ "timed_out": true,
+ "accepted": false,
+ "wall_seconds": 2402.8,
+ "elapsed_seconds": 2403.094,
+ "shell_calls": 106,
+ "usage": {},
+ "api_equivalent_usd": null,
+ "prices_per_mtok": {
+  "input": 10.0,
+  "output": 50.0,
+  "cache_read": 0.25,
+  "cache_write": 12.5,
+  "cache_write_1h": 20.0
+ },
+ "returned_model_ids": [
+  "claude-fable-5-1"
+ ],
+ "session_id": "3575c8e9-f40e-4d3f-81d2-f6902cc1415b",
+ "errors": [],
+ "identity_ok_ignoring_synthetic": true
+}

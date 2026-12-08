@@ -1,0 +1,18 @@
+{
+ "argv": [
+  "/home/user/.local/bin/agy",
+  "--agent",
+  "taskshell",
+  "--model",
+  "gemini-4-argon-medium",
+  "--output-format",
+  "stream-json",
+  "-p",
+  "<prompt.txt>"
+ ],
+ "model": "gemini-4-argon-medium",
+ "timeout_seconds": 3600,
+ "cwd": "/home/user/agy_work/0efd1b6fc3d946d3b9314e160add2938",
+ "authentication": "agy sign-in (Google AI Ultra subscription); API keys stripped",
+ "permissions": "allow mcp(task/shell) only; no --dangerously-skip-permissions"
+}

@@ -1,0 +1,33 @@
+{
+ "argv": [
+  "/home/user/.grok/bin/grok",
+  "-p",
+  "<prompt.txt>",
+  "-m",
+  "grok-4.7",
+  "--reasoning-effort",
+  "medium",
+  "--output-format",
+  "streaming-json",
+  "--disallowed-tools",
+  "run_terminal_command,run_terminal_cmd,read_file,search_replace,list_dir,grep,grep_search,write,kill_command_or_subagent,kill_task,get_command_or_subagent_output,get_task_output,todo_write,spawn_subagent,task,scheduler_create,scheduler_delete,scheduler_list,monitor,workflow,enter_plan_mode,exit_plan_mode,ask_user_question,send_feedback,web_search,web_fetch,image_gen,image_edit,image_to_video,reference_to_video,lsp,Shell,Await,StrReplace,EditNotebook,Delete,ReadLints,SwitchMode,AskQuestion,CreatePlan,GenerateImage,GenerateVideo,CreateGoal,UpdateGoal,XSearch",
+  "--disable-web-search",
+  "--no-subagents",
+  "--no-plan",
+  "--trust",
+  "--no-auto-update",
+  "--permission-mode",
+  "bypassPermissions",
+  "--system-prompt-override",
+  "You are a software engineering agent solving the supplied repository task. Work independently until the requested implementation is complete or the available budget is exhausted. Inspect the starting code, make the necessary changes, and run relevant tests. All filesystem access and command execution must use the task shell tool; it executes in the isolated task container. You have no access to the host filesystem. Do not seek reference solutions or later upstream commits. Do not ask the user to complete the work. Leave the implementation in the working tree and give a concise final account of changes and tests. Be accurate about failures and unverified behavior. The task shell is an MCP tool: find it with search_tool (it is named task__shell) and call it through use_tool. Use it for all work; no other tool is available.",
+  "--max-turns",
+  "400",
+  "-s",
+  "811f90ef-de2e-4f75-975b-8aa2661589e0"
+ ],
+ "model": "grok-4.7",
+ "effort": "medium",
+ "timeout_seconds": 3600,
+ "session_id": "811f90ef-de2e-4f75-975b-8aa2661589e0",
+ "authentication": "grok login (subscription); API keys stripped"
+}

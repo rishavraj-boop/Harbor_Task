@@ -1,0 +1,20 @@
+fatal: detected dubious ownership in repository at '/workspace/repo'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /workspace/repo
+make  check-recursive
+make[1]: Entering directory '/workspace/repo'
+make[2]: Entering directory '/workspace/repo'
+fatal: detected dubious ownership in repository at '/workspace/repo'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /workspace/repo
+make  tests/man.test
+make[3]: Entering directory '/workspace/repo'
+make[3]: 'tests/man.test' is up to date.
+make[3]: Leaving directory '/workspace/repo'
+make  check-TESTS
+make[3]: Entering directory '/workspace/repo'
+make[4]: Entering directory '/workspace/repo'
+FAIL: tests/mantest
+FAIL: tests/jqtest

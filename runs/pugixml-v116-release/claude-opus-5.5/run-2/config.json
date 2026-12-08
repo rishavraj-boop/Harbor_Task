@@ -1,0 +1,17 @@
+{
+    "task": {
+        "path": "tasks/pugixml-v116-release"
+    },
+    "trial_name": "pugixml-v116-release__g9bmvvS",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-opus-pugixml-v116-release",
+    "agent": {
+        "name": "claude_agent:ClaudeAgent",
+        "kwargs": {
+            "effort": "medium"
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "32fe5ef5-efe5-4e5c-8a00-d5bcad8b55f4"
+}

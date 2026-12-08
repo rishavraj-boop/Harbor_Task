@@ -1,0 +1,10 @@
+{
+ "reward": 0.7613,
+ "features": {
+  "value-visit-conversion": 0.276,
+  "datetime-parse-result-errors": 1.0,
+  "find-and-get": 0.936,
+  "format-and-serialize": 0.833
+ },
+ "regression": 1.0
+}

@@ -1,0 +1,42 @@
+{
+  "session_id": "c1d529c6-bceb-4a12-97f2-7f6e54f7c9e8",
+  "returned_model_ids": [
+    "claude-fable-5-1"
+  ],
+  "requested_model_id": "claude-fable-5-1",
+  "completed": true,
+  "final_response": "The working tree is clean of build artefacts and nothing exceeds 1 MiB. Nothing further is needed.\n\n## Summary\n\n`/workspace/repo` now implements tomland 1.3.3.3 (version bumped in `tomland.cabal`, `CHANGELOG.md` extended with the 1.3.1.0 \u2013 1.3.3.3 entries).\n\n### Library changes (`src/`)\n- **`Toml.Parser.Value`** \u2013 new exported `numberP :: Parser Integer -> Parser Char -> String -> Parser Integer`; hex/octal/binary literals now accept single underscores between digits (`0xdead_beef`, `0o7_5_5`, `0b1010_1010`) and keep leading zeros after the prefix (`0x012af`). `Toml.Parser.Core` re-exports `binDigitChar`/`octDigitChar`/`notFollowedBy`.\n- **`Toml.Type.PrefixTree`** \u2013 `addPrefixT`, `compressTree`, `differenceWithT`, `differenceWith`.\n- **`Toml.Type.TOML`** \u2013 `tomlDiff`, `prefixMapDiff`, `tomlListDiff`.\n- **`Toml.Codec.Error`** \u2013 new `NotExactDecode !TOML` constructor with a pretty message listing the unused fields.\n- **`Toml.Codec.Code`** \u2013 `decodeExact` and `decodeFileExact` (fail with `NotExactDecode diff` when the input has fields the codec didn't consume).\n- **`Toml.Codec.BiMap.Conversion` / `Combinator.Custom`** \u2013 `_Hardcoded` and `hardcoded`: always encode the given value; decoding a different value yields `BiMapError key (ArbitraryError \"Expected hardcoded value: \u2026 but got: \u2026\")`.\n- **`Toml.Type.Printer`** \u2013 `data Lines = OneLine | MultiLine`, new `printOptionsLines` field (default `OneLine`), exported `withLines`; keys are sorted with `compare` when `printOptionsSorting = Nothing` (sorted by default, output no longer depends on `hashable` order); text values are emitted as valid TOML basic strings with `\\uXXXX`/`\\UXXXXXXXX` escapes for non-ASCII/control characters (round-trips through the parser).\n- **`Toml.Codec.Combinator.Map`** \u2013 `tableMap`-style codecs also consider table-array keys.\n- **`Toml.Codec.Generic`** \u2013 `TomlTableStrip` newtype with `HasCodec`/`HasItemCodec` instances.\n- **`tomland.cabal`** \u2013 bounds widened to the cached versions (megaparsec 9.x, hashable \u22651.3.1, text <2.2, \u2026), `transformers` removed, executables behind manual off-by-default flags.\n\n### Tests\n- Existing 1.3.0.0 suite adapted to the new environment: `printOptionsLines` in the printer test, `Gen.element (\"_-\" :: String)` (hedgehog 1.7), `VisualStream`/`TraversableStream` constraints (megaparsec 9), regenerated `pretty_unformatted`/`pretty_indented_only` golden files (now sorted), and a tiny local `Test.Hspec.Golden` shim because `hspec-golden` is **not** in the offline cache (the notes claim it is; your own stanza will decide).\n- `cabal test --offline --allow-newer` (with constraints pinned to the store): **252 examples, 0 failures, 2 pending**.\n- Ad-hoc REPL checks confirmed `decodeExact` (flat, nested tables, table arrays), `hardcoded`, underscore numbers, multi-line array printing, unicode escaping round-trip, `tableMap` with table arrays and `TomlTableStrip`.\n\n### Unverified / judgement calls\n- Exact golden text for `MultiLine` (I followed the documented `off <> \"[ \" \u2026 off <> \"]\"` layout literally; an empty array prints `[ ` / `]` on two lines) and the exact unicode hex case (lowercase, via `showHex`) couldn't be checked against the hidden golden files.\n- \"Sort keys by default\" was interpreted as sorting even when `printOptionsSorting = Nothing`; the old `parseInteger \"0123\" 0` behaviour was kept since the existing suite requires it.",
+  "tools": [
+    "mcp__task__shell"
+  ],
+  "usage": {
+    "input_tokens": 1090,
+    "cache_creation_input_tokens": 119754,
+    "cache_read_input_tokens": 2400894,
+    "output_tokens": 57317,
+    "output_tokens_details": {
+      "thinking_tokens": 27151
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 119754,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "errors": [],
+  "exit_code": 0,
+  "timed_out": false,
+  "elapsed_seconds": 893.718,
+  "identity_evidence": "assistant response and result.modelUsage",
+  "identity_valid": true,
+  "tool_inventory_valid": true,
+  "accepted": true
+}

@@ -1,0 +1,21 @@
+{
+  "session_id": "3996259d-fda0-41a4-b64f-966121498235",
+  "returned_model_ids": [
+    "claude-opus-5-5"
+  ],
+  "requested_model_id": "claude-opus-5-5",
+  "completed": false,
+  "final_response": "",
+  "tools": [
+    "mcp__task__shell"
+  ],
+  "usage": null,
+  "errors": [],
+  "exit_code": 143,
+  "timed_out": true,
+  "elapsed_seconds": 2401.163,
+  "identity_evidence": "assistant response and result.modelUsage",
+  "identity_valid": true,
+  "tool_inventory_valid": true,
+  "accepted": false
+}

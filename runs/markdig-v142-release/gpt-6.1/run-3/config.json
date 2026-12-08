@@ -1,0 +1,18 @@
+{
+    "task": {
+        "path": "tasks/markdig-v142-release"
+    },
+    "trial_name": "markdig-v142-release__6mfMSxi",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/gpt61-markdig-v142-release",
+    "agent": {
+        "name": "gpt_agent:Gpt61Agent",
+        "model_name": "gpt-6.1-sol",
+        "kwargs": {
+            "effort": "medium"
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "60c9fda8-b48c-40f3-9673-96858d8b3da7"
+}

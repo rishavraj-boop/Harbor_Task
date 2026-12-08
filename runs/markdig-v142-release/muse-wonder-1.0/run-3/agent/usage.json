@@ -1,0 +1,14 @@
+{
+ "model": "muse-wonder-1.0",
+ "effort": "medium",
+ "cli_version": "Muse Code 1.4.7 (1.4.7-R6101.1)",
+ "completed": false,
+ "timed_out": true,
+ "wall_seconds": 2402.3,
+ "shell_calls": 177,
+ "usage": null,
+ "returned_model_ids": [
+  "muse-wonder-1.0"
+ ],
+ "errors": []
+}

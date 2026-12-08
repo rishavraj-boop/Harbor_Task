@@ -1,0 +1,7 @@
+minijinja/tests/test_filters.rs
+minijinja/tests/test_state.rs (20 fns)
+minijinja/tests/test_value.rs (17 fns)
+minijinja/tests/test_tuples.rs (4 fns)
+minijinja/tests/test_vm.rs
+minijinja/tests/test_templates.rs
+minijinja/tests/test_macros.rs (7 fns)

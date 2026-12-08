@@ -1,0 +1,19 @@
+{
+    "task": {
+        "path": "tasks/comrak-v059-release"
+    },
+    "trial_name": "comrak-v059-release__x9kNKiM",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-grok60-comrak-v059-release",
+    "agent_timeout_multiplier": 2.2,
+    "agent": {
+        "name": "grok_agent:GrokAgent",
+        "kwargs": {
+            "effort": "medium",
+            "timeout_sec": 3600
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "f73a0463-3447-4dbc-9e96-4ce7c9ddd7b2"
+}

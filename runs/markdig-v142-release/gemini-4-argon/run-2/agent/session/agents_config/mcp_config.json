@@ -1,0 +1,20 @@
+{
+ "mcpServers": {
+  "task": {
+   "command": "python3",
+   "args": [
+    "/home/user/DataOrigin/swe-evo-50/harness/cli_root/sandbox_mcp.py",
+    "--container",
+    "d4af2570291c",
+    "--context",
+    "default",
+    "--log-dir",
+    "/home/user/DataOrigin/swe-evo-tb/jobs/mx-agy-markdig-v142-release/markdig-v142-release__YA6hrjp/agent/session/tools",
+    "--workdir",
+    "/workspace/repo",
+    "--max-actions",
+    "300"
+   ]
+  }
+ }
+}

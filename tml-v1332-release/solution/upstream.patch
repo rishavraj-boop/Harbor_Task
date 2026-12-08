@@ -1,0 +1,1907 @@
+diff --git a/cabal.project b/cabal.project
+new file mode 100644
+index 0000000..994d6c3
+--- /dev/null
++++ b/cabal.project
+@@ -0,0 +1,4 @@
++packages: .
++
++package tomland
++  flags: +build-readme +build-play-tomland
+diff --git a/examples/Main.hs b/examples/Main.hs
+index c39cf93..6030b71 100644
+--- a/examples/Main.hs
++++ b/examples/Main.hs
+@@ -8,8 +8,8 @@ module Main (main) where
+ import Control.Applicative ((<|>))
+ import Control.Arrow ((>>>))
+ import Data.ByteString (ByteString)
+-import Data.Hashable (Hashable)
+ import Data.HashSet (HashSet)
++import Data.Hashable (Hashable)
+ import Data.IntSet (IntSet)
+ import Data.List.NonEmpty (NonEmpty)
+ import Data.Map.Strict (Map)
+@@ -19,7 +19,7 @@ import Data.Time (fromGregorian)
+ import GHC.Generics (Generic)
+ 
+ import Toml (TomlCodec, TomlParseError (..), pretty, (.=), (<!>))
+-import Toml.Codec.Generic (ByteStringAsBytes (..), HasCodec (..), TomlTable (..),
++import Toml.Codec.Generic (ByteStringAsBytes (..), HasCodec (..), TomlTableStrip (..),
+                            stripTypeNameCodec)
+ import Toml.Type (TOML (..), Value (..))
+ import Toml.Type.Edsl (mkToml, table, (=:))
+@@ -84,12 +84,12 @@ data Colour
+ matchHex :: Colour -> Maybe Text
+ matchHex = \case
+     Hex t -> Just t
+-    _ -> Nothing
++    _     -> Nothing
+ 
+ matchRgb :: Colour -> Maybe Rgb
+ matchRgb = \case
+     RGB rgb -> Just rgb
+-    _ -> Nothing
++    _       -> Nothing
+ 
+ colourCodec :: Toml.Key -> TomlCodec Colour
+ colourCodec key =
+@@ -108,31 +108,48 @@ rgbCodec = Rgb
+     <*> Toml.int "green" .= rgbGreen
+     <*> Toml.int "blue"  .= rgbBlue
+ 
++newtype Inner = Inner
++    { val :: Text
++    } deriving stock (Show)
++
++innerCodec :: TomlCodec Inner
++innerCodec = Inner <$> Toml.text "val" .= val
++
++newtype MapWithList = MapWithList
++    { mapList :: Map Text [Inner]
++    } deriving stock (Show)
++
++mapWithListCodec :: TomlCodec MapWithList
++mapWithListCodec = MapWithList
++    <$> Toml.tableMap Toml._KeyText (Toml.list innerCodec) "mapList" .= mapList
++
+ data Test = Test
+-    { testB      :: !Bool
+-    , testI      :: !Int
+-    , testF      :: !Double
+-    , testS      :: !Text
+-    , testA      :: ![Text]
+-    , testNE     :: !(NonEmpty Text)
+-    , testNET    :: !(NonEmpty Int)
+-    , testM      :: !(Maybe Bool)
+-    , testX      :: !TestInside
+-    , testY      :: !(Maybe TestInside)
+-    , testEven   :: !Int
+-    , testN      :: !N
+-    , testC      :: !ColorScheme
+-    , testPair   :: !(Int, Text)
+-    , testTriple :: !(Int, Text, Bool)
+-    , testE1     :: !(Either Integer String)
+-    , testE2     :: !(Either String Double)
+-    , testStatus :: !UserStatus
+-    , users      :: ![User]
+-    , susers     :: !(Set User)
+-    , husers     :: !(HashSet User)
+-    , intset     :: !IntSet
+-    , payloads   :: !(Map Text Int)
+-    , colours    :: !(Map Text Colour)
++    { testB         :: !Bool
++    , testI         :: !Int
++    , testF         :: !Double
++    , testS         :: !Text
++    , testA         :: ![Text]
++    , testNE        :: !(NonEmpty Text)
++    , testNET       :: !(NonEmpty Int)
++    , testM         :: !(Maybe Bool)
++    , testX         :: !TestInside
++    , testY         :: !(Maybe TestInside)
++    , testEven      :: !Int
++    , testN         :: !N
++    , testC         :: !ColorScheme
++    , testPair      :: !(Int, Text)
++    , testTriple    :: !(Int, Text, Bool)
++    , testE1        :: !(Either Integer String)
++    , testE2        :: !(Either String Double)
++    , testStatus    :: !UserStatus
++    , users         :: ![User]
++    , susers        :: !(Set User)
++    , husers        :: !(HashSet User)
++    , intset        :: !IntSet
++    , payloads      :: !(Map Text Int)
++    , colours       :: !(Map Text Colour)
++    , tableList     :: !MapWithList
++    , testHardcoded :: !Text
+     }
+ 
+ 
+@@ -162,6 +179,8 @@ testT = Test
+     <*> Toml.arrayIntSet "intset" .= intset
+     <*> Toml.map (Toml.text "name") (Toml.int "payload") "payloads" .= payloads
+     <*> Toml.tableMap Toml._KeyText colourCodec "colours" .= colours
++    <*> mapWithListCodec .= tableList
++    <*> Toml.hardcoded "abc" Toml._Text "testHardcoded" .= testHardcoded
+   where
+     pairC :: TomlCodec (Int, Text)
+     pairC = Toml.pair (Toml.int "pNum") (Toml.text "pName")
+@@ -191,7 +210,7 @@ data Address = Address
+     { addressStreet :: !Text
+     , addressHouse  :: !Int
+     } deriving stock (Generic)
+-      deriving HasCodec via (TomlTable Address)
++      deriving HasCodec via (TomlTableStrip Address)
+ 
+ testGeneric :: TomlCodec GenericPerson
+ testGeneric = stripTypeNameCodec
+diff --git a/examples/biTest.toml b/examples/biTest.toml
+index 1dd578a..47d7d22 100644
+--- a/examples/biTest.toml
++++ b/examples/biTest.toml
+@@ -6,6 +6,9 @@ testA = [   "abacaba", "foo", 'bar'    ]
+ testNE = [ "nonEmpty" ]
+ testNET = [ {a = 1} ]
+ 
++testHardcoded = "abc"
++# testHardcoded = "cba"
++
+ testEven = 6
+ # testEven = 5
+ 
+@@ -59,3 +62,10 @@ password = "password"
+ yellow = "#FFFF00"
+ red    = { red = 255, green = 0, blue = 0 }
+ pink   = "#FFC0CB"
++
++[mapList]
++  [[mapList.k]]
++    val = "a"
++
++  [[mapList.k]]
++    val = "b"
+\ No newline at end of file
+diff --git a/examples/generic.toml b/examples/generic.toml
+index 16688de..66e4935 100644
+--- a/examples/generic.toml
++++ b/examples/generic.toml
+@@ -1,5 +1,5 @@
+ name = "foo"
+ 
+ [address]
+-    addressStreet = "Bar"
+-    addressHouse = 42
++    street = "Bar"
++    house = 42
+diff --git a/src/Toml.hs b/src/Toml.hs
+index a2a0dea..401496b 100644
+--- a/src/Toml.hs
++++ b/src/Toml.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ This module reexports all functionality of the @tomland@ package. It's
+ recommended to import this module qualified, like this:
+diff --git a/src/Toml/Codec.hs b/src/Toml/Codec.hs
+index 9cba00c..6bfd01c 100644
+--- a/src/Toml/Codec.hs
++++ b/src/Toml/Codec.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ This module provides utilities for implementing and using
+ bidirectional TOML codecs. The concept of bidirectional conversion in
+diff --git a/src/Toml/Codec/BiMap.hs b/src/Toml/Codec/BiMap.hs
+index 4b0e891..6e02aa7 100644
+--- a/src/Toml/Codec/BiMap.hs
++++ b/src/Toml/Codec/BiMap.hs
+@@ -6,12 +6,15 @@
+ {-# LANGUAGE Rank2Types          #-}
+ 
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
+-
+-Implementation of /Tagged Partial Bidirectional Isomorphism/. This
+-module contains the 'BiMap' type that represents conversion between
++Module                  : Toml.Codec.BiMap
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
++
++Implementation of /Tagged Partial Bidirectional Isomorphism/.
++This module contains the 'BiMap' type that represents conversion between
+ two types with the possibility of failure.
+ 
+ See "Toml.Codec.BiMap.Conversion" for examples of 'BiMap' with
+diff --git a/src/Toml/Codec/BiMap/Conversion.hs b/src/Toml/Codec/BiMap/Conversion.hs
+index 563c741..df6f73c 100644
+--- a/src/Toml/Codec/BiMap/Conversion.hs
++++ b/src/Toml/Codec/BiMap/Conversion.hs
+@@ -1,13 +1,17 @@
++{-# LANGUAGE CPP   #-}
+ {-# LANGUAGE GADTs #-}
+ 
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.BiMap.Conversion
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Implementations of 'BiMap' for specific Haskell types and TOML
+-values. Usually, you use codecs from the "Toml.Codec.Combinator"
+-module. You may need to use these 'BiMap's instead of codecs in the
++values. Usually, you use codecs from the "Toml.Codec.Combinator" module.
++You may need to use these 'BiMap's instead of codecs in the
+ following situations:
+ 
+ 1. When using 'Toml.Codec.Combinator.List.arrayOf' combinator (or similar).
+@@ -60,6 +64,7 @@ module Toml.Codec.BiMap.Conversion
+     , _Read
+     , _TextBy
+     , _Validate
++    , _Hardcoded
+ 
+       -- * 'Key's
+     , _KeyText
+@@ -423,7 +428,14 @@ values and 'AnyValue' as an array. Usually used as the
+ 
+ @since 0.5.0
+ -}
+-_HashSet :: (Eq a, Hashable a) => TomlBiMap a AnyValue -> TomlBiMap (HS.HashSet a) AnyValue
++_HashSet
++#if MIN_VERSION_hashable(1,4,0)
++  :: (Hashable a)
++#else
++  :: (Eq a, Hashable a)
++#endif
++  => TomlBiMap a AnyValue
++  -> TomlBiMap (HS.HashSet a) AnyValue
+ _HashSet bi = iso HS.toList HS.fromList >>> _Array bi
+ {-# INLINE _HashSet #-}
+ 
+@@ -549,6 +561,28 @@ _EnumBounded :: (Show a, Enum a, Bounded a) => TomlBiMap a AnyValue
+ _EnumBounded = _EnumBoundedText >>> _Text
+ {-# INLINE _EnumBounded #-}
+ 
++
++{- | 'BiMap' for hardcoded values.
++It returns the same value in case of success and 'ArbitraryError' in other case.
++
++@since 1.3.2.0
++-}
++_Hardcoded :: forall a . (Show a, Eq a) => a -> TomlBiMap a a
++_Hardcoded a = BiMap
++    { forward = const (Right a)
++    , backward = checkValue
++    }
++  where
++      checkValue :: a -> Either TomlBiMapError a
++      checkValue v = if v == a
++          then Right v
++          else Left (ArbitraryError msg)
++        where
++          msg :: Text
++          msg = "Value '" <> T.pack (show v)
++              <> "' doesn't align with the hardcoded value '"
++              <> T.pack (show a) <> "'"
++
+ ----------------------------------------------------------------------------
+ -- Keys
+ ----------------------------------------------------------------------------
+@@ -598,7 +632,7 @@ _KeyInt = BiMap
+ _Left :: (Show l, Show r) => TomlBiMap (Either l r) l
+ _Left = prism Left $ \case
+     Left l -> Right l
+-    x -> wrongConstructor "Left" x
++    x      -> wrongConstructor "Left" x
+ 
+ {- | 'BiMap' for 'Either' and its 'Right' part.
+ 
+@@ -607,7 +641,7 @@ _Left = prism Left $ \case
+ _Right :: (Show l, Show r) => TomlBiMap (Either l r) r
+ _Right = prism Right $ \case
+     Right r -> Right r
+-    x -> wrongConstructor "Right" x
++    x       -> wrongConstructor "Right" x
+ 
+ {- | 'BiMap' for 'Maybe' and its 'Just' part.
+ 
+@@ -616,4 +650,4 @@ _Right = prism Right $ \case
+ _Just :: Show r => TomlBiMap (Maybe r) r
+ _Just = prism Just $ \case
+     Just r -> Right r
+-    x -> wrongConstructor "Just" x
++    x      -> wrongConstructor "Just" x
+diff --git a/src/Toml/Codec/Code.hs b/src/Toml/Codec/Code.hs
+index 341b300..cfc3902 100644
+--- a/src/Toml/Codec/Code.hs
++++ b/src/Toml/Codec/Code.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Code
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Conversion from textual representation of @TOML@ values to the Haskell data
+ types by the given 'TomlCodec'.
+@@ -12,9 +15,11 @@ This module includes coding functions like 'decode' and 'encode'.
+ module Toml.Codec.Code
+        ( -- * Decode
+          decode
++       , decodeExact
+        , decodeValidation
+        , decodeFileEither
+        , decodeFile
++       , decodeFileExact
+          -- * Encode
+        , encode
+        , encodeToFile
+@@ -31,7 +36,7 @@ import Validation (Validation (..), validationToEither)
+ import Toml.Codec.Error (LoadTomlException (..), TomlDecodeError (..), prettyTomlDecodeErrors)
+ import Toml.Codec.Types (Codec (..), TomlCodec, TomlState (..))
+ import Toml.Parser (parse)
+-import Toml.Type (TOML (..))
++import Toml.Type (TOML (..), tomlDiff)
+ import Toml.Type.Printer (pretty)
+ 
+ import qualified Data.Text.IO as TIO
+@@ -55,6 +60,26 @@ provided codec.
+ decode :: TomlCodec a -> Text -> Either [TomlDecodeError] a
+ decode codec = validationToEither . decodeValidation codec
+ 
++{- | Convert textual representation of @TOML@ into user data type by the
++provided codec.
++
++Unlike 'decode', this function returns 'NotExactDecode' error in case if given
++@TOML@ has redundant fields and other elements.
++
++@since 1.3.2.0
++-}
++decodeExact :: TomlCodec a -> Text -> Either [TomlDecodeError] a
++decodeExact codec text = case parse text of
++    Left err -> Left [ParseError err]
++    Right toml -> case runTomlCodec codec toml of
++        Failure errs -> Left errs
++        Success a ->
++            let tomlExpected = execTomlCodec codec a
++                aDiff = tomlDiff toml tomlExpected in
++            if aDiff == mempty
++            then Right a
++            else Left [NotExactDecode aDiff]
++
+ {- | Similar to 'decodeValidation', but takes a path to a file with textual @TOML@
+ values from which it decodes them with the provided codec.
+ 
+@@ -79,6 +104,18 @@ decodeFileEither
+     -> m (Either [TomlDecodeError] a)
+ decodeFileEither codec = fmap validationToEither . decodeFileValidation codec
+ 
++{- | Similar to 'decodeExact', but takes a path to a file with textual @TOML@
++values from which it decodes them with the provided codec.
++
++@since 1.3.2.0
++-}
++decodeFileExact
++    :: forall a m . (MonadIO m)
++    => TomlCodec a
++    -> FilePath
++    -> m (Either [TomlDecodeError] a)
++decodeFileExact codec = fmap (decodeExact codec) . liftIO . TIO.readFile
++
+ {- | Similar to 'decodeFileEither', throws 'LoadTomlException' in case of parse
+ errors ('TomlDecodeError').
+ 
+diff --git a/src/Toml/Codec/Combinator.hs b/src/Toml/Codec/Combinator.hs
+index 2642ebb..6c59ed4 100644
+--- a/src/Toml/Codec/Combinator.hs
++++ b/src/Toml/Codec/Combinator.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Combinator
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Contains TOML-specific combinators for converting between TOML and user data
+ types.
+@@ -63,7 +66,7 @@ import Toml.Codec.Combinator.Tuple
+ TOML-specific combinators for converting between TOML and Haskell primitive
+ types, e.g. 'int' \<-\> 'Int', 'byteString' \<-\> 'ByteString'.
+ 
+-See the "Toml.Codec.Combinators.Primitive" module documentation for the overview
++See the "Toml.Codec.Combinator.Primitive" module documentation for the overview
+ table and more examples.
+ -}
+ 
+@@ -73,21 +76,21 @@ data types. TOML specification describes date and time primitives you
+ can use in your configuration. @tomland@ provides mapping of those
+ primitives to types from the @time@ library.
+ 
+-See the "Toml.Codec.Combinators.Time" module documentation for the overview
++See the "Toml.Codec.Combinator.Time" module documentation for the overview
+ table and more examples.
+ -}
+ 
+ {- $table
+ Combinators for the @TOML@ tables.
+ 
+-See the "Toml.Codec.Combinators.Table" module documentation for more examples.
++See the "Toml.Codec.Combinator.Table" module documentation for more examples.
+ -}
+ 
+ {- $list
+ TOML-specific combinators for converting between TOML and Haskell list-like data
+ types.
+ 
+-See the "Toml.Codec.Combinators.List" module documentation for the overview
++See the "Toml.Codec.Combinator.List" module documentation for the overview
+ table and more examples.
+ -}
+ 
+@@ -95,7 +98,7 @@ table and more examples.
+ TOML-specific combinators for converting between TOML and Haskell set-like data
+ types.
+ 
+-See the "Toml.Codec.Combinators.Set" module documentation for the overview
++See the "Toml.Codec.Combinator.Set" module documentation for the overview
+ table and more examples.
+ -}
+ 
+@@ -103,7 +106,7 @@ table and more examples.
+ TOML-specific combinators for converting between TOML and Haskell map-like data
+ types.
+ 
+-See the "Toml.Codec.Combinators.Map" module documentation for the overview
++See the "Toml.Codec.Combinator.Map" module documentation for the overview
+ table and more examples.
+ -}
+ 
+@@ -114,7 +117,7 @@ for them, but if you need to have tuples (e.g. for decoding different
+ constructors of sum types), you can find codecs from this module
+ helpful.
+ 
+-See the "Toml.Codec.Combinators.Tuple" module documentation for the overview
++See the "Toml.Codec.Combinator.Tuple" module documentation for the overview
+ table and more examples.
+ -}
+ 
+@@ -124,7 +127,7 @@ wrapper data types. These codecs are especially handy when you are implementing
+ the [Partial Options Monoid](https://medium.com/@jonathangfischoff/the-partial-options-monoid-pattern-31914a71fc67)
+ pattern.
+ 
+-See the "Toml.Codec.Combinators.Monoid" module documentation for the overview
++See the "Toml.Codec.Combinator.Monoid" module documentation for the overview
+ table and more examples.
+ -}
+ 
+@@ -137,7 +140,7 @@ before encoding. And 'enumBounded' is an automatical codec that uses 'Enum' and
+ 'Bounded' instances of the data type only and provides descriptive error
+ messages at the same time.
+ 
+-See the "Toml.Codec.Combinators.Custom" module documentation for the overview
++See the "Toml.Codec.Combinator.Custom" module documentation for the overview
+ table and more examples.
+ -}
+ 
+@@ -148,5 +151,5 @@ you don't need to implement your own codecs and can reuse existing
+ ones. But if you need something that library doesn't provide, you can
+ find functions in this module useful.
+ 
+-See the "Toml.Codec.Combinators.Common" module documentation for more examples.
++See the "Toml.Codec.Combinator.Common" module documentation for more examples.
+ -}
+diff --git a/src/Toml/Codec/Combinator/Common.hs b/src/Toml/Codec/Combinator/Common.hs
+index ae1b240..e5fdcb8 100644
+--- a/src/Toml/Codec/Combinator/Common.hs
++++ b/src/Toml/Codec/Combinator/Common.hs
+@@ -1,9 +1,12 @@
+ {-# LANGUAGE FlexibleContexts #-}
+ 
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Combinator.Common
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ This module implements common utilities for writing custom codecs
+ without diving into internal implementation details. Most of the time
+@@ -62,7 +65,6 @@ match BiMap{..} key = Codec input output
+         anyVal <- eitherToTomlState $ forward a
+         a <$ modify (insertKeyAnyVal key anyVal)
+ 
+-
+ {- | Throw error on 'Left', or perform a given action with 'Right'.
+ 
+ @since 1.3.0.0
+diff --git a/src/Toml/Codec/Combinator/Custom.hs b/src/Toml/Codec/Combinator/Custom.hs
+index 442525b..47d7c6f 100644
+--- a/src/Toml/Codec/Combinator/Custom.hs
++++ b/src/Toml/Codec/Combinator/Custom.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Combinator.Custom
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Contains TOML-specific custom combinators for converting between TOML and
+ special user data types.
+@@ -16,6 +19,7 @@ module Toml.Codec.Combinator.Custom
+       textBy
+     , read
+     , enumBounded
++    , hardcoded
+ 
+       -- * Validation
+     , validate
+@@ -24,10 +28,11 @@ module Toml.Codec.Combinator.Custom
+ 
+ import Prelude hiding (read)
+ 
++import Control.Category ((>>>))
+ import Data.Text (Text)
+ 
+ import Toml.Codec.BiMap (TomlBiMap)
+-import Toml.Codec.BiMap.Conversion (_EnumBounded, _Read, _TextBy, _Validate)
++import Toml.Codec.BiMap.Conversion (_EnumBounded, _Read, _TextBy, _Validate, _Hardcoded)
+ import Toml.Codec.Combinator.Common (match)
+ import Toml.Codec.Types (TomlCodec)
+ import Toml.Type.AnyValue (AnyValue)
+@@ -150,6 +155,32 @@ enumBounded :: (Bounded a, Enum a, Show a) => Key -> TomlCodec a
+ enumBounded = match _EnumBounded
+ {-# INLINE enumBounded #-}
+ 
++{- | Codec for hardcoded provided values and its 'BiMap'.
++
++If you want to decode a single key-value pair where only one value is allowed.
++Like in the example below:
++
++@
++scope = "all"
++@
++
++To decode that you could use the following function:
++
++@
++Toml.hardcoded "all" Toml._Text "scope"
++@
++
++in case if the value in @TOML@ is not the same as hardcoded, you will get the following error:
++
++@
++tomland decode error:  BiMap error in key 'scope' : Value '"foo"' doesn't align with the hardcoded value '"all"'
++@
++
++@since 1.3.2.0
++-}
++hardcoded :: (Show a, Eq a) => a -> TomlBiMap a AnyValue -> Key -> TomlCodec a
++hardcoded a aBm = match (_Hardcoded a >>> aBm)
++
+ {- | Codec that checks the 'BiMap' on the given predicate.
+ The predicate function returns the value, if the validation is successful, or
+ the 'Text' of the error that should be returned in case of validation failure.
+diff --git a/src/Toml/Codec/Combinator/List.hs b/src/Toml/Codec/Combinator/List.hs
+index 6d757b5..8a799e0 100644
+--- a/src/Toml/Codec/Combinator/List.hs
++++ b/src/Toml/Codec/Combinator/List.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Combinator.List
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ TOML-specific combinators for converting between TOML and Haskell list-like data
+ types.
+diff --git a/src/Toml/Codec/Combinator/Map.hs b/src/Toml/Codec/Combinator/Map.hs
+index 797919a..d15400c 100644
+--- a/src/Toml/Codec/Combinator/Map.hs
++++ b/src/Toml/Codec/Combinator/Map.hs
+@@ -1,11 +1,15 @@
+ {-# LANGUAGE ApplicativeDo   #-}
++{-# LANGUAGE CPP             #-}
+ {-# LANGUAGE PatternSynonyms #-}
+ {-# LANGUAGE TupleSections   #-}
+ 
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Combinator.Map
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ TOML-specific combinators for converting between TOML and Haskell Map-like data
+ types.
+@@ -71,8 +75,8 @@ import Prelude hiding (map)
+ import Control.Applicative (empty)
+ import Control.Monad (forM_)
+ import Control.Monad.State (gets, modify)
+-import Data.Hashable (Hashable)
+ import Data.HashMap.Strict (HashMap)
++import Data.Hashable (Hashable)
+ import Data.IntMap.Strict (IntMap)
+ import Data.List.NonEmpty (NonEmpty (..))
+ import Data.Map.Strict (Map)
+@@ -84,7 +88,7 @@ import Toml.Codec.BiMap (BiMap (..), TomlBiMap)
+ import Toml.Codec.Code (execTomlCodec)
+ import Toml.Codec.Combinator.Common (whenLeftBiMapError)
+ import Toml.Codec.Types (Codec (..), TomlCodec, TomlEnv, TomlState (..))
+-import Toml.Type.Key (pattern (:||), Key)
++import Toml.Type.Key (Key, pattern (:||))
+ import Toml.Type.TOML (TOML (..), insertTable, insertTableArrays)
+ 
+ import qualified Data.HashMap.Strict as HashMap
+@@ -234,7 +238,11 @@ If there's no key with the name @"myHashMap"@ then empty 'HashMap' is returned.
+ -}
+ hashMap
+     :: forall k v
++#if MIN_VERSION_hashable(1,4,0)
++    .  (Hashable k)
++#else
+     .  (Eq k, Hashable k)
++#endif
+     => TomlCodec k  -- ^ Codec for 'HashMap' keys
+     -> TomlCodec v  -- ^ Codec for 'HashMap' values
+     -> Key          -- ^ TOML key where 'HashMap' is stored
+@@ -258,7 +266,11 @@ key2 = "value2"
+ -}
+ tableHashMap
+     :: forall k v
++#if MIN_VERSION_hashable(1,4,0)
++    .  (Hashable k)
++#else
+     .  (Eq k, Hashable k)
++#endif
+     => TomlBiMap Key k
+     -- ^ Bidirectional converter between TOML 'Key's and 'HashMap' keys
+     -> (Key -> TomlCodec v)
+@@ -374,7 +386,8 @@ internalTableMap
+     -> Key
+     -- ^ Table name for Map
+     -> TomlCodec map
+-internalTableMap emptyMap toListMap fromListMap keyBiMap valCodec tableName = Codec input output
++internalTableMap emptyMap toListMap fromListMap keyBiMap valCodec tableName =
++    Codec input output
+   where
+     input :: TomlEnv map
+     input = \t -> case Prefix.lookup tableName $ tomlTables t of
+@@ -382,7 +395,8 @@ internalTableMap emptyMap toListMap fromListMap keyBiMap valCodec tableName = Co
+         Just toml ->
+             let valKeys = HashMap.keys $ tomlPairs toml
+                 tableKeys = fmap (:|| []) $ HashMap.keys $ tomlTables toml
+-            in fmap fromListMap $ for (valKeys <> tableKeys) $ \key ->
++                tableArrayKey = HashMap.keys $ tomlTableArrays toml
++            in fmap fromListMap $ for (valKeys <> tableKeys <> tableArrayKey) $ \key ->
+                 whenLeftBiMapError key (forward keyBiMap key) $ \k ->
+                     (k,) <$> codecRead (valCodec key) toml
+ 
+diff --git a/src/Toml/Codec/Combinator/Monoid.hs b/src/Toml/Codec/Combinator/Monoid.hs
+index fc8037d..25b6032 100644
+--- a/src/Toml/Codec/Combinator/Monoid.hs
++++ b/src/Toml/Codec/Combinator/Monoid.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Combinator.Monoid
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ TOML-specific combinators for converting between TOML and Haskell 'Monoid'
+ wrapper data types. These codecs are especially handy when you are implementing
+diff --git a/src/Toml/Codec/Combinator/Primitive.hs b/src/Toml/Codec/Combinator/Primitive.hs
+index cc95549..6d98421 100644
+--- a/src/Toml/Codec/Combinator/Primitive.hs
++++ b/src/Toml/Codec/Combinator/Primitive.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Combinator.Primitive
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ TOML-specific combinators for converting between TOML and Haskell primitive
+ types, e.g. 'Int', 'ByteString'.
+diff --git a/src/Toml/Codec/Combinator/Set.hs b/src/Toml/Codec/Combinator/Set.hs
+index 7ea9b54..3d1e4d8 100644
+--- a/src/Toml/Codec/Combinator/Set.hs
++++ b/src/Toml/Codec/Combinator/Set.hs
+@@ -1,7 +1,12 @@
++{-# LANGUAGE CPP #-}
++
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Combinator.Set
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ TOML-specific combinators for converting between TOML and Haskell Set-like data
+ types.
+@@ -149,7 +154,11 @@ tomland decode error:  Key foo is not found
+ @since 0.5.0
+ -}
+ arrayHashSetOf
+-    :: (Hashable a, Eq a)
++#if MIN_VERSION_hashable(1,4,0)
++  :: (Hashable a)
++#else
++  :: (Eq a, Hashable a)
++#endif
+     => TomlBiMap a AnyValue
+     -> Key
+     -> TomlCodec (HashSet a)
+@@ -219,6 +228,15 @@ Decodes to an empty 'HashSet' in case of the missing field in @TOML@.
+ 
+ @since 1.2.0.0
+ -}
+-hashSet :: forall a . (Hashable a, Eq a) => TomlCodec a -> Key -> TomlCodec (HashSet a)
++hashSet 
++    :: forall a 
++#if MIN_VERSION_hashable(1,4,0)
++    .  (Hashable a)
++#else
++    .  (Eq a, Hashable a)
++#endif
++    => TomlCodec a 
++    -> Key 
++    -> TomlCodec (HashSet a)
+ hashSet codec key = dimap HS.toList HS.fromList (list codec key)
+ {-# INLINE hashSet #-}
+diff --git a/src/Toml/Codec/Combinator/Table.hs b/src/Toml/Codec/Combinator/Table.hs
+index 5bad38f..f056ae4 100644
+--- a/src/Toml/Codec/Combinator/Table.hs
++++ b/src/Toml/Codec/Combinator/Table.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Combinator.Table
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Contains TOML-specific combinators for converting between TOML and user data
+ types.
+diff --git a/src/Toml/Codec/Combinator/Time.hs b/src/Toml/Codec/Combinator/Time.hs
+index 2fcf8bf..63092f6 100644
+--- a/src/Toml/Codec/Combinator/Time.hs
++++ b/src/Toml/Codec/Combinator/Time.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Combinator.Time
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ TOML-specific combinators for converting between TOML and Haskell date and time
+ data types. TOML specification describes date and time primitives you
+diff --git a/src/Toml/Codec/Combinator/Tuple.hs b/src/Toml/Codec/Combinator/Tuple.hs
+index 3fb2bca..a26fa1c 100644
+--- a/src/Toml/Codec/Combinator/Tuple.hs
++++ b/src/Toml/Codec/Combinator/Tuple.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Combinator.Tuple
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ TOML-specific combinators for converting between TOML and Haskell tuples.
+ It's recommended to create your custom data types and implement codecs
+diff --git a/src/Toml/Codec/Di.hs b/src/Toml/Codec/Di.hs
+index db47646..7aa1913 100644
+--- a/src/Toml/Codec/Di.hs
++++ b/src/Toml/Codec/Di.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Di
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Forward and backward mapping functions and combinators (similar to profunctors).
+ 
+diff --git a/src/Toml/Codec/Error.hs b/src/Toml/Codec/Error.hs
+index e51c23b..b1c1468 100644
+--- a/src/Toml/Codec/Error.hs
++++ b/src/Toml/Codec/Error.hs
+@@ -1,9 +1,12 @@
+ {-# LANGUAGE DeriveAnyClass #-}
+ 
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Error
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Core error types, including 'TomlDecodeError' and 'LoadTomlException'.
+ 
+@@ -26,7 +29,8 @@ import GHC.Generics (Generic)
+ import Toml.Codec.BiMap (TomlBiMapError, prettyBiMapError)
+ import Toml.Parser (TomlParseError (..))
+ import Toml.Type.Key (Key (..))
+-import Toml.Type.Printer (prettyKey)
++import Toml.Type.TOML (TOML)
++import Toml.Type.Printer (prettyKey, pretty)
+ 
+ import qualified Data.Text as Text
+ 
+@@ -45,6 +49,11 @@ data TomlDecodeError
+       @since 1.3.0.0
+       -}
+     | ParseError !TomlParseError  -- ^ Exception during parsing
++    | NotExactDecode !TOML
++      {- ^ Unused field left in the decoded TOML.
++
++      @since 1.3.2.0
++      -}
+     deriving stock (Show, Eq, Generic)
+     deriving anyclass (NFData)
+ 
+@@ -69,7 +78,10 @@ prettyTomlDecodeError de = "tomland decode error:  " <> case de of
+     TableNotFound name -> "Table [" <> prettyKey name <> "] is not found"
+     TableArrayNotFound name -> "Table array [[" <> prettyKey name <> "]] is not found"
+     ParseError (TomlParseError msg) ->
+-        "Parse error during conversion from TOML to custom user type: \n  " <> msg
++        "Parse error during conversion from TOML to custom user type:\n  " <> msg
++    NotExactDecode toml ->
++        "The following fields are present in TOML but not used:\n"
++        <> pretty toml
+ 
+ {- | File loading error data type.
+ 
+diff --git a/src/Toml/Codec/Generic.hs b/src/Toml/Codec/Generic.hs
+index 64c65a9..1dfe6b1 100644
+--- a/src/Toml/Codec/Generic.hs
++++ b/src/Toml/Codec/Generic.hs
+@@ -1,4 +1,5 @@
+ {-# LANGUAGE AllowAmbiguousTypes  #-}
++{-# LANGUAGE CPP                  #-}
+ {-# LANGUAGE DataKinds            #-}
+ {-# LANGUAGE FlexibleContexts     #-}
+ {-# LANGUAGE FlexibleInstances    #-}
+@@ -10,9 +11,12 @@
+ {-# LANGUAGE UndecidableInstances #-}
+ 
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Generic
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ This module contains implementation of the 'Generic' TOML codec. If your
+ data types are big and nested, and you want to have codecs for them without writing a lot of
+@@ -128,14 +132,15 @@ module Toml.Codec.Generic
+ 
+          -- * Deriving Via
+        , TomlTable (..)
++       , TomlTableStrip (..)
+        ) where
+ 
+ import Data.ByteString (ByteString)
+ import Data.Char (isLower, toLower)
+ import Data.Coerce (coerce)
+-import Data.Hashable (Hashable)
+ import Data.HashMap.Strict (HashMap)
+ import Data.HashSet (HashSet)
++import Data.Hashable (Hashable)
+ import Data.IntMap.Strict (IntMap)
+ import Data.IntSet (IntSet)
+ import Data.Kind (Type)
+@@ -150,8 +155,8 @@ import Data.Text (Text)
+ import Data.Time (Day, LocalTime, TimeOfDay, ZonedTime)
+ import Data.Typeable (Typeable, typeRep)
+ import Data.Word (Word8)
+-import GHC.Generics ((:*:) (..), (:+:), C1, D1, Generic (..), K1 (..), M1 (..), Rec0, S1,
+-                     Selector (..))
++import GHC.Generics (C1, D1, Generic (..), K1 (..), M1 (..), Rec0, S1, Selector (..), (:*:) (..),
++                     (:+:))
+ import GHC.TypeLits (ErrorMessage (..), TypeError)
+ import Numeric.Natural (Natural)
+ 
+@@ -582,7 +587,12 @@ instance (Ord a, HasItemCodec a) => HasCodec (Set a) where
+     {-# INLINE hasCodec #-}
+ 
+ -- | @since 1.2.0.0
+-instance (Hashable a, Eq a, HasItemCodec a) => HasCodec (HashSet a) where
++#if MIN_VERSION_hashable(1,4,0)
++instance (Hashable a, HasItemCodec a)
++#else
++instance (Hashable a, Eq a, HasItemCodec a)
++#endif
++  => HasCodec (HashSet a) where
+     hasCodec = case hasItemCodec @a of
+         Left prim   -> Toml.arrayHashSetOf prim
+         Right codec -> Toml.hashSet codec
+@@ -620,7 +630,12 @@ fieldName =
+ 
+ @since 1.3.0.0
+ -}
+-instance (Hashable k, Eq k, HasCodec k, HasCodec v) => HasCodec (HashMap k v) where
++#if MIN_VERSION_hashable(1,4,0)
++instance (Hashable k, HasCodec k, HasCodec v)
++#else
++instance (Hashable k, Eq k, HasCodec k, HasCodec v)
++#endif
++  => HasCodec (HashMap k v) where
+     hasCodec = Toml.hashMap (hasCodec @k "key") (hasCodec @v "val")
+     {-# INLINE hasCodec #-}
+ 
+@@ -718,6 +733,39 @@ instance (Generic a, GenericCodec (Rep a)) => HasItemCodec (TomlTable a) where
+     hasItemCodec = Right $ Toml.diwrap $ genericCodec @a
+     {-# INLINE hasItemCodec #-}
+ 
++{- | @newtype@ for generic deriving of 'HasCodec' typeclass for custom data
++types that should be wrapped into a separate table.
++
++Similar to 'TomlTable' but also strips the data type name prefix from
++TOML keys.
++
++@personCodec@ from the 'TomlTable' comment corresponds to the TOML of
++the following structure:
++
++@
++name = "foo"
++[address]
++    street = \"Bar\"
++    house = 42
++@
++
++@since 1.3.2.0
++-}
++newtype TomlTableStrip a = TomlTableStrip
++    { unTomlTableStrip :: a
++    }
++
++-- | @since 1.3.2.0
++instance (Generic a, GenericCodec (Rep a), Typeable a) => HasCodec (TomlTableStrip a) where
++    hasCodec :: Key -> TomlCodec (TomlTableStrip a)
++    hasCodec = Toml.diwrap . Toml.table (stripTypeNameCodec @a)
++    {-# INLINE hasCodec #-}
++
++-- | @since 1.3.2.0
++instance (Generic a, GenericCodec (Rep a), Typeable a) => HasItemCodec (TomlTableStrip a) where
++    hasItemCodec = Right $ Toml.diwrap $ stripTypeNameCodec @a
++    {-# INLINE hasItemCodec #-}
++
+ {- $bytestring
+ There are two ways to encode 'ByteString' in TOML:
+ 
+diff --git a/src/Toml/Codec/Types.hs b/src/Toml/Codec/Types.hs
+index d879314..9a32c6b 100644
+--- a/src/Toml/Codec/Types.hs
++++ b/src/Toml/Codec/Types.hs
+@@ -2,12 +2,16 @@
+ {-# LANGUAGE MultiParamTypeClasses #-}
+ {-# LANGUAGE TupleSections         #-}
+ {-# LANGUAGE TypeFamilies          #-}
++{-# LANGUAGE TypeOperators         #-}
+ {-# LANGUAGE UndecidableInstances  #-}
+ 
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Codec.Types
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Contains general underlying monad for bidirectional conversion.
+ 
+diff --git a/src/Toml/Parser.hs b/src/Toml/Parser.hs
+index 7e25759..9362f9a 100644
+--- a/src/Toml/Parser.hs
++++ b/src/Toml/Parser.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Parser
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Parser for text to TOML AST.
+ 
+diff --git a/src/Toml/Parser/Core.hs b/src/Toml/Parser/Core.hs
+index 02589dd..b8c668e 100644
+--- a/src/Toml/Parser/Core.hs
++++ b/src/Toml/Parser/Core.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Parser.Core
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Core functions for TOML parser.
+ -}
+@@ -26,7 +29,7 @@ import Data.Void (Void)
+ 
+ import Text.Megaparsec (Parsec, anySingle, eof, errorBundlePretty, match, parse, satisfy, try,
+                         (<?>))
+-import Text.Megaparsec.Char (alphaNumChar, char, digitChar, eol, hexDigitChar, space, space1,
++import Text.Megaparsec.Char (alphaNumChar, char, digitChar, eol, hexDigitChar, octDigitChar, binDigitChar, space, space1,
+                              string, tab)
+ import Text.Megaparsec.Char.Lexer (binary, float, hexadecimal, octal, signed, skipLineComment,
+                                    symbol)
+diff --git a/src/Toml/Parser/Item.hs b/src/Toml/Parser/Item.hs
+index 1a06f45..5ed8866 100644
+--- a/src/Toml/Parser/Item.hs
++++ b/src/Toml/Parser/Item.hs
+@@ -1,7 +1,10 @@
+-{-|
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++{- |
++Module                  : Toml.Parser.Item
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ This module contains the definition of the 'TomlItem' data type which
+ represents either key-value pair or table name. This data type serves the
+diff --git a/src/Toml/Parser/Key.hs b/src/Toml/Parser/Key.hs
+index 343f922..34c97ea 100644
+--- a/src/Toml/Parser/Key.hs
++++ b/src/Toml/Parser/Key.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Parser.Key
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Parsers for keys and table names.
+ 
+diff --git a/src/Toml/Parser/String.hs b/src/Toml/Parser/String.hs
+index fe18c95..2bbb658 100644
+--- a/src/Toml/Parser/String.hs
++++ b/src/Toml/Parser/String.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Parser.String
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Parsers for strings in TOML format, including basic and literal strings
+ both singleline and multiline.
+diff --git a/src/Toml/Parser/Validate.hs b/src/Toml/Parser/Validate.hs
+index 527bd3f..4b09bf5 100644
+--- a/src/Toml/Parser/Validate.hs
++++ b/src/Toml/Parser/Validate.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Parser.Validate
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ This module contains functions that aggregate the result of
+ 'Toml.Parser.Item.tomlP' parser into 'TOML'. This approach allows to keep parser
+diff --git a/src/Toml/Parser/Value.hs b/src/Toml/Parser/Value.hs
+index f76985e..fd64ad7 100644
+--- a/src/Toml/Parser/Value.hs
++++ b/src/Toml/Parser/Value.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Parser.Value
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Parser for 'UValue'.
+ -}
+@@ -22,9 +25,12 @@ import Control.Applicative.Combinators (between, count, option, optional, sepBy1
+ import Data.Fixed (Pico)
+ import Data.Time (Day, LocalTime (..), TimeOfDay, ZonedTime (..), fromGregorianValid,
+                   makeTimeOfDayValid, minutesToTimeZone)
++import Data.String (fromString)
++
+ import Text.Read (readMaybe)
++import Text.Megaparsec (observing, parseMaybe)
+ 
+-import Toml.Parser.Core (Parser, binary, char, digitChar, hexadecimal, lexeme, octal, sc, signed,
++import Toml.Parser.Core (Parser, char, digitChar, hexDigitChar, octDigitChar, binDigitChar, hexadecimal, octal, binary, lexeme, sc, signed,
+                          string, text, try, (<?>))
+ import Toml.Parser.String (textP)
+ import Toml.Type (AnyValue, UValue (..), typeCheck)
+@@ -32,24 +38,54 @@ import Toml.Type (AnyValue, UValue (..), typeCheck)
+ 
+ -- | Parser for decimap 'Integer': included parsing of underscore.
+ decimalP :: Parser Integer
+-decimalP = zero <|> more
++decimalP = do
++        value <- observing $ try leadingZeroP
++        case value of
++          Left _ -> do
++            try more
++          Right _ -> 
++            fail "Leading zero."
++
+   where
+-    zero, more :: Parser Integer
+-    zero  = 0 <$ char '0'
++    leadingZeroP :: Parser String
++    leadingZeroP = do
++               count 1 (char '0') >>= (\_ -> some digitChar)
++
++    more :: Parser Integer
+     more  = check =<< readMaybe . concat <$> sepBy1 (some digitChar) (char '_')
+ 
+     check :: Maybe Integer -> Parser Integer
+     check = maybe (fail "Not an integer") pure
+ 
++
++
++-- | Parser for hexadecimal, octal and binary numbers : included parsing
++numberP :: Parser Integer -> Parser Char -> String -> Parser Integer
++numberP parseInteger parseDigit errorMessage = more
++  where
++    more :: Parser Integer
++    more = check =<< intValueMaybe . concat <$> sepBy1 (some parseDigit) (char '_')
++
++    intValueMaybe :: String -> Maybe Integer
++    intValueMaybe = parseMaybe parseInteger . fromString
++
++    check :: Maybe Integer -> Parser Integer
++    check = maybe (fail errorMessage) pure
++
++
++
+ -- | Parser for 'Integer' value.
+ integerP :: Parser Integer
+ integerP = lexeme (bin <|> oct <|> hex <|> dec) <?> "integer"
+   where
+     bin, oct, hex, dec :: Parser Integer
+-    bin = try (char '0' *> char 'b') *> binary      <?> "bin"
+-    oct = try (char '0' *> char 'o') *> octal       <?> "oct"
+-    hex = try (char '0' *> char 'x') *> hexadecimal <?> "hex"
++    bin = try (char '0' *> char 'b') *> binaryP      <?> "bin"
++    oct = try (char '0' *> char 'o') *> octalP       <?> "oct"
++    hex = try (char '0' *> char 'x') *> hexadecimalP <?> "hex"
+     dec = signed sc decimalP                        <?> "dec"
++    binaryP = numberP binary binDigitChar "Invalid binary number"
++    octalP  = numberP octal octDigitChar  "Invalid ocatl number"
++    hexadecimalP = numberP hexadecimal hexDigitChar "Invalid hexadecimal number"
+ 
+ -- | Parser for 'Double' value.
+ doubleP :: Parser Double
+diff --git a/src/Toml/Type.hs b/src/Toml/Type.hs
+index b14fff1..c588af1 100644
+--- a/src/Toml/Type.hs
++++ b/src/Toml/Type.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Type
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Core types for TOML AST.
+ -}
+diff --git a/src/Toml/Type/AnyValue.hs b/src/Toml/Type/AnyValue.hs
+index f82b454..6ef47e6 100644
+--- a/src/Toml/Type/AnyValue.hs
++++ b/src/Toml/Type/AnyValue.hs
+@@ -6,9 +6,12 @@
+ {-# LANGUAGE KindSignatures            #-}
+ 
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Type.AnyValue
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Existential wrapper over 'Value' type and matching functions.
+ 
+diff --git a/src/Toml/Type/Edsl.hs b/src/Toml/Type/Edsl.hs
+index 504c1c0..e0ca587 100644
+--- a/src/Toml/Type/Edsl.hs
++++ b/src/Toml/Type/Edsl.hs
+@@ -1,7 +1,10 @@
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Type.Edsl
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ This module introduces EDSL for manually specifying 'TOML' data types.
+ 
+diff --git a/src/Toml/Type/Key.hs b/src/Toml/Type/Key.hs
+index 65ea83d..2841a06 100644
+--- a/src/Toml/Type/Key.hs
++++ b/src/Toml/Type/Key.hs
+@@ -1,9 +1,12 @@
+ {-# LANGUAGE PatternSynonyms #-}
+ 
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Type.Key
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Implementation of key type. The type is used for key-value pairs and
+ table names.
+diff --git a/src/Toml/Type/PrefixTree.hs b/src/Toml/Type/PrefixTree.hs
+index 9df3300..31cb72c 100644
+--- a/src/Toml/Type/PrefixTree.hs
++++ b/src/Toml/Type/PrefixTree.hs
+@@ -2,9 +2,12 @@
+ {-# LANGUAGE PatternSynonyms #-}
+ 
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Type.PrefixTree
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Implementation of prefix tree for TOML AST.
+ 
+@@ -19,6 +22,8 @@ module Toml.Type.PrefixTree
+     , insertT
+     , lookupT
+     , toListT
++    , addPrefixT
++    , differenceWithT
+ 
+       -- * Prefix map that stores roots of 'PrefixTree'
+     , PrefixMap
+@@ -27,6 +32,7 @@ module Toml.Type.PrefixTree
+     , lookup
+     , fromList
+     , toList
++    , differenceWith
+     ) where
+ 
+ import Prelude hiding (lookup)
+@@ -67,6 +73,28 @@ data PrefixTree a
+ instance Semigroup (PrefixTree a) where
+     a <> b = foldl' (\tree (k, v) -> insertT k v tree) a (toListT b)
+ 
++{- | Push 'Prefix' inside the given 'PrefixTree'.
++
++@since 1.3.2.0
++-}
++addPrefixT :: Prefix -> PrefixTree a -> PrefixTree a
++addPrefixT pref = \case
++    Leaf k a -> Leaf (pref <> k) a
++    Branch k ma pma -> Branch (pref <> k) ma pma
++
++{- | Convert branches to 'Leaf' or remove them at all.
++
++@since 1.3.2.0
++-}
++compressTree :: PrefixTree a -> Maybe (PrefixTree a)
++compressTree = \case
++    l@(Leaf _ _) -> Just l
++    b@(Branch p ma pma) -> case HashMap.toList pma of
++        [] -> ma >>= \a -> Just (Leaf p a)
++        [(_, child)] -> case ma of
++            Just _ -> Just b
++            Nothing -> compressTree $ addPrefixT p child
++        _ : _ : _ -> Just b
+ 
+ {- | Creates a 'PrefixTree' of one key-value element.
+ 
+@@ -165,3 +193,53 @@ toListT (Branch pref ma prefMap) = case ma of
+ -}
+ toList :: PrefixMap a -> [(Key, a)]
+ toList = concatMap (\(p, tr) -> first (p <|) <$> toListT tr) . HashMap.toList
++
++{- | Difference of two 'PrefixMap's. Returns elements of the first 'PrefixMap'
++that are not existing in the second one.
++
++@since 1.3.2.0
++-}
++differenceWith :: (a -> b -> Maybe a) -> PrefixMap a -> PrefixMap b -> PrefixMap a
++differenceWith f = HashMap.differenceWith (differenceWithT f)
++
++{- | Difference of two 'PrefixTree's. Returns elements of the first 'PrefixTree'
++that are not existing in the second one.
++
++@since 1.3.2.0
++-}
++differenceWithT :: (a -> b -> Maybe a) -> PrefixTree a -> PrefixTree b -> Maybe (PrefixTree a)
++differenceWithT f pt1 pt2 = case (pt1, pt2) of
++    (Leaf k1 a, Leaf k2 b)
++        | k1 == k2 -> f a b >>= \aNew -> Just (Leaf k1 aNew)
++        | otherwise -> Just (Leaf k1 a)
++
++    (l@(Leaf k a), Branch p mb pmb) -> case keysDiff k p of
++        Equal -> mb >>= f a >>= \aNew -> Just (Leaf k aNew)
++        NoPrefix -> Just l
++        FstIsPref _ -> Just l
++        SndIsPref kSuf -> case HashMap.toList $ differenceWith f (single kSuf a) pmb of
++            -- zero elements
++            [] -> Nothing
++            -- our single key
++            [(_, aNew)] -> Just $ addPrefixT k aNew
++            -- shouldn't happen, but for some reasons
++            _ : _ : _ -> Nothing
++        Diff _ _ _ -> Just l
++
++    (br@(Branch p ma pma), Leaf k b) -> case keysDiff p k of
++        Equal -> compressTree $ Branch p (ma >>= \a -> f a b) pma
++        NoPrefix -> Just br
++        FstIsPref kSuf -> compressTree $ Branch p ma (differenceWith f pma $ single kSuf b)
++        SndIsPref _ -> Just br
++        Diff _ _ _ -> Just br
++
++    (b1@(Branch p1 ma pma), Branch p2 mb pmb) -> case keysDiff p1 p2 of
++        Equal -> compressTree $
++            Branch p1 (ma >>= \a -> mb >>= \b -> f a b) (differenceWith f pma pmb)
++        NoPrefix -> Just b1
++        FstIsPref p2Suf@(p2Head :|| _) -> compressTree $
++            Branch p1 ma (differenceWith f pma $ HashMap.singleton p2Head $ Branch p2Suf mb pmb)
++        SndIsPref p1Suf@(p1Head :|| _) -> case HashMap.lookup p1Head pmb of
++            Nothing -> Just b1
++            Just ch -> addPrefixT p2 <$> differenceWithT f (Branch p1Suf ma pma) ch
++        Diff _ _ _ -> Just b1
+diff --git a/src/Toml/Type/Printer.hs b/src/Toml/Type/Printer.hs
+index 2d351b1..c584569 100644
+--- a/src/Toml/Type/Printer.hs
++++ b/src/Toml/Type/Printer.hs
+@@ -1,9 +1,12 @@
+ {-# LANGUAGE TypeFamilies #-}
+ 
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Type.Printer
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Contains functions for pretty printing @toml@ types.
+ 
+@@ -12,21 +15,27 @@ Contains functions for pretty printing @toml@ types.
+ 
+ module Toml.Type.Printer
+        ( PrintOptions(..)
++       , Lines(..)
+        , defaultOptions
+        , pretty
+        , prettyOptions
+        , prettyKey
+        ) where
+ 
++import GHC.Exts (sortWith)
+ import Data.Bifunctor (first)
++import Data.Char (isAscii, ord)
+ import Data.Coerce (coerce)
+ import Data.Function (on)
+ import Data.HashMap.Strict (HashMap)
+-import Data.List (sortBy)
++import Data.List (sortBy, foldl')
+ import Data.List.NonEmpty (NonEmpty)
++import Data.Semigroup (stimes)
+ import Data.Text (Text)
+ import Data.Time (ZonedTime, defaultTimeLocale, formatTime)
+ 
++import Text.Printf (printf)
++
+ import Toml.Type.AnyValue (AnyValue (..))
+ import Toml.Type.Key (Key (..), Piece (..))
+ import Toml.Type.PrefixTree (PrefixMap, PrefixTree (..))
+@@ -38,6 +47,7 @@ import qualified Data.List.NonEmpty as NonEmpty
+ import qualified Data.Text as Text
+ 
+ 
++
+ {- | Configures the pretty printer.
+ 
+ @since 0.5.0
+@@ -54,6 +64,25 @@ data PrintOptions = PrintOptions
+       @since 1.1.0.0
+       -}
+     , printOptionsIndent  :: !Int
++    {- | How to print Array.
++      OneLine:
++
++      @
++      foo = [a, b]
++      @
++
++      MultiLine:
++
++      @
++      foo =
++          [ a
++          , b
++          ]
++      @
++
++      Default is 'OneLine'.
++    -}
++    , printOptionsLines :: !Lines
+     }
+ 
+ {- | Default printing options.
+@@ -64,7 +93,9 @@ data PrintOptions = PrintOptions
+ @since 0.5.0
+ -}
+ defaultOptions :: PrintOptions
+-defaultOptions = PrintOptions (Just compare) 2
++defaultOptions = PrintOptions (Just compare) 2 OneLine
++
++data Lines = OneLine | MultiLine
+ 
+ {- | Converts 'TOML' type into 'Data.Text.Text' (using 'defaultOptions').
+ 
+@@ -132,22 +163,39 @@ prettyKeyValue options i = mapOrdered (\kv -> [kvText kv]) options . HashMap.toL
+   where
+     kvText :: (Key, AnyValue) -> Text
+     kvText (k, AnyValue v) =
+-      tabWith options i <> prettyKey k <>  " = " <> valText v
++      tabWith options i <> prettyKey k <> " = " <> valText v
+ 
+     valText :: Value t -> Text
+     valText (Bool b)    = Text.toLower $ showText b
+     valText (Integer n) = showText n
+     valText (Double d)  = showDouble d
+-    valText (Text s)    = showText s
++    valText (Text s)    = showTextUnicode s
+     valText (Zoned z)   = showZonedTime z
+     valText (Local l)   = showText l
+     valText (Day d)     = showText d
+     valText (Hours h)   = showText h
+-    valText (Array a)   = "[" <> Text.intercalate ", " (map valText a) <> "]"
++    valText (Array a)   = withLines options valText a
+ 
+     showText :: Show a => a -> Text
+     showText = Text.pack . show
+ 
++
++    -- | Function encodes all non-ascii characters in TOML defined form using the isAscii function
++    showTextUnicode :: Text -> Text
++    showTextUnicode text = Text.pack $ show finalText
++      where
++        xss = Text.unpack text
++        finalText = foldl' (\acc (ch, asciiCh) -> acc ++ getCh ch asciiCh) "" asciiArr
++
++        asciiArr = zip xss $ asciiStatus xss
++
++        getCh :: Char -> Bool -> String
++        getCh ch True  = [ch] -- it is true ascii character
++        getCh ch False = printf "\\U%08x" (ord ch) :: String -- it is not true ascii character, it must be encoded
++
++        asciiStatus :: String -> [Bool]
++        asciiStatus = map isAscii
++
+     showDouble :: Double -> Text
+     showDouble d | isInfinite d && d < 0 = "-inf"
+                  | isInfinite d = "inf"
+@@ -220,10 +268,18 @@ tabWith PrintOptions{..} n = Text.replicate (n * printOptionsIndent) " "
+ mapOrdered :: ((Key, v) -> [t]) -> PrintOptions -> [(Key, v)] -> [t]
+ mapOrdered f options = case printOptionsSorting options of
+     Just sorter -> concatMap f . sortBy (sorter `on` fst)
+-    Nothing     -> concatMap f
++    Nothing     -> concatMap f . sortWith fst
+ 
+ -- Adds next part of the table name to the accumulator.
+ addPrefix :: Key -> Text -> Text
+ addPrefix key = \case
+     "" -> prettyKey key
+     prefix -> prefix <> "." <> prettyKey key
++
++withLines :: PrintOptions -> (Value t -> Text) -> [Value t] -> Text
++withLines PrintOptions{..} valTxt a = case printOptionsLines of
++    OneLine -> "[" <> Text.intercalate ", " (map valTxt a) <> "]"
++    MultiLine -> off <> "[ " <> Text.intercalate (off <> ", ") (map valTxt a) <> off <> "]"
++  where
++    off :: Text
++    off = "\n" <> stimes printOptionsIndent " "
+diff --git a/src/Toml/Type/TOML.hs b/src/Toml/Type/TOML.hs
+index 58b45c5..f1b90ff 100644
+--- a/src/Toml/Type/TOML.hs
++++ b/src/Toml/Type/TOML.hs
+@@ -1,9 +1,12 @@
+ {-# LANGUAGE DeriveAnyClass #-}
+ 
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Type.TOML
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Type of TOML AST. This is intermediate representation of TOML parsed from text.
+ -}
+@@ -14,6 +17,8 @@ module Toml.Type.TOML
+        , insertKeyAnyVal
+        , insertTable
+        , insertTableArrays
++
++       , tomlDiff
+        ) where
+ 
+ import Control.DeepSeq (NFData)
+@@ -27,6 +32,7 @@ import Toml.Type.PrefixTree (PrefixMap)
+ import Toml.Type.Value (Value)
+ 
+ import qualified Data.HashMap.Strict as HashMap
++import qualified Data.List.NonEmpty as NE
+ import qualified Toml.Type.PrefixTree as Prefix
+ 
+ 
+@@ -142,3 +148,41 @@ insertTableArrays k arr toml = toml
+     { tomlTableArrays = HashMap.insert k arr (tomlTableArrays toml)
+     }
+ {-# INLINE insertTableArrays #-}
++
++{- | Difference of two 'TOML's. Returns elements of the first 'TOML' that are
++not existing in the second one.
++
++@since 1.3.2.0
++-}
++tomlDiff :: TOML -> TOML -> TOML
++tomlDiff t1 t2 = TOML
++    { tomlPairs = HashMap.difference (tomlPairs t1) (tomlPairs t2)
++    , tomlTables = prefixMapDiff (tomlTables t1) (tomlTables t2)
++    , tomlTableArrays = HashMap.differenceWith interTomlsDiff
++        (tomlTableArrays t1)
++        (tomlTableArrays t2)
++    }
++  where
++    interTomlsDiff :: NonEmpty TOML -> NonEmpty TOML -> Maybe (NonEmpty TOML)
++    interTomlsDiff tl1 tl2 = NE.nonEmpty $ tomlListDiff (NE.toList tl1) (NE.toList tl2)
++{-# INLINE tomlDiff #-}
++
++{- | Difference of two 'PrefixMap's. Returns elements of the first 'PrefixMap'
++that are not existing in the second one.
++
++@since 1.3.2.0
++-}
++prefixMapDiff :: PrefixMap TOML -> PrefixMap TOML -> PrefixMap TOML
++prefixMapDiff = Prefix.differenceWith $ \toml1 toml2 -> let diff = tomlDiff toml1 toml2 in
++    if diff == mempty
++    then Nothing
++    else Just diff
++
++
++tomlListDiff :: [TOML] -> [TOML] -> [TOML]
++tomlListDiff [] _ = []
++tomlListDiff ts [] = ts
++tomlListDiff (t1:t1s) (t2:t2s) = let diff = tomlDiff t1 t2 in
++    if diff == mempty
++    then tomlListDiff t1s t2s
++    else diff : tomlListDiff t1s t2s
+diff --git a/src/Toml/Type/UValue.hs b/src/Toml/Type/UValue.hs
+index 167e83d..2df56fd 100644
+--- a/src/Toml/Type/UValue.hs
++++ b/src/Toml/Type/UValue.hs
+@@ -1,9 +1,12 @@
+ {-# LANGUAGE GADTs #-}
+ 
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Type.UValue
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ Intermediate untype value representation used for parsing.
+ 
+diff --git a/src/Toml/Type/Value.hs b/src/Toml/Type/Value.hs
+index a79d81a..3502094 100644
+--- a/src/Toml/Type/Value.hs
++++ b/src/Toml/Type/Value.hs
+@@ -7,9 +7,12 @@
+ {-# LANGUAGE TypeOperators      #-}
+ 
+ {- |
+-Copyright: (c) 2018-2020 Kowainik
+-SPDX-License-Identifier: MPL-2.0
+-Maintainer: Kowainik <xrom.xkov@gmail.com>
++Module                  : Toml.Type.Value
++Copyright               : (c) 2018-2022 Kowainik
++SPDX-License-Identifier : MPL-2.0
++Maintainer              : Kowainik <xrom.xkov@gmail.com>
++Stability               : Stable
++Portability             : Portable
+ 
+ GADT value for TOML.
+ 
+diff --git a/tomland.cabal b/tomland.cabal
+index b69fbd6..e1e1f7f 100644
+--- a/tomland.cabal
++++ b/tomland.cabal
+@@ -1,6 +1,6 @@
+ cabal-version:       2.4
+ name:                tomland
+-version:             1.3.0.0
++version:             1.3.3.3
+ synopsis:            Bidirectional TOML serialization
+ description:
+     Implementation of bidirectional TOML serialization. Simple codecs look like this:
+@@ -27,7 +27,7 @@ license:             MPL-2.0
+ license-file:        LICENSE
+ author:              Dmitrii Kovanikov, Veronika Romashkina
+ maintainer:          Kowainik <xrom.xkov@gmail.com>
+-copyright:           2018-2020 Kowainik
++copyright:           2018-2023 Kowainik
+ category:            TOML, Text, Configuration
+ build-type:          Simple
+ extra-doc-files:     README.md
+@@ -36,15 +36,30 @@ extra-source-files:  test/golden/*.golden
+                      test/examples/*.toml
+ tested-with:         GHC == 8.4.4
+                      GHC == 8.6.5
+-                     GHC == 8.8.3
+-                     GHC == 8.10.1
++                     GHC == 8.8.4
++                     GHC == 8.10.7
++                     GHC == 9.0.2
++                     GHC == 9.2.7
++                     GHC == 9.4.4
++                     GHC == 9.6.3
++                     GHC == 9.8.1
+ 
+ source-repository head
+   type:                git
+   location:            https://github.com/kowainik/tomland.git
+ 
++flag build-readme
++  description:         Build README generator.
++  default:             False
++  manual:              True
++
++flag build-play-tomland
++  description:         Build play-tomland executable.
++  default:             False
++  manual:              True
++
+ common common-options
+-  build-depends:       base >= 4.11 && < 4.15
++  build-depends:       base >= 4.11 && < 4.21
+ 
+   ghc-options:         -Wall
+                        -Wcompat
+@@ -62,6 +77,9 @@ common common-options
+                        -Werror=missing-deriving-strategies
+   if impl(ghc >= 8.10)
+     ghc-options:       -Wunused-packages
++  if impl(ghc >= 9.2)
++    ghc-options:
++                       -Wredundant-bang-patterns
+ 
+   default-language:    Haskell2010
+   default-extensions:  DeriveGeneric
+@@ -115,23 +133,22 @@ library
+                            Toml.Type.UValue
+                            Toml.Type.Value
+ 
+-  build-depends:       bytestring ^>= 0.10
+-                     , containers >= 0.5.7 && < 0.7
+-                     , deepseq ^>= 1.4
+-                     , hashable >= 1.2 && < 1.4
+-                     , megaparsec >= 7.0.5 && < 8.1
+-                     , mtl ^>= 2.2
+-                     , parser-combinators >= 1.1.0 && < 1.3
+-                     , text ^>= 1.2
+-                     , time >= 1.8 && < 1.11
+-                     , transformers ^>= 0.5
++  build-depends:       bytestring >= 0.10 && < 0.13
++                     , containers >= 0.5.7 && < 0.8
++                     , deepseq >= 1.4 && < 1.6
++                     , hashable >= 1.3.1.0 && < 1.5
++                     , megaparsec >= 7.0.5 && < 9.7
++                     , mtl >= 2.2 && < 2.4
++                     , parser-combinators >= 1.1.0 && < 1.4
++                     , text >= 1.2 && < 2.2
++                     , time >= 1.8 && < 1.15
+                      , unordered-containers ^>= 0.2.7
+-                     , validation-selective ^>= 0.1.0.0
++                     , validation-selective >= 0.1.0 && < 0.3
+ 
+ executable readme
+   import:              common-options
+   -- doesn't work on windows for unknown reasons
+-  if os(windows)
++  if !flag(build-readme) || os(windows)
+     buildable: False
+   main-is:             README.lhs
+   build-depends:       tomland
+@@ -144,7 +161,7 @@ executable readme
+ executable play-tomland
+   import:              common-options
+   -- We are using DerivingVia that works only with > 8.6
+-  if impl(ghc < 8.6)
++  if !flag(build-play-tomland) || impl(ghc < 8.6)
+     buildable: False
+   main-is:             Main.hs
+   build-depends:       tomland
+@@ -208,14 +225,13 @@ test-suite tomland-test
+                        Test.Toml.Gen
+                        Test.Toml.Property
+ 
+-  build-depends:       bytestring ^>= 0.10
+-                     , containers >= 0.5.7 && < 0.7
++  build-depends:       bytestring
++                     , containers >= 0.5.7 && < 0.8
+                      , hashable
+-                     , hedgehog ^>= 1.0.1
+-                     , hspec ^>= 2.7.1
+-                     , hspec-hedgehog ^>= 0.0.1
+-                     , hspec-golden ^>= 0.1.0
+-                     , hspec-megaparsec >= 2.0.0 && < 2.2.0
++                     , hedgehog >= 1.0.1 && < 1.5
++                     , hspec >= 2.7.1 && < 2.12
++                     , hspec-hedgehog >= 0.0.1.1 && < 0.2
++                     , hspec-megaparsec >= 2.0.0 && < 2.3.0
+                      , megaparsec
+                      , directory ^>= 1.3
+                      , text

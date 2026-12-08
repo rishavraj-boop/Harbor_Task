@@ -1,0 +1,4 @@
+muse: local session messaging disabled: session logging is required
+muse: workspace root: /home/runner/work (cwd default)
+muse: Agent delegation: auto unavailable: workspace is untrusted.
+run ended with Failed: invalid run configuration: Required MCP server `task` failed during startup: the process could not be started or the server could not be reached.

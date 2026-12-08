@@ -1,0 +1,14 @@
+{
+ "returned_model_ids": [
+  "muse-wonder-1.0"
+ ],
+ "completed": false,
+ "terminal": null,
+ "final_response": "",
+ "usage": null,
+ "errors": [],
+ "exit_code": 137,
+ "timed_out": true,
+ "elapsed_seconds": 2401.647,
+ "requested_model_id": "muse-wonder-1.0"
+}

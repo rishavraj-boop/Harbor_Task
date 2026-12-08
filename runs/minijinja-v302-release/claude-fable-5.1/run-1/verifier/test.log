@@ -1,0 +1,516 @@
+warning: unused imports: `ErrorKind` and `Error`
+ --> minijinja/tests/test_state.rs:4:17
+  |
+4 | use minijinja::{Error, ErrorKind};
+  |                 ^^^^^  ^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `minijinja` (test "test_state") generated 1 warning (run `cargo fix --test "test_state"` to apply 1 suggestion)
+warning: unused import: `std::borrow::Cow`
+ --> minijinja/tests/test_value.rs:1:5
+  |
+1 | use std::borrow::Cow;
+  |     ^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `StringInput`
+  --> minijinja/tests/test_value.rs:13:71
+   |
+13 |     ArgType, DynObject, Enumerator, Kwargs, Object, ObjectRepr, Rest, StringInput, Value, ValueKind,
+   |                                                                       ^^^^^^^^^^^
+
+warning: unused import: `UndefinedBehavior`
+  --> minijinja/tests/test_value.rs:15:78
+   |
+15 | use minijinja::{args, context, render, Environment, Error, ErrorKind, State, UndefinedBehavior};
+   |                                                                              ^^^^^^^^^^^^^^^^^
+
+warning: variable does not need to be mutable
+   --> minijinja/tests/test_value.rs:450:9
+    |
+450 |     let mut state = env.empty_state();
+    |         ----^^^^^
+    |         |
+    |         help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> minijinja/tests/test_value.rs:480:9
+    |
+480 |     let mut state = env.empty_state();
+    |         ----^^^^^
+    |         |
+    |         help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> minijinja/tests/test_value.rs:505:9
+    |
+505 |     let mut state = env.empty_state();
+    |         ----^^^^^
+    |         |
+    |         help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> minijinja/tests/test_value.rs:660:9
+    |
+660 |     let mut state = env.empty_state();
+    |         ----^^^^^
+    |         |
+    |         help: remove this `mut`
+
+warning: `minijinja` (test "test_value") generated 7 warnings (run `cargo fix --test "test_value"` to apply 7 suggestions)
+warning: unused import: `tokenize`
+ --> minijinja/tests/test_lexer.rs:2:28
+  |
+2 | use minijinja::machinery::{tokenize, Span, Token};
+  |                            ^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: struct `TestSettings` is never constructed
+  --> minijinja/tests/test_lexer.rs:11:8
+   |
+11 | struct TestSettings {
+   |        ^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: method `into_syntax` is never used
+  --> minijinja/tests/test_lexer.rs:21:12
+   |
+20 | impl TestSettings {
+   | ----------------- method in this implementation
+21 |     pub fn into_syntax(self) -> SyntaxConfig {
+   |            ^^^^^^^^^^^
+
+warning: function `stringify_tokens` is never used
+  --> minijinja/tests/test_lexer.rs:44:4
+   |
+44 | fn stringify_tokens(tokens: Vec<(Token<'_>, Span)>, contents: &str) -> String {
+   |    ^^^^^^^^^^^^^^^^
+
+warning: `minijinja` (test "test_lexer") generated 4 warnings (run `cargo fix --test "test_lexer"` to apply 1 suggestion)
+warning: variable does not need to be mutable
+  --> minijinja/tests/test_tests.rs:14:9
+   |
+14 |     let mut state = env.empty_state();
+   |         ----^^^^^
+   |         |
+   |         help: remove this `mut`
+   |
+   = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: `minijinja` (test "test_tests") generated 1 warning (run `cargo fix --test "test_tests"` to apply 1 suggestion)
+warning: unused imports: `AtomicUsize` and `Ordering`
+ --> minijinja/tests/test_macros.rs:4:25
+  |
+4 | use std::sync::atomic::{AtomicUsize, Ordering};
+  |                         ^^^^^^^^^^^  ^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `insta::assert_debug_snapshot`
+ --> minijinja/tests/test_macros.rs:8:5
+  |
+8 | use insta::assert_debug_snapshot;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `serde::Serialize`
+  --> minijinja/tests/test_macros.rs:11:5
+   |
+11 | use serde::Serialize;
+   |     ^^^^^^^^^^^^^^^^
+
+warning: unused import: `Error`
+  --> minijinja/tests/test_macros.rs:15:53
+   |
+15 | use minijinja::{args, context, render, Environment, Error, ErrorKind, State};
+   |                                                     ^^^^^
+
+warning: `minijinja` (test "test_macros") generated 4 warnings (run `cargo fix --test "test_macros"` to apply 4 suggestions)
+warning: unused import: `minijinja::machinery::parse`
+ --> minijinja/tests/test_parser.rs:2:5
+  |
+2 | use minijinja::machinery::parse;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `minijinja` (test "test_parser") generated 1 warning (run `cargo fix --test "test_parser"` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.22s
+     Running unittests src/lib.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/minijinja-3b012c8649cf659f)
+
+running 31 tests
+test compiler::instructions::test_sizes ... ok
+test compiler::lexer::tests::test_basic_identifiers ... ok
+test compiler::lexer::tests::test_is_basic_tag ... ok
+test loader::tests::test_safe_join ... ok
+test defaults::unit_tests::test_default_uto_escape ... ok
+test utils::tests::test_html_escape ... ok
+test utils::tests::test_small_u64_format_large_values_are_not_cached ... ok
+test utils::tests::test_small_u64_format_cache_bounds ... ok
+test utils::tests::test_unescape ... ok
+test utils::tests::test_splitn_whitespace ... ok
+test value::argtypes::tests::test_as_f64 ... ok
+test value::argtypes::tests::test_kwargs_fails_string_conversion ... ok
+test value::argtypes::tests::test_optional_none ... ok
+test value::argtypes::tests::test_split_kwargs ... ok
+test value::merge_object::test_merge_object ... ok
+test value::ops::tests::test_adding ... ok
+test value::ops::tests::test_bytes_slicing ... ok
+test value::ops::tests::test_concat ... ok
+test value::ops::tests::test_neg ... ok
+test value::ops::tests::test_dividing ... ok
+test value::ops::tests::test_sized_iterable_add_stays_lazy ... ok
+test value::ops::tests::test_slicing ... ok
+test value::ops::tests::test_string_repeat_size_limit ... ok
+test value::ops::tests::test_string_slicing ... ok
+test value::ops::tests::test_subtracting ... ok
+test value::ops::tests::test_unsized_iterable_add_stays_lazy ... ok
+test value::tests::test_cmp_number_no_exact_coercion ... ok
+test value::tests::test_dynamic_object_roundtrip ... ok
+test value::tests::test_sizes ... ok
+test value::tests::test_string_char ... ok
+test value::ops::tests::test_repeated_seq_add_does_not_overflow_stack ... ok
+
+test result: ok. 31 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.54s
+
+     Running tests/test_compiler.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_compiler-87d7c2755d033f85)
+
+running 6 tests
+test test_bool_ops ... ok
+test test_const ... ok
+test test_const_folding ... ok
+test test_for_loop ... ok
+test test_referenced_names_empty_bug ... ok
+test test_if_branches ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/test_deserialization.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_deserialization-edcc51827951fe13)
+
+running 8 tests
+test test_basics ... ok
+test test_enum ... ok
+test test_into_deserializer ... ok
+test test_invalid ... ok
+test test_seq ... ok
+test test_map ... ok
+test test_seq_object ... ok
+test test_struct_object ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_environment.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_environment-2fb406151bf12f9b)
+
+running 14 tests
+test test_basic ... ok
+test test_clone ... ok
+test test_expression ... ok
+test test_expression_lifetimes ... ok
+test test_expression_undeclared_variables ... ok
+test test_expression_owned ... ok
+test test_int_method_call_compiles ... ok
+test test_globals ... ok
+test test_iter ... ok
+test test_path_join ... ok
+test test_keep_trailing_newlines ... ok
+test test_trailing_garbage_rejected ... ok
+test test_template_removal ... ok
+test test_unknown_method_callback ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.14s
+
+     Running tests/test_failing_iteration.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_failing_iteration-293b59bd1c1a4f82)
+
+running 4 tests
+test test_checked_iteration_api ... ok
+test test_failing_iteration_in_templates ... FAILED
+test test_failing_iteration_is_lazy ... ok
+test test_failing_iteration_tojson ... FAILED
+
+failures:
+
+---- test_failing_iteration_in_templates stdout ----
+
+thread 'test_failing_iteration_in_templates' (2799) panicked at minijinja/tests/test_failing_iteration.rs:27:19:
+expected "{{ items|list }}" to fail, got "[0, 1, <invalid value: invalid operation: backend unavailable>]"
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- test_failing_iteration_tojson stdout ----
+
+thread 'test_failing_iteration_tojson' (2801) panicked at minijinja/tests/test_failing_iteration.rs:72:65:
+called `Result::unwrap_err()` on an `Ok` value: "[0, 1, null]"
+
+
+failures:
+    test_failing_iteration_in_templates
+    test_failing_iteration_tojson
+
+test result: FAILED. 2 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--test test_failing_iteration`
+     Running tests/test_filters.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_filters-c8958699c287a6d6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_format_filter.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_format_filter-eab7ff377539f1c3)
+
+running 15 tests
+test test_format_bool ... ok
+test test_format_char_error ... ok
+test test_format_char ... ok
+test test_format_escaping ... ok
+test test_format_error ... ok
+test test_format_float ... ok
+test test_format_integer_as_float ... ok
+test test_format_integer_as_string ... ok
+test test_format_general ... ok
+test test_format_integer_in_hex ... ok
+test test_format_integer_in_decimal ... ok
+test test_format_integer_in_octal ... ok
+test test_format_large_precision ... FAILED
+test test_format_str ... ok
+test test_format_with_mapping_arg ... ok
+
+failures:
+
+---- test_format_large_precision stdout ----
+
+thread 'test_format_large_precision' (2816) panicked at minijinja/src/format_utils.rs:574:31:
+Formatting argument out of range
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    test_format_large_precision
+
+test result: FAILED. 14 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+error: test failed, to rerun pass `--test test_format_filter`
+     Running tests/test_fuel.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_fuel-ab4a0bbfead21ff9)
+
+running 2 tests
+test test_macro_fuel ... ok
+test test_basic ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_lexer.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_lexer-74178f076546ad54)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_loader.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_loader-43fd02438e5472ed)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_macros.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_macros-9a5747b527129aa2)
+
+running 14 tests
+test test_args ... ok
+test test_context ... ok
+test test_context_merge ... ok
+test test_context_merge_custom ... ok
+test test_context_preserves_order ... ok
+test test_macro_debug_includes_enclosed_variables ... ok
+test test_macro_passing ... ok
+test test_macro_state_sees_enclosed_variables ... ok
+test test_caller_bug ... ok
+test test_nested_macro_bug ... ok
+test test_no_leak ... ok
+test test_nested_macro_can_escape_invocation ... FAILED
+test test_render ... ok
+test test_unenclosed_resolve ... ok
+
+failures:
+
+---- test_nested_macro_can_escape_invocation stdout ----
+
+thread 'test_nested_macro_can_escape_invocation' (2836) panicked at minijinja/src/vm/mod.rs:127:47:
+index out of bounds: the len is 1 but the index is 1
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    test_nested_macro_can_escape_invocation
+
+test result: FAILED. 13 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+error: test failed, to rerun pass `--test test_macros`
+     Running tests/test_parser.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_parser-9e6b89b895fc998d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_regressions.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_regressions-ccb32e35098c6e08)
+
+running 7 tests
+test test_booleans_are_numbers ... ok
+test test_constant_logical_operators_preserve_operands ... FAILED
+test test_repeated_sequence_size_limit ... ok
+test test_division_by_zero_errors ... ok
+test test_undefined_is_a_sequence ... ok
+test test_round_uses_bankers_rounding ... FAILED
+test test_upper_and_lower_reject_non_strings ... ok
+
+failures:
+
+---- test_constant_logical_operators_preserve_operands stdout ----
+
+thread 'test_constant_logical_operators_preserve_operands' (2843) panicked at minijinja/tests/test_regressions.rs:8:5:
+assertion `left == right` failed
+  left: "False"
+ right: "0"
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- test_round_uses_bankers_rounding stdout ----
+
+thread 'test_round_uses_bankers_rounding' (2846) panicked at minijinja/tests/test_regressions.rs:82:5:
+assertion `left == right` failed
+  left: "200.0|400.0|100000000000000000000000.0"
+ right: "200.0|400.0|90000000000000000000000.0"
+
+
+failures:
+    test_constant_logical_operators_preserve_operands
+    test_round_uses_bankers_rounding
+
+test result: FAILED. 5 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--test test_regressions`
+     Running tests/test_set_unpacking.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_set_unpacking-7dd823f3fce24b32)
+
+running 3 tests
+test test_set_single_var ... ok
+test test_set_tuple_parens ... ok
+test test_set_unpacked_no_parens ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_state.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_state-da444ed9c1561a28)
+
+running 3 tests
+test test_known_variables ... ok
+test test_state_lookup_global ... ok
+test test_render_block_restores_state_after_setup_error ... FAILED
+
+failures:
+
+---- test_render_block_restores_state_after_setup_error stdout ----
+
+thread 'test_render_block_restores_state_after_setup_error' (2855) panicked at minijinja/tests/test_state.rs:34:42:
+called `Result::unwrap_err()` on an `Ok` value: "unreachable"
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    test_render_block_restores_state_after_setup_error
+
+test result: FAILED. 2 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--test test_state`
+     Running tests/test_templates.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_templates-2eb6a39015e016e7)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_tests.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_tests-4e026d2508fced2e)
+
+running 2 tests
+test test_basics ... ok
+test test_dotted_test_name ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_tuples.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_tuples-6f52f919879fa1fa)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_undefined.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_undefined-dd413faf5cc73e24)
+
+running 4 tests
+test test_lenient_undefined ... ok
+test test_chainable_undefined ... ok
+test test_semi_strict_undefined ... ok
+test test_strict_undefined ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_value.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_value-e9169cf5785174f9)
+
+running 47 tests
+test test_bytes ... ok
+test test_call_kwargs ... ok
+test test_complex_key ... ok
+test test_custom_object_compare ... ok
+test test_deserialize ... ok
+test test_downcast_arg ... ok
+test test_eq_regression ... ok
+test test_filter_basics ... ok
+test test_float_eq ... ok
+test test_float_to_string ... ok
+test test_kwargs_error ... ok
+test test_builtin_seq_objects ... ok
+test test_make_iterable ... ok
+test test_map_custom_iter ... ok
+test test_map_eq ... ok
+test test_map_object_iteration_and_indexing ... ok
+test test_obj_downcast ... ok
+test test_object_btree_map ... ok
+test test_object_btree_set ... ok
+test test_object_hash_map ... ok
+test test_object_linked_list ... ok
+test test_object_hash_set ... ok
+test test_object_vec ... ok
+test test_object_vec_deque ... ok
+test test_optional_args ... ok
+test test_plain_object ... ok
+test test_plain_object_compare ... ok
+test test_rest_args ... ok
+test test_one_shot_iterator ... ok
+test test_return_none ... ok
+test test_seq_custom_iter ... ok
+test test_reverse ... ok
+test test_seq_object_borrow ... ok
+test test_seq_object_downcast ... ok
+test test_seq_object_iteration_and_indexing ... ok
+test test_serde_argument ... ok
+test test_shared_state_can_appear_in_any_argument_position ... ok
+test test_sort ... ok
+test test_sort_different_types ... ok
+test test_struct_object_downcast ... ok
+test test_sorting ... ok
+test test_value_as_bytes ... ok
+test test_value_by_index ... ok
+test test_value_cmp ... ok
+test test_value_object_interface ... ok
+test test_value_serialization ... ok
+test test_values_in_vec ... ok
+
+test result: ok. 47 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/test_vm.rs (/tmp/cargo-target-c4z1oyj0/debug/deps/test_vm-6294d7405157d7c9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: 5 targets failed:
+    `--test test_failing_iteration`
+    `--test test_format_filter`
+    `--test test_macros`
+    `--test test_regressions`
+    `--test test_state`

@@ -1,0 +1,14 @@
+{
+ "returned_model_ids": [
+  "muse-spark-1.3"
+ ],
+ "completed": true,
+ "terminal": "completed",
+ "final_response": "Implemented tomland 1.3.0.0 \u2192 1.3.3.3 in `/workspace/repo`.\n\nLibrary builds offline with GHC 9.2.8 (`cabal build --offline` succeeds, warnings only from pre-existing redundant constraints).\n\nChanges, following `RELEASE-NOTES.md`, `api-additions.hs`, and tomland conventions:\n\n* Parser `Toml.Parser.Value`: added `numberP :: Parser Integer -> Parser Char -> String -> Parser Integer` with underscore support for `0b`/`0o`/`0x` (base from `\"bin\"`/`\"oct\"`/`\"hex\"`), fixed `decimalP` to reject leading zeros (`0` not followed by digit/`_`, non-zero starts `1-9`).\n* Printer `Toml.Type.Printer`: added `Lines(OneLine|MultiLine)`, `printOptionsLines`, `withLines`, `defaultOptions` with `OneLine`; `withLines` renders `OneLine` as `[a, b]` and `MultiLine` comma-first as documented (`foo =\\n    [ a\\n    , b\\n    ]`); `Text` values escaped as TOML basic strings with literal unicode.\n* PrefixTree: added `addPrefixT`, `compressTree`, `differenceWith`, `differenceWithT`.\n* TOML: added `tomlDiff`, `prefixMapDiff` (recursive, empty diff dropped), `tomlListDiff` (elements not in second list).\n* Codec: added `decodeExact`, `decodeFileExact` (diff of parsed vs re-encoded, `Left [NotExactDecode diff]` when non-empty), `NotExactDecode` error.\n* BiMap/Custom: added `_Hardcoded` (encode always hardcoded, decode checks equality) and `hardcoded v biMap = match (_Hardcoded v >>> biMap)`.\n* Generic: added `TomlTableStrip` (`hasCodec` ignores key/inlines, `hasItemCodec` table-array).\n* Map: `tableMap` now also enumerates `tomlTableArrays` keys (#335).\n* `tomland.cabal`: version 1.3.3.3, upstream 1.3.3.3 bounds (megaparsec `<9.8` for cached 9.7.1), removed `transformers`, added `build-readme`/`build-play-tomland` flags default `False`.\n\nVerified via `runghc`: hex/oct/bin underscores decode, `0123`/`00`/`0_0`/`1__0` fail, `decodeExact` detects extra `b`, `hardcoded` encodes `v1` ignoring input and rejects `v2`, unicode encodes literally, multiline renders comma-first.\n\nLeft tree clean: no `dist-newstyle`, no files over 1 MiB, 11 modified files.",
+ "usage": null,
+ "errors": [],
+ "exit_code": 0,
+ "timed_out": false,
+ "elapsed_seconds": 825.005,
+ "requested_model_id": "muse-spark-1.3"
+}

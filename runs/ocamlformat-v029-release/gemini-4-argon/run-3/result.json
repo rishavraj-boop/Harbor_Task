@@ -1,0 +1,119 @@
+{
+    "id": "557dee67-843b-4f67-8044-e4bcee8ef054",
+    "task_name": "swe-evo-tb/ocamlformat-v029-release",
+    "trial_name": "ocamlformat-v029-release__goC4fXw",
+    "trial_uri": "file:///home/user/DataOrigin/swe-evo-tb/jobs/mx-agy-ocamlformat-v029-release/ocamlformat-v029-release__goC4fXw",
+    "task_id": {
+        "path": "tasks/ocamlformat-v029-release"
+    },
+    "source": null,
+    "task_checksum": "84637f25602119fadabc594db3d4fe06eee8e4ffb42c8cb8879f0aafadc3a548",
+    "config": {
+        "task": {
+            "path": "tasks/ocamlformat-v029-release",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "ocamlformat-v029-release__goC4fXw",
+        "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-agy-ocamlformat-v029-release",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 4.0,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "agy_agent:AgyAgent",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "effort": "medium",
+                "timeout_sec": 3600
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "harbor_env_unshared:DockerWithoutSharedFolders",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "55e1b488-8c8a-427e-adbe-25e52b750335",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "swe-evo-antigravity-cli",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": 16152330,
+        "n_cache_tokens": 15360427,
+        "n_output_tokens": 133378,
+        "cost_usd": 4.4536,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-10-28T06:25:37.601760Z",
+    "finished_at": "2026-10-28T07:45:08.555207Z",
+    "environment_setup": {
+        "started_at": "2026-10-28T06:25:38.764108Z",
+        "finished_at": "2026-10-28T06:25:46.797867Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-10-28T06:25:46.798100Z",
+        "finished_at": "2026-10-28T06:25:46.798344Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-10-28T06:25:46.798524Z",
+        "finished_at": "2026-10-28T07:26:01.241628Z"
+    },
+    "verifier": {
+        "started_at": "2026-10-28T07:29:22.926964Z",
+        "finished_at": "2026-10-28T07:45:08.554618Z"
+    },
+    "step_results": null
+}

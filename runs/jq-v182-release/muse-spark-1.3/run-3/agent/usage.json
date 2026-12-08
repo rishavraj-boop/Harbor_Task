@@ -1,0 +1,14 @@
+{
+ "model": "muse-spark-1.3",
+ "effort": "medium",
+ "cli_version": "Muse Code 1.4.7 (1.4.7-R6101.1)",
+ "completed": true,
+ "timed_out": false,
+ "wall_seconds": 2226.2,
+ "shell_calls": 293,
+ "usage": null,
+ "returned_model_ids": [
+  "muse-spark-1.3"
+ ],
+ "errors": []
+}

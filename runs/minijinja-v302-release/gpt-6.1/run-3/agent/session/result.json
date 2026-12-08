@@ -1,0 +1,17 @@
+{
+  "session_id": "01a1672d-b134-7c62-bb48-97ac727f042c",
+  "returned_model_ids": [],
+  "requested_model_id": "gpt-6.1-sol",
+  "completed": false,
+  "final_response": "",
+  "tools": null,
+  "usage": null,
+  "errors": [],
+  "exit_code": 0,
+  "timed_out": true,
+  "elapsed_seconds": 2401.432,
+  "identity_evidence": "explicit CLI model request; response ID unavailable",
+  "identity_valid": true,
+  "tool_inventory_valid": true,
+  "accepted": false
+}

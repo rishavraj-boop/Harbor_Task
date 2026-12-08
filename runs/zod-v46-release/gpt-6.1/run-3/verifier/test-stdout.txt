@@ -1,0 +1,18 @@
+{
+ "reward": 0.7967,
+ "features": {
+  "validate": 0.889,
+  "json-schema-folding": 0.438,
+  "string-patterns": 0.7,
+  "metadata-getters": 1.0,
+  "size-bounds": 0.75,
+  "lazy-error": 0.667,
+  "recursive-and-defaults": 0.706,
+  "enum-options": 1.0,
+  "from-json-schema": 0.778,
+  "iban": 0.929,
+  "properties": 0.917
+ },
+ "regression": 0.999
+}
+reward 0.7967

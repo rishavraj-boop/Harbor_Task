@@ -1,0 +1,15 @@
+{
+ "reward": 0.4781,
+ "features": {
+  "numbers": 0.25,
+  "core-language": 0.591,
+  "paths-and-generators": 0.606,
+  "strings": 0.5,
+  "dates": 0.4,
+  "manual-examples": 0.6,
+  "uri-base64": 1.0,
+  "regex-and-scripts": 0.0
+ },
+ "regression": 0.9691
+}
+reward 0.4781

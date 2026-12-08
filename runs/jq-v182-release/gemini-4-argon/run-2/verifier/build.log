@@ -1,0 +1,1406 @@
+Making distclean in modules/oniguruma
+make[1]: Entering directory '/workspace/repo/modules/oniguruma'
+make[1]: *** No rule to make target 'distclean'.  Stop.
+make[1]: Leaving directory '/workspace/repo/modules/oniguruma'
+make: *** [Makefile:1189: distclean-recursive] Error 1
+fatal: detected dubious ownership in repository at '/workspace/repo'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /workspace/repo
+fatal: detected dubious ownership in repository at '/workspace/repo'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /workspace/repo
+fatal: detected dubious ownership in repository at '/workspace/repo'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /workspace/repo
+fatal: detected dubious ownership in repository at '/workspace/repo'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /workspace/repo
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to enable C11 features... none needed
+checking whether gcc understands -c and -o together... yes
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for wchar.h... yes
+checking for minix/config.h... no
+checking whether it is safe to define __EXTENSIONS__... yes
+checking whether _XOPEN_SOURCE should be defined... no
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... no
+checking for mawk... mawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports the include directive... yes (GNU style)
+checking whether make supports nested variables... yes
+checking dependency style of gcc... gcc3
+checking whether make supports nested variables... (cached) yes
+checking for ar... ar
+checking the archiver (ar) interface... ar
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for gcc... (cached) gcc
+checking whether the compiler supports GNU C... (cached) yes
+checking whether gcc accepts -g... (cached) yes
+checking for gcc option to enable C11 features... (cached) none needed
+checking whether gcc understands -c and -o together... (cached) yes
+checking how to run the C preprocessor... gcc -E
+checking for bison... bison -y
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking how to print strings... printf
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for archiver @FILE support... @
+checking for strip... strip
+checking for ranlib... ranlib
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... yes
+checking for special C compiler options needed for large files... no
+checking for _FILE_OFFSET_BITS value needed for large files... no
+checking for valgrind... valgrind
+checking for memmem... yes
+checking for sys/cygwin.h... no
+checking for shlwapi.h... no
+checking for pipenv... no
+checking whether gcc is Clang... no
+checking whether pthreads work with "-pthread" and "-lpthread"... yes
+checking for joinable pthread attribute... PTHREAD_CREATE_JOINABLE
+checking whether more special flags are required for pthreads... no
+checking for PTHREAD_PRIO_INHERIT... yes
+checking for size_t... yes
+checking for working alloca.h... yes
+checking for alloca... yes
+checking for isatty... yes
+checking for _isatty... no
+checking for strptime... yes
+checking for strftime... yes
+checking for setenv... yes
+checking for timegm... yes
+checking for gmtime_r... yes
+checking for gmtime... yes
+checking for localtime_r... yes
+checking for localtime... yes
+checking for gettimeofday... yes
+checking for struct tm.tm_gmtoff... yes
+checking for struct tm.__tm_gmtoff... no
+checking for setlocale... yes
+checking for pthread_key_create... yes
+checking for pthread_once... yes
+checking for atexit... yes
+checking for acos in -lm... yes
+checking for acosh in -lm... yes
+checking for asin in -lm... yes
+checking for asinh in -lm... yes
+checking for atan2 in -lm... yes
+checking for atan in -lm... yes
+checking for atanh in -lm... yes
+checking for cbrt in -lm... yes
+checking for ceil in -lm... yes
+checking for copysign in -lm... yes
+checking for cos in -lm... yes
+checking for cosh in -lm... yes
+checking for drem in -lm... yes
+checking for erf in -lm... yes
+checking for erfc in -lm... yes
+checking for exp10 in -lm... yes
+checking for __exp10 in -lm... no
+checking for exp2 in -lm... yes
+checking for exp in -lm... yes
+checking for expm1 in -lm... yes
+checking for fabs in -lm... yes
+checking for fdim in -lm... yes
+checking for floor in -lm... yes
+checking for fma in -lm... yes
+checking for fmax in -lm... yes
+checking for fmin in -lm... yes
+checking for fmod in -lm... yes
+checking for frexp in -lm... yes
+checking for gamma in -lm... yes
+checking for hypot in -lm... yes
+checking for j0 in -lm... yes
+checking for j1 in -lm... yes
+checking for jn in -lm... yes
+checking for ldexp in -lm... yes
+checking for lgamma in -lm... yes
+checking for log10 in -lm... yes
+checking for log1p in -lm... yes
+checking for log2 in -lm... yes
+checking for log in -lm... yes
+checking for logb in -lm... yes
+checking for modf in -lm... yes
+checking for lgamma_r in -lm... yes
+checking for nearbyint in -lm... yes
+checking for nextafter in -lm... yes
+checking for nexttoward in -lm... yes
+checking for pow10 in -lm... no
+checking for pow in -lm... yes
+checking for remainder in -lm... yes
+checking for rint in -lm... yes
+checking for round in -lm... yes
+checking for scalb in -lm... yes
+checking for scalbln in -lm... yes
+checking for significand in -lm... yes
+checking for scalbn in -lm... yes
+checking for ilogb in -lm... yes
+checking for sin in -lm... yes
+checking for sinh in -lm... yes
+checking for sqrt in -lm... yes
+checking for tan in -lm... yes
+checking for tanh in -lm... yes
+checking for tgamma in -lm... yes
+checking for trunc in -lm... yes
+checking for y0 in -lm... yes
+checking for y1 in -lm... yes
+checking for yn in -lm... yes
+checking for thread-local storage... yes
+checking whether byte ordering is bigendian... no
+checking for oniguruma.h... yes
+checking for onig_version in -lonig... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating libjq.pc
+config.status: executing depfiles commands
+config.status: executing libtool commands
+fatal: detected dubious ownership in repository at '/workspace/repo'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /workspace/repo
+mkdir -p src
+  GEN      src/version.h
+fatal: detected dubious ownership in repository at '/workspace/repo'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /workspace/repo
+make  all-recursive
+make[1]: Entering directory '/workspace/repo'
+make[2]: Entering directory '/workspace/repo'
+fatal: detected dubious ownership in repository at '/workspace/repo'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /workspace/repo
+  CC       src/builtin.lo
+  CC       src/bytecode.lo
+  CC       src/compile.lo
+  CC       src/execute.lo
+  CC       src/jv.lo
+  CC       src/jq_test.lo
+  CC       src/jv_alloc.lo
+  CC       src/jv_aux.lo
+In file included from src/execute.c:9:
+src/exec_stack.h: In function 'stack_reallocate':
+src/exec_stack.h:89:5: warning: ignoring return value of 'jv_mem_realloc' declared with attribute 'warn_unused_result' [-Wunused-result]
+   89 |     jv_mem_realloc(old_mem_start, (size_t)-1);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/exec_stack.h:93:5: warning: ignoring return value of 'jv_mem_realloc' declared with attribute 'warn_unused_result' [-Wunused-result]
+   93 |     jv_mem_realloc(old_mem_start, (size_t)-1);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:2:1: note: in expansion of macro 'LIBM_DD'
+    2 | LIBM_DD(acos)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[0].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:2:1: note: in expansion of macro 'LIBM_DD'
+    2 | LIBM_DD(acos)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:7:1: note: in expansion of macro 'LIBM_DD'
+    7 | LIBM_DD(acosh)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[1].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:7:1: note: in expansion of macro 'LIBM_DD'
+    7 | LIBM_DD(acosh)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:12:1: note: in expansion of macro 'LIBM_DD'
+   12 | LIBM_DD(asin)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[2].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:12:1: note: in expansion of macro 'LIBM_DD'
+   12 | LIBM_DD(asin)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:17:1: note: in expansion of macro 'LIBM_DD'
+   17 | LIBM_DD(asinh)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[3].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:17:1: note: in expansion of macro 'LIBM_DD'
+   17 | LIBM_DD(asinh)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:22:1: note: in expansion of macro 'LIBM_DD'
+   22 | LIBM_DD(atan)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[4].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:22:1: note: in expansion of macro 'LIBM_DD'
+   22 | LIBM_DD(atan)
+      | ^~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:27:1: note: in expansion of macro 'LIBM_DDD'
+   27 | LIBM_DDD(atan2)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[5].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:27:1: note: in expansion of macro 'LIBM_DDD'
+   27 | LIBM_DDD(atan2)
+      | ^~~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:32:1: note: in expansion of macro 'LIBM_DD'
+   32 | LIBM_DD(atanh)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[6].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:32:1: note: in expansion of macro 'LIBM_DD'
+   32 | LIBM_DD(atanh)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:37:1: note: in expansion of macro 'LIBM_DD'
+   37 | LIBM_DD(cbrt)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[7].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:37:1: note: in expansion of macro 'LIBM_DD'
+   37 | LIBM_DD(cbrt)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:42:1: note: in expansion of macro 'LIBM_DD'
+   42 | LIBM_DD(cos)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[8].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:42:1: note: in expansion of macro 'LIBM_DD'
+   42 | LIBM_DD(cos)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:47:1: note: in expansion of macro 'LIBM_DD'
+   47 | LIBM_DD(cosh)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[9].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:47:1: note: in expansion of macro 'LIBM_DD'
+   47 | LIBM_DD(cosh)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:52:1: note: in expansion of macro 'LIBM_DD'
+   52 | LIBM_DD(exp)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[10].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:52:1: note: in expansion of macro 'LIBM_DD'
+   52 | LIBM_DD(exp)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:57:1: note: in expansion of macro 'LIBM_DD'
+   57 | LIBM_DD(exp2)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[11].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:57:1: note: in expansion of macro 'LIBM_DD'
+   57 | LIBM_DD(exp2)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:62:1: note: in expansion of macro 'LIBM_DD'
+   62 | LIBM_DD(floor)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[12].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:62:1: note: in expansion of macro 'LIBM_DD'
+   62 | LIBM_DD(floor)
+      | ^~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:67:1: note: in expansion of macro 'LIBM_DDD'
+   67 | LIBM_DDD(hypot)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[13].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:67:1: note: in expansion of macro 'LIBM_DDD'
+   67 | LIBM_DDD(hypot)
+      | ^~~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:72:1: note: in expansion of macro 'LIBM_DD'
+   72 | LIBM_DD(j0)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[14].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:72:1: note: in expansion of macro 'LIBM_DD'
+   72 | LIBM_DD(j0)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:77:1: note: in expansion of macro 'LIBM_DD'
+   77 | LIBM_DD(j1)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[15].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:77:1: note: in expansion of macro 'LIBM_DD'
+   77 | LIBM_DD(j1)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:82:1: note: in expansion of macro 'LIBM_DD'
+   82 | LIBM_DD(log)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[16].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:82:1: note: in expansion of macro 'LIBM_DD'
+   82 | LIBM_DD(log)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:87:1: note: in expansion of macro 'LIBM_DD'
+   87 | LIBM_DD(log10)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[17].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:87:1: note: in expansion of macro 'LIBM_DD'
+   87 | LIBM_DD(log10)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:92:1: note: in expansion of macro 'LIBM_DD'
+   92 | LIBM_DD(log2)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[18].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:92:1: note: in expansion of macro 'LIBM_DD'
+   92 | LIBM_DD(log2)
+      | ^~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:97:1: note: in expansion of macro 'LIBM_DDD'
+   97 | LIBM_DDD(pow)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[19].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:97:1: note: in expansion of macro 'LIBM_DDD'
+   97 | LIBM_DDD(pow)
+      | ^~~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:102:1: note: in expansion of macro 'LIBM_DDD'
+  102 | LIBM_DDD(remainder)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[20].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:102:1: note: in expansion of macro 'LIBM_DDD'
+  102 | LIBM_DDD(remainder)
+      | ^~~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:107:1: note: in expansion of macro 'LIBM_DD'
+  107 | LIBM_DD(sin)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[21].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:107:1: note: in expansion of macro 'LIBM_DD'
+  107 | LIBM_DD(sin)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:112:1: note: in expansion of macro 'LIBM_DD'
+  112 | LIBM_DD(sinh)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[22].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:112:1: note: in expansion of macro 'LIBM_DD'
+  112 | LIBM_DD(sinh)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:117:1: note: in expansion of macro 'LIBM_DD'
+  117 | LIBM_DD(sqrt)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[23].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:117:1: note: in expansion of macro 'LIBM_DD'
+  117 | LIBM_DD(sqrt)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:122:1: note: in expansion of macro 'LIBM_DD'
+  122 | LIBM_DD(tan)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[24].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:122:1: note: in expansion of macro 'LIBM_DD'
+  122 | LIBM_DD(tan)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:127:1: note: in expansion of macro 'LIBM_DD'
+  127 | LIBM_DD(tanh)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[25].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:127:1: note: in expansion of macro 'LIBM_DD'
+  127 | LIBM_DD(tanh)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:132:1: note: in expansion of macro 'LIBM_DD'
+  132 | LIBM_DD(tgamma)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[26].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:132:1: note: in expansion of macro 'LIBM_DD'
+  132 | LIBM_DD(tgamma)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:137:1: note: in expansion of macro 'LIBM_DD'
+  137 | LIBM_DD(y0)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[27].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:137:1: note: in expansion of macro 'LIBM_DD'
+  137 | LIBM_DD(y0)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:142:1: note: in expansion of macro 'LIBM_DD'
+  142 | LIBM_DD(y1)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[28].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:142:1: note: in expansion of macro 'LIBM_DD'
+  142 | LIBM_DD(y1)
+      | ^~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:147:1: note: in expansion of macro 'LIBM_DDD'
+  147 | LIBM_DDD(jn)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[29].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:147:1: note: in expansion of macro 'LIBM_DDD'
+  147 | LIBM_DDD(jn)
+      | ^~~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:150:1: note: in expansion of macro 'LIBM_DDD'
+  150 | LIBM_DDD(yn)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[30].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:150:1: note: in expansion of macro 'LIBM_DDD'
+  150 | LIBM_DDD(yn)
+      | ^~~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:153:1: note: in expansion of macro 'LIBM_DD'
+  153 | LIBM_DD(ceil)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[31].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:153:1: note: in expansion of macro 'LIBM_DD'
+  153 | LIBM_DD(ceil)
+      | ^~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:158:1: note: in expansion of macro 'LIBM_DDD'
+  158 | LIBM_DDD(copysign)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[32].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:158:1: note: in expansion of macro 'LIBM_DDD'
+  158 | LIBM_DDD(copysign)
+      | ^~~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:163:1: note: in expansion of macro 'LIBM_DDD'
+  163 | LIBM_DDD(drem)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[33].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:163:1: note: in expansion of macro 'LIBM_DDD'
+  163 | LIBM_DDD(drem)
+      | ^~~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:168:1: note: in expansion of macro 'LIBM_DD'
+  168 | LIBM_DD(erf)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[34].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:168:1: note: in expansion of macro 'LIBM_DD'
+  168 | LIBM_DD(erf)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:173:1: note: in expansion of macro 'LIBM_DD'
+  173 | LIBM_DD(erfc)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[35].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:173:1: note: in expansion of macro 'LIBM_DD'
+  173 | LIBM_DD(erfc)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:178:1: note: in expansion of macro 'LIBM_DD'
+  178 | LIBM_DD(exp10)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[36].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:178:1: note: in expansion of macro 'LIBM_DD'
+  178 | LIBM_DD(exp10)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:183:1: note: in expansion of macro 'LIBM_DD'
+  183 | LIBM_DD(expm1)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[37].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:183:1: note: in expansion of macro 'LIBM_DD'
+  183 | LIBM_DD(expm1)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:188:1: note: in expansion of macro 'LIBM_DD'
+  188 | LIBM_DD(fabs)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[38].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:188:1: note: in expansion of macro 'LIBM_DD'
+  188 | LIBM_DD(fabs)
+      | ^~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:193:1: note: in expansion of macro 'LIBM_DDD'
+  193 | LIBM_DDD(fdim)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[39].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:193:1: note: in expansion of macro 'LIBM_DDD'
+  193 | LIBM_DDD(fdim)
+      | ^~~~~~~~
+src/builtin.c:1713:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1713 |   {f_ ## name, #name, 4},
+      |    ^~
+src/libm.h:198:1: note: in expansion of macro 'LIBM_DDDD'
+  198 | LIBM_DDDD(fma)
+      | ^~~~~~~~~
+src/builtin.c:1713:4: note: (near initialization for 'function_list[40].fptr')
+ 1713 |   {f_ ## name, #name, 4},
+      |    ^~
+src/libm.h:198:1: note: in expansion of macro 'LIBM_DDDD'
+  198 | LIBM_DDDD(fma)
+      | ^~~~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:203:1: note: in expansion of macro 'LIBM_DDD'
+  203 | LIBM_DDD(fmax)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[41].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:203:1: note: in expansion of macro 'LIBM_DDD'
+  203 | LIBM_DDD(fmax)
+      | ^~~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:208:1: note: in expansion of macro 'LIBM_DDD'
+  208 | LIBM_DDD(fmin)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[42].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:208:1: note: in expansion of macro 'LIBM_DDD'
+  208 | LIBM_DDD(fmin)
+      | ^~~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:213:1: note: in expansion of macro 'LIBM_DDD'
+  213 | LIBM_DDD(fmod)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[43].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:213:1: note: in expansion of macro 'LIBM_DDD'
+  213 | LIBM_DDD(fmod)
+      | ^~~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:218:1: note: in expansion of macro 'LIBM_DD'
+  218 | LIBM_DD(gamma)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[44].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:218:1: note: in expansion of macro 'LIBM_DD'
+  218 | LIBM_DD(gamma)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:223:1: note: in expansion of macro 'LIBM_DD'
+  223 | LIBM_DD(lgamma)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[45].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:223:1: note: in expansion of macro 'LIBM_DD'
+  223 | LIBM_DD(lgamma)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:228:1: note: in expansion of macro 'LIBM_DD'
+  228 | LIBM_DD(log1p)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[46].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:228:1: note: in expansion of macro 'LIBM_DD'
+  228 | LIBM_DD(log1p)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:233:1: note: in expansion of macro 'LIBM_DD'
+  233 | LIBM_DD(logb)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[47].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:233:1: note: in expansion of macro 'LIBM_DD'
+  233 | LIBM_DD(logb)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:238:1: note: in expansion of macro 'LIBM_DD'
+  238 | LIBM_DD(nearbyint)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[48].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:238:1: note: in expansion of macro 'LIBM_DD'
+  238 | LIBM_DD(nearbyint)
+      | ^~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:243:1: note: in expansion of macro 'LIBM_DDD'
+  243 | LIBM_DDD(nextafter)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[49].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:243:1: note: in expansion of macro 'LIBM_DDD'
+  243 | LIBM_DDD(nextafter)
+      | ^~~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:248:1: note: in expansion of macro 'LIBM_DDD'
+  248 | LIBM_DDD(nexttoward)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[50].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:248:1: note: in expansion of macro 'LIBM_DDD'
+  248 | LIBM_DDD(nexttoward)
+      | ^~~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:258:1: note: in expansion of macro 'LIBM_DD'
+  258 | LIBM_DD(rint)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[51].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:258:1: note: in expansion of macro 'LIBM_DD'
+  258 | LIBM_DD(rint)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:263:1: note: in expansion of macro 'LIBM_DD'
+  263 | LIBM_DD(round)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[52].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:263:1: note: in expansion of macro 'LIBM_DD'
+  263 | LIBM_DD(round)
+      | ^~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:268:1: note: in expansion of macro 'LIBM_DDD'
+  268 | LIBM_DDD(scalb)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[53].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:268:1: note: in expansion of macro 'LIBM_DDD'
+  268 | LIBM_DDD(scalb)
+      | ^~~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:273:1: note: in expansion of macro 'LIBM_DDD'
+  273 | LIBM_DDD(scalbln)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[54].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:273:1: note: in expansion of macro 'LIBM_DDD'
+  273 | LIBM_DDD(scalbln)
+      | ^~~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:278:1: note: in expansion of macro 'LIBM_DD'
+  278 | LIBM_DD(significand)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[55].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:278:1: note: in expansion of macro 'LIBM_DD'
+  278 | LIBM_DD(significand)
+      | ^~~~~~~
+src/builtin.c:1705:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:283:1: note: in expansion of macro 'LIBM_DD'
+  283 | LIBM_DD(trunc)
+      | ^~~~~~~
+src/builtin.c:1705:4: note: (near initialization for 'function_list[56].fptr')
+ 1705 |   {f_ ## name,  #name, 1},
+      |    ^~
+src/libm.h:283:1: note: in expansion of macro 'LIBM_DD'
+  283 | LIBM_DD(trunc)
+      | ^~~~~~~
+src/builtin.c:1709:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:288:1: note: in expansion of macro 'LIBM_DDD'
+  288 | LIBM_DDD(ldexp)
+      | ^~~~~~~~
+src/builtin.c:1709:4: note: (near initialization for 'function_list[57].fptr')
+ 1709 |   {f_ ## name, #name, 3},
+      |    ^~
+src/libm.h:288:1: note: in expansion of macro 'LIBM_DDD'
+  288 | LIBM_DDD(ldexp)
+      | ^~~~~~~~
+src/builtin.c:1719:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1719 |   {f_frexp,"frexp", 1},
+      |    ^~~~~~~
+src/builtin.c:1719:4: note: (near initialization for 'function_list[58].fptr')
+src/builtin.c:1722:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1722 |   {f_modf,"modf", 1},
+      |    ^~~~~~
+src/builtin.c:1722:4: note: (near initialization for 'function_list[59].fptr')
+src/builtin.c:1725:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1725 |   {f_lgamma_r,"lgamma_r", 1},
+      |    ^~~~~~~~~~
+src/builtin.c:1725:4: note: (near initialization for 'function_list[60].fptr')
+src/builtin.c:1727:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1727 |   {f_negate, "_negate", 1},
+      |    ^~~~~~~~
+src/builtin.c:1727:4: note: (near initialization for 'function_list[61].fptr')
+src/builtin.c:1728:22: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:11:3: note: in expansion of macro 'BINOP'
+   11 |   BINOP(plus) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: note: (near initialization for 'function_list[62].fptr')
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:11:3: note: in expansion of macro 'BINOP'
+   11 |   BINOP(plus) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:12:3: note: in expansion of macro 'BINOP'
+   12 |   BINOP(minus) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: note: (near initialization for 'function_list[63].fptr')
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:12:3: note: in expansion of macro 'BINOP'
+   12 |   BINOP(minus) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:13:3: note: in expansion of macro 'BINOP'
+   13 |   BINOP(multiply) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: note: (near initialization for 'function_list[64].fptr')
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:13:3: note: in expansion of macro 'BINOP'
+   13 |   BINOP(multiply) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:14:3: note: in expansion of macro 'BINOP'
+   14 |   BINOP(divide) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: note: (near initialization for 'function_list[65].fptr')
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:14:3: note: in expansion of macro 'BINOP'
+   14 |   BINOP(divide) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:15:3: note: in expansion of macro 'BINOP'
+   15 |   BINOP(mod) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: note: (near initialization for 'function_list[66].fptr')
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:15:3: note: in expansion of macro 'BINOP'
+   15 |   BINOP(mod) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:16:3: note: in expansion of macro 'BINOP'
+   16 |   BINOP(equal) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: note: (near initialization for 'function_list[67].fptr')
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:16:3: note: in expansion of macro 'BINOP'
+   16 |   BINOP(equal) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:17:3: note: in expansion of macro 'BINOP'
+   17 |   BINOP(notequal) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: note: (near initialization for 'function_list[68].fptr')
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:17:3: note: in expansion of macro 'BINOP'
+   17 |   BINOP(notequal) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:18:3: note: in expansion of macro 'BINOP'
+   18 |   BINOP(less) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: note: (near initialization for 'function_list[69].fptr')
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:18:3: note: in expansion of macro 'BINOP'
+   18 |   BINOP(less) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:19:3: note: in expansion of macro 'BINOP'
+   19 |   BINOP(lesseq) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: note: (near initialization for 'function_list[70].fptr')
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:19:3: note: in expansion of macro 'BINOP'
+   19 |   BINOP(lesseq) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:20:3: note: in expansion of macro 'BINOP'
+   20 |   BINOP(greater) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: note: (near initialization for 'function_list[71].fptr')
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:20:3: note: in expansion of macro 'BINOP'
+   20 |   BINOP(greater) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:21:3: note: in expansion of macro 'BINOP'
+   21 |   BINOP(greatereq) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1728:22: note: (near initialization for 'function_list[72].fptr')
+ 1728 | #define BINOP(name) {f_ ## name, "_" #name, 3},
+      |                      ^~
+src/builtin.h:21:3: note: in expansion of macro 'BINOP'
+   21 |   BINOP(greatereq) \
+      |   ^~~~~
+src/builtin.c:1729:1: note: in expansion of macro 'BINOPS'
+ 1729 | BINOPS
+      | ^~~~~~
+src/builtin.c:1731:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1731 |   {f_dump, "tojson", 1},
+      |    ^~~~~~
+src/builtin.c:1731:4: note: (near initialization for 'function_list[73].fptr')
+src/builtin.c:1732:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1732 |   {f_json_parse, "fromjson", 1},
+      |    ^~~~~~~~~~~~
+src/builtin.c:1732:4: note: (near initialization for 'function_list[74].fptr')
+src/builtin.c:1733:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1733 |   {f_tonumber, "tonumber", 1},
+      |    ^~~~~~~~~~
+src/builtin.c:1733:4: note: (near initialization for 'function_list[75].fptr')
+src/builtin.c:1734:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1734 |   {f_tostring, "tostring", 1},
+      |    ^~~~~~~~~~
+src/builtin.c:1734:4: note: (near initialization for 'function_list[76].fptr')
+src/builtin.c:1735:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1735 |   {f_keys, "keys", 1},
+      |    ^~~~~~
+src/builtin.c:1735:4: note: (near initialization for 'function_list[77].fptr')
+src/builtin.c:1736:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1736 |   {f_keys_unsorted, "keys_unsorted", 1},
+      |    ^~~~~~~~~~~~~~~
+src/builtin.c:1736:4: note: (near initialization for 'function_list[78].fptr')
+src/builtin.c:1737:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1737 |   {f_startswith, "startswith", 2},
+      |    ^~~~~~~~~~~~
+src/builtin.c:1737:4: note: (near initialization for 'function_list[79].fptr')
+src/builtin.c:1738:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1738 |   {f_endswith, "endswith", 2},
+      |    ^~~~~~~~~~
+src/builtin.c:1738:4: note: (near initialization for 'function_list[80].fptr')
+src/builtin.c:1739:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1739 |   {f_ltrimstr, "ltrimstr", 2},
+      |    ^~~~~~~~~~
+src/builtin.c:1739:4: note: (near initialization for 'function_list[81].fptr')
+src/builtin.c:1740:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1740 |   {f_rtrimstr, "rtrimstr", 2},
+      |    ^~~~~~~~~~
+src/builtin.c:1740:4: note: (near initialization for 'function_list[82].fptr')
+src/builtin.c:1741:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1741 |   {f_string_split, "split", 2},
+      |    ^~~~~~~~~~~~~~
+src/builtin.c:1741:4: note: (near initialization for 'function_list[83].fptr')
+src/builtin.c:1742:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1742 |   {f_string_explode, "explode", 1},
+      |    ^~~~~~~~~~~~~~~~
+src/builtin.c:1742:4: note: (near initialization for 'function_list[84].fptr')
+src/builtin.c:1743:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1743 |   {f_string_implode, "implode", 1},
+      |    ^~~~~~~~~~~~~~~~
+src/builtin.c:1743:4: note: (near initialization for 'function_list[85].fptr')
+src/builtin.c:1744:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1744 |   {f_string_indexes, "_strindices", 2},
+      |    ^~~~~~~~~~~~~~~~
+src/builtin.c:1744:4: note: (near initialization for 'function_list[86].fptr')
+src/builtin.c:1745:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1745 |   {f_setpath, "setpath", 3}, // FIXME typechecking
+      |    ^~~~~~~~~
+src/builtin.c:1745:4: note: (near initialization for 'function_list[87].fptr')
+src/builtin.c:1746:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1746 |   {f_getpath, "getpath", 2},
+      |    ^~~~~~~~~
+src/builtin.c:1746:4: note: (near initialization for 'function_list[88].fptr')
+src/builtin.c:1747:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1747 |   {f_delpaths, "delpaths", 2},
+      |    ^~~~~~~~~~
+src/builtin.c:1747:4: note: (near initialization for 'function_list[89].fptr')
+src/builtin.c:1748:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1748 |   {f_has, "has", 2},
+      |    ^~~~~
+src/builtin.c:1748:4: note: (near initialization for 'function_list[90].fptr')
+src/builtin.c:1749:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1749 |   {f_contains, "contains", 2},
+      |    ^~~~~~~~~~
+src/builtin.c:1749:4: note: (near initialization for 'function_list[91].fptr')
+src/builtin.c:1750:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1750 |   {f_length, "length", 1},
+      |    ^~~~~~~~
+src/builtin.c:1750:4: note: (near initialization for 'function_list[92].fptr')
+src/builtin.c:1751:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1751 |   {f_utf8bytelength, "utf8bytelength", 1},
+      |    ^~~~~~~~~~~~~~~~
+src/builtin.c:1751:4: note: (near initialization for 'function_list[93].fptr')
+src/builtin.c:1752:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1752 |   {f_type, "type", 1},
+      |    ^~~~~~
+src/builtin.c:1752:4: note: (near initialization for 'function_list[94].fptr')
+src/builtin.c:1753:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1753 |   {f_isinfinite, "isinfinite", 1},
+      |    ^~~~~~~~~~~~
+src/builtin.c:1753:4: note: (near initialization for 'function_list[95].fptr')
+src/builtin.c:1754:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1754 |   {f_isnan, "isnan", 1},
+      |    ^~~~~~~
+src/builtin.c:1754:4: note: (near initialization for 'function_list[96].fptr')
+src/builtin.c:1755:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1755 |   {f_isnormal, "isnormal", 1},
+      |    ^~~~~~~~~~
+src/builtin.c:1755:4: note: (near initialization for 'function_list[97].fptr')
+src/builtin.c:1756:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1756 |   {f_infinite, "infinite", 1},
+      |    ^~~~~~~~~~
+src/builtin.c:1756:4: note: (near initialization for 'function_list[98].fptr')
+src/builtin.c:1757:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1757 |   {f_nan, "nan", 1},
+      |    ^~~~~
+src/builtin.c:1757:4: note: (near initialization for 'function_list[99].fptr')
+src/builtin.c:1758:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1758 |   {f_sort, "sort", 1},
+      |    ^~~~~~
+src/builtin.c:1758:4: note: (near initialization for 'function_list[100].fptr')
+src/builtin.c:1759:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1759 |   {f_sort_by_impl, "_sort_by_impl", 2},
+      |    ^~~~~~~~~~~~~~
+src/builtin.c:1759:4: note: (near initialization for 'function_list[101].fptr')
+src/builtin.c:1760:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1760 |   {f_group_by_impl, "_group_by_impl", 2},
+      |    ^~~~~~~~~~~~~~~
+src/builtin.c:1760:4: note: (near initialization for 'function_list[102].fptr')
+src/builtin.c:1761:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1761 |   {f_min, "min", 1},
+      |    ^~~~~
+src/builtin.c:1761:4: note: (near initialization for 'function_list[103].fptr')
+src/builtin.c:1762:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1762 |   {f_max, "max", 1},
+      |    ^~~~~
+src/builtin.c:1762:4: note: (near initialization for 'function_list[104].fptr')
+src/builtin.c:1763:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1763 |   {f_min_by_impl, "_min_by_impl", 2},
+      |    ^~~~~~~~~~~~~
+src/builtin.c:1763:4: note: (near initialization for 'function_list[105].fptr')
+src/builtin.c:1764:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1764 |   {f_max_by_impl, "_max_by_impl", 2},
+      |    ^~~~~~~~~~~~~
+src/builtin.c:1764:4: note: (near initialization for 'function_list[106].fptr')
+src/builtin.c:1765:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1765 |   {f_error, "error", 1},
+      |    ^~~~~~~
+src/builtin.c:1765:4: note: (near initialization for 'function_list[107].fptr')
+src/builtin.c:1766:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1766 |   {f_format, "format", 2},
+      |    ^~~~~~~~
+src/builtin.c:1766:4: note: (near initialization for 'function_list[108].fptr')
+src/builtin.c:1767:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1767 |   {f_env, "env", 1},
+      |    ^~~~~
+src/builtin.c:1767:4: note: (near initialization for 'function_list[109].fptr')
+src/builtin.c:1768:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1768 |   {f_halt, "halt", 1},
+      |    ^~~~~~
+src/builtin.c:1768:4: note: (near initialization for 'function_list[110].fptr')
+src/builtin.c:1769:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1769 |   {f_halt_error, "halt_error", 2},
+      |    ^~~~~~~~~~~~
+src/builtin.c:1769:4: note: (near initialization for 'function_list[111].fptr')
+src/builtin.c:1770:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1770 |   {f_get_search_list, "get_search_list", 1},
+      |    ^~~~~~~~~~~~~~~~~
+src/builtin.c:1770:4: note: (near initialization for 'function_list[112].fptr')
+src/builtin.c:1771:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1771 |   {f_get_prog_origin, "get_prog_origin", 1},
+      |    ^~~~~~~~~~~~~~~~~
+src/builtin.c:1771:4: note: (near initialization for 'function_list[113].fptr')
+src/builtin.c:1772:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1772 |   {f_get_jq_origin, "get_jq_origin", 1},
+      |    ^~~~~~~~~~~~~~~
+src/builtin.c:1772:4: note: (near initialization for 'function_list[114].fptr')
+src/builtin.c:1773:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv,  jv,  jv)' [-Wincompatible-pointer-types]
+ 1773 |   {f_match, "_match_impl", 4},
+      |    ^~~~~~~
+src/builtin.c:1773:4: note: (near initialization for 'function_list[115].fptr')
+src/builtin.c:1774:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1774 |   {f_modulemeta, "modulemeta", 1},
+      |    ^~~~~~~~~~~~
+src/builtin.c:1774:4: note: (near initialization for 'function_list[116].fptr')
+src/builtin.c:1775:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1775 |   {f_input, "input", 1},
+      |    ^~~~~~~
+src/builtin.c:1775:4: note: (near initialization for 'function_list[117].fptr')
+src/builtin.c:1776:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1776 |   {f_debug, "debug", 1},
+      |    ^~~~~~~
+src/builtin.c:1776:4: note: (near initialization for 'function_list[118].fptr')
+src/builtin.c:1777:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1777 |   {f_stderr, "stderr", 1},
+      |    ^~~~~~~~
+src/builtin.c:1777:4: note: (near initialization for 'function_list[119].fptr')
+src/builtin.c:1778:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1778 |   {f_strptime, "strptime", 2},
+      |    ^~~~~~~~~~
+src/builtin.c:1778:4: note: (near initialization for 'function_list[120].fptr')
+src/builtin.c:1779:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1779 |   {f_strftime, "strftime", 2},
+      |    ^~~~~~~~~~
+src/builtin.c:1779:4: note: (near initialization for 'function_list[121].fptr')
+src/builtin.c:1780:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv,  jv)' [-Wincompatible-pointer-types]
+ 1780 |   {f_strflocaltime, "strflocaltime", 2},
+      |    ^~~~~~~~~~~~~~~
+src/builtin.c:1780:4: note: (near initialization for 'function_list[122].fptr')
+src/builtin.c:1781:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1781 |   {f_mktime, "mktime", 1},
+      |    ^~~~~~~~
+src/builtin.c:1781:4: note: (near initialization for 'function_list[123].fptr')
+src/builtin.c:1782:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1782 |   {f_gmtime, "gmtime", 1},
+      |    ^~~~~~~~
+src/builtin.c:1782:4: note: (near initialization for 'function_list[124].fptr')
+src/builtin.c:1783:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1783 |   {f_localtime, "localtime", 1},
+      |    ^~~~~~~~~~~
+src/builtin.c:1783:4: note: (near initialization for 'function_list[125].fptr')
+src/builtin.c:1784:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1784 |   {f_now, "now", 1},
+      |    ^~~~~
+src/builtin.c:1784:4: note: (near initialization for 'function_list[126].fptr')
+src/builtin.c:1785:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1785 |   {f_current_filename, "input_filename", 1},
+      |    ^~~~~~~~~~~~~~~~~~
+src/builtin.c:1785:4: note: (near initialization for 'function_list[127].fptr')
+src/builtin.c:1786:4: warning: initialization of 'void (*)(void)' from incompatible pointer type 'jv (*)(jq_state *, jv)' [-Wincompatible-pointer-types]
+ 1786 |   {f_current_line, "input_line_number", 1},
+      |    ^~~~~~~~~~~~~~
+src/builtin.c:1786:4: note: (near initialization for 'function_list[128].fptr')
+  CC       src/jv_dtoa.lo
+  CC       src/jv_file.lo
+  CC       src/jv_parse.lo
+  CC       src/jv_print.lo
+  CC       src/linker.lo
+src/linker.c: In function 'load_program':
+src/linker.c:444:10: warning: missing initializer for field 'ct' of 'struct lib_loading_state' [-Wmissing-field-initializers]
+  444 |   struct lib_loading_state lib_state = {0,0,0};
+      |          ^~~~~~~~~~~~~~~~~
+src/linker.c:28:12: note: 'ct' declared here
+   28 |   uint64_t ct;
+      |            ^~
+  CC       src/locfile.lo
+  CC       src/util.lo
+  CC       src/jv_dtoa_tsd.lo
+  CC       src/lexer.lo
+  CC       src/parser.lo
+  CC       src/main.o
+  CCLD     libjq.la
+  CCLD     jq
+make[2]: Leaving directory '/workspace/repo'
+make[1]: Leaving directory '/workspace/repo'

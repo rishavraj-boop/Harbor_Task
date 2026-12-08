@@ -1,0 +1,51 @@
+{
+ "returned_model_ids": [
+  "muse-wonder-1.0"
+ ],
+ "completed": false,
+ "terminal": null,
+ "final_response": "",
+ "usage": null,
+ "errors": [
+  {
+   "command_id": "ab5d09c9-09ae-4e81-a8d9-7b149db1936c",
+   "event": {
+    "kind": "failed",
+    "reason": "transport error [net-timeout]: timed out waiting for response data (meta stream, 153 KiB received, 625s)",
+    "task_id": "01a174dc-70fc-7372-98eb-f40d0ccaa87a"
+   },
+   "kind": "task_lifecycle",
+   "run_stream": {
+    "id": "ab5d09c9-09ae-4e81-a8d9-7b149db1936c",
+    "kind": "run"
+   },
+   "task_id": "01a174dc-70fc-7372-98eb-f40d0ccaa87a",
+   "task_stream": {
+    "id": "01a174dc-70fc-7372-98eb-f40d0ccaa87a",
+    "kind": "task"
+   }
+  },
+  {
+   "command_id": "ab5d09c9-09ae-4e81-a8d9-7b149db1936c",
+   "event": {
+    "kind": "failed",
+    "reason": "transport error [net-timeout]: timed out waiting for response data (meta stream, 165 KiB received, 273s)",
+    "task_id": "01a174e8-b1d6-72a2-bd1d-a0b38f192202"
+   },
+   "kind": "task_lifecycle",
+   "run_stream": {
+    "id": "ab5d09c9-09ae-4e81-a8d9-7b149db1936c",
+    "kind": "run"
+   },
+   "task_id": "01a174e8-b1d6-72a2-bd1d-a0b38f192202",
+   "task_stream": {
+    "id": "01a174e8-b1d6-72a2-bd1d-a0b38f192202",
+    "kind": "task"
+   }
+  }
+ ],
+ "exit_code": 137,
+ "timed_out": true,
+ "elapsed_seconds": 2403.251,
+ "requested_model_id": "muse-wonder-1.0"
+}

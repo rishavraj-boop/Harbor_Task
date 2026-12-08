@@ -1,0 +1,3 @@
+/usr/bin/ld: /tmp/fmt-a7aj5mf9/format-test.cc.o: in function `decltype (({parm#2}.out)()) fmt::v12::formatter<fmt::v12::group_digits_view<int>, char, void>::format<fmt::v12::context>(fmt::v12::group_digits_view<int>, fmt::v12::context&) const':
+format-test.cc:(.text._ZNK3fmt3v129formatterINS0_17group_digits_viewIiEEcvE6formatINS0_7contextEEEDTcldtfp0_3outEES3_RT_[_ZNK3fmt3v129formatterINS0_17group_digits_viewIiEEcvE6formatINS0_7contextEEEDTcldtfp0_3outEES3_RT_]+0xff): undefined reference to `fmt::v12::locale_ref::locale_ref<char [2]>(char const (&) [2])'
+collect2: error: ld returned 1 exit status

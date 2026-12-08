@@ -1,0 +1,18 @@
+{
+    "task": {
+        "path": "tasks/fmt-v1220-release"
+    },
+    "trial_name": "fmt-v1220-release__qGbgJuv",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/gpt61-fmt-v1220-release",
+    "agent": {
+        "name": "gpt_agent:Gpt61Agent",
+        "model_name": "gpt-6.1-sol",
+        "kwargs": {
+            "effort": "medium"
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "d92f063e-7d4d-441a-bd52-ad4a6f202df0"
+}

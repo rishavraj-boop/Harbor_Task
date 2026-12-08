@@ -1,0 +1,33 @@
+{
+ "model": "muse-spark-1.3",
+ "effort": "medium",
+ "cli_version": "Muse Code 1.4.7 (1.4.7-R6101.1)",
+ "completed": false,
+ "timed_out": true,
+ "wall_seconds": 2405.4,
+ "shell_calls": 188,
+ "usage": null,
+ "returned_model_ids": [
+  "muse-spark-1.3"
+ ],
+ "errors": [
+  {
+   "command_id": "a11ed53a-3de4-4938-9dd1-c562980ececc",
+   "event": {
+    "kind": "failed",
+    "reason": "No such file or directory (os error 2); requested absolute path \"/workspace/spec/RELEASE-NOTES.md\"; resolved candidate \"/workspace/spec/RELEASE-NOTES.md\"; Active Workspace Root \"/home/runner/work\". Relative paths resolve from the Active Workspace Root. Shell `cd`/`workdir` affects only that shell call and does not change this root. Absolute paths may be used only when the current filesystem policy allows them.",
+    "task_id": "01a1698e-32ff-7a13-ba79-593ebede98a1"
+   },
+   "kind": "task_lifecycle",
+   "run_stream": {
+    "id": "a11ed53a-3de4-4938-9dd1-c562980ececc",
+    "kind": "run"
+   },
+   "task_id": "01a1698e-32ff-7a13-ba79-593ebede98a1",
+   "task_stream": {
+    "id": "01a1698e-32ff-7a13-ba79-593ebede98a1",
+    "kind": "task"
+   }
+  }
+ ]
+}

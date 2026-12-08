@@ -1,0 +1,4 @@
+{
+ "reward": 0.4529,
+ "checks": {"source_tree": "pass"}, "features": {"numbers": 0.25, "core-language": 0.727, "paths-and-generators": 0.455, "strings": 0.45, "dates": 0.4, "manual-examples": 0.6, "uri-base64": 0.867, "regex-and-scripts": 0.0}, "regression": 0.9665
+}

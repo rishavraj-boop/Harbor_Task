@@ -1,0 +1,17 @@
+{
+    "task": {
+        "path": "tasks/ocamlformat-v029-release"
+    },
+    "trial_name": "ocamlformat-v029-release__hUrVBvs",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-opus-ocamlformat-v029-release",
+    "agent": {
+        "name": "claude_agent:ClaudeAgent",
+        "kwargs": {
+            "effort": "medium"
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "84bae806-5e81-4f74-936b-91e88548fff2"
+}

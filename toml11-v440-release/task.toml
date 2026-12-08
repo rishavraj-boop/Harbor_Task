@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = ["/workspace/repo"]
+
+[task]
+name = "originbench/toml11-v440-release"
+version = "0.1.0"
+description = "Release evolution: take toml11 from v3.8.1 to the v4.4.0 rewrite (toml11/ headers, basic_value with format info and comments, toml::parse, find/get, serializer) given the v4 documentation and README. Scored by the per-feature fraction of the v4.4.0 public-API fail-to-pass tests that pass, times the fraction of previously passing ones that still pass."
+authors = [{ name = "Rishav Raj" }]
+keywords = ["cpp", "toml", "parser", "release-evolution", "originbench"]
+
+[metadata]
+repo = "https://github.com/ToruNiina/toml11"
+license = "MIT"
+language = "cpp"
+style = "release-evolution"
+base_commit = "v3.8.1"
+target_commit = "v4.4.0"
+merged_at = "2023-12-01..2025-06-30"
+category = "software-engineering"
+difficulty = "hard"
+expert_time_estimate_min = 600.0
+
+[verifier]
+timeout_sec = 3000.0
+user = "root"
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 7200.0
+
+[environment]
+build_timeout_sec = 3000.0
+# No prebuilt image: Harbor builds environment/Dockerfile (network is needed at build time only).
+cpus = 2
+memory_mb = 8192
+storage_mb = 8192
+network_mode = "no-network"
+workdir = "/workspace/repo"

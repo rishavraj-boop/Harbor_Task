@@ -1,0 +1,33 @@
+{
+ "returned_model_ids": [
+  "muse-spark-1.3"
+ ],
+ "completed": true,
+ "terminal": "completed",
+ "final_response": "Implemented release 0.29.0 changes in `/workspace/repo`, verified by building and formatting probes.\n\nDone and verified (`dune build @install` passes; `source.ml` torture test formats without BUG):\n\n- New `letop-punning` option (`preserve`/`always`/`never`, default `preserve`) in [Conf_t.ml](/workspace/repo/lib/Conf_t.ml), [Conf.ml](/workspace/repo/lib/Conf.ml), applied to letop and `let%ext` in [Fmt_ast.ml](/workspace/repo/lib/Fmt_ast.ml). `let+ y = y` becomes `let+ y` with `always`, and `let+ y` expands with `never`.\n- Unnamed short functors preserved: `module M : S -> S -> S = N` and `module M : (_ : S) -> (_ : S) -> S = N` both keep arrows instead of collapsing to juxtaposed, in [Fmt_ast.ml](/workspace/repo/lib/Fmt_ast.ml). Complex/attributed args keep the old `(_ : \u2026)` form so `source.ml` still passes.\n- `ocaml-version` default `v4_04_0` to `v5_4` in [Conf.ml](/workspace/repo/lib/Conf.ml).\n- `cases-matching-exp-indent=compact` no longer shrinks `begin end` without a match inside, and `end` indent is at least 2, in [Params.ml](/workspace/repo/lib/Params.ml).\n- `(let open M in e)[@a]` becomes `let open[@a] M in e` (valid syntax; note\u2019s `let[@a] open` does not parse), and `(let module \u2026)` bodies indent 1 inside parens, in [Fmt_ast.ml](/workspace/repo/lib/Fmt_ast.ml).\n- Odoc code-block indent reduced by 2 (`offset:2` to `0`, `hvbox 2` to `0`) in [Fmt_odoc.ml](/workspace/repo/lib/Fmt_odoc.ml).\n- Docs: test-writing guide in [CONTRIBUTING.md](/workspace/repo/CONTRIBUTING.md) and 0.29.0 entry in [CHANGES.md](/workspace/repo/CHANGES.md).\n\nNot implemented: `begin end` shortcut in match/if branches, `disable` indent tweak, long `let open` margin fix, dropped-comment and `with module` line-break fixes (probes showed no break/drop), and `Ast_mapper` longident (current `map_lid` already visits all inner locs). `dune runtest test/passing` shows expected `.ref` diffs for the new behaviour plus pre-existing `.err` noise; `_build` was cleaned.",
+ "usage": null,
+ "errors": [
+  {
+   "command_id": "62ccf885-32ec-4469-bbb8-66e4a7ac78d5",
+   "event": {
+    "kind": "failed",
+    "reason": "No such file or directory (os error 2); requested absolute path \"/workspace/spec/RELEASE-NOTES.md\"; resolved candidate \"/workspace/spec/RELEASE-NOTES.md\"; Active Workspace Root \"/home/runner/work\". Relative paths resolve from the Active Workspace Root. Shell `cd`/`workdir` affects only that shell call and does not change this root. Absolute paths may be used only when the current filesystem policy allows them.",
+    "task_id": "01a17603-6b9d-74b2-9e67-01ce8d102a6a"
+   },
+   "kind": "task_lifecycle",
+   "run_stream": {
+    "id": "62ccf885-32ec-4469-bbb8-66e4a7ac78d5",
+    "kind": "run"
+   },
+   "task_id": "01a17603-6b9d-74b2-9e67-01ce8d102a6a",
+   "task_stream": {
+    "id": "01a17603-6b9d-74b2-9e67-01ce8d102a6a",
+    "kind": "task"
+   }
+  }
+ ],
+ "exit_code": 0,
+ "timed_out": false,
+ "elapsed_seconds": 1263.55,
+ "requested_model_id": "muse-spark-1.3"
+}

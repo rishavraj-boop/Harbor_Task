@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "tasks/jq-v182-release"
+    },
+    "trial_name": "jq-v182-release__zXiGzPx",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-spark-jq-v182-release",
+    "agent": {
+        "name": "muse_agent:MuseAgent",
+        "model_name": "muse-spark-1.3"
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "346938f6-f59d-42f3-8068-74294c6df074"
+}

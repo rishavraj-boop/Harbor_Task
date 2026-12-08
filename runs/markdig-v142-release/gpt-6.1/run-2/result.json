@@ -1,0 +1,121 @@
+{
+    "id": "d7dba8fb-a0e9-4819-b6c5-4cbdb72b85d4",
+    "task_name": "swe-evo-tb/markdig-v142-release",
+    "trial_name": "markdig-v142-release__4tvwezB",
+    "trial_uri": "file:///home/user/DataOrigin/swe-evo-tb/jobs/gpt61-markdig-v142-release/markdig-v142-release__4tvwezB",
+    "task_id": {
+        "path": "tasks/markdig-v142-release"
+    },
+    "source": null,
+    "task_checksum": "391601ca4e2f1fb7c091a9b78599003541593d8ee74bd22738f737473bc9690c",
+    "config": {
+        "task": {
+            "path": "tasks/markdig-v142-release",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "markdig-v142-release__4tvwezB",
+        "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/gpt61-markdig-v142-release",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "gpt_agent:Gpt61Agent",
+            "import_path": null,
+            "model_name": "gpt-6.1-sol",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "effort": "medium"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "harbor_env_unshared:DockerWithoutSharedFolders",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "60c9fda8-b48c-40f3-9673-96858d8b3da7",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "swe-evo-gpt61-codex",
+        "version": "1.0.0",
+        "model_info": {
+            "name": "gpt-6.1-sol",
+            "provider": null
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 7020376,
+        "n_cache_tokens": 6859008,
+        "n_output_tokens": 32767,
+        "cost_usd": 2.0222,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.6633
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-10-22T10:51:18.724735Z",
+    "finished_at": "2026-10-22T11:20:32.697219Z",
+    "environment_setup": {
+        "started_at": "2026-10-22T10:51:19.795412Z",
+        "finished_at": "2026-10-22T10:51:30.496563Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-10-22T10:51:30.496755Z",
+        "finished_at": "2026-10-22T10:51:30.496985Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-10-22T10:51:30.497164Z",
+        "finished_at": "2026-10-22T11:18:56.590129Z"
+    },
+    "verifier": {
+        "started_at": "2026-10-22T11:19:09.046568Z",
+        "finished_at": "2026-10-22T11:20:32.697186Z"
+    },
+    "step_results": null
+}

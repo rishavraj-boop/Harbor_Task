@@ -1,0 +1,17 @@
+{
+    "task": {
+        "path": "tasks/jq-v182-release"
+    },
+    "trial_name": "jq-v182-release__ZEhB8Mk",
+    "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-opus-jq-v182-release",
+    "agent": {
+        "name": "claude_agent:ClaudeAgent",
+        "kwargs": {
+            "effort": "medium"
+        }
+    },
+    "environment": {
+        "import_path": "harbor_env_unshared:DockerWithoutSharedFolders"
+    },
+    "job_id": "63235fc4-ad6a-4d81-8fa0-4e09498bf968"
+}

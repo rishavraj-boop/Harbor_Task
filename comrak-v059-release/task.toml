@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = ["/workspace/repo"]
+
+[task]
+name = "originbench/comrak-v059-release"
+version = "0.1.0"
+description = "Release evolution: take comrak (CommonMark/GFM parser and formatter) from 0.50.0 to 0.59.0 given the release notes, the API/option diff and the interface notes (attributes, callouts, block directives, wikilink options, cancellation, CJK-friendly emphasis, compact HTML, sourcepos chars, ...). Scored by the per-feature fraction of the release fail-to-pass tests that pass, times the fraction of previously passing ones that still pass."
+authors = [{ name = "Rishav Raj" }]
+keywords = ["rust", "markdown", "commonmark", "gfm", "release-evolution", "originbench"]
+
+[metadata]
+repo = "https://github.com/kivikakk/comrak"
+license = "BSD-2-Clause"
+language = "rust"
+style = "release-evolution"
+base_commit = "v0.50.0"
+target_commit = "v0.59.0"
+merged_at = "2026-01-22..2026-10-26"
+category = "software-engineering"
+difficulty = "hard"
+expert_time_estimate_min = 600.0
+
+[verifier]
+timeout_sec = 3000.0
+user = "root"
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 7200.0
+
+[environment]
+build_timeout_sec = 3000.0
+# No prebuilt image: Harbor builds environment/Dockerfile (network is needed at build time only).
+cpus = 2
+memory_mb = 8192
+storage_mb = 8192
+network_mode = "no-network"
+workdir = "/workspace/repo"

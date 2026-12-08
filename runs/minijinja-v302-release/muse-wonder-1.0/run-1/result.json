@@ -1,0 +1,119 @@
+{
+    "id": "5e3a9f90-1167-4333-92b0-22b17e19d58e",
+    "task_name": "swe-evo-tb/minijinja-v302-release",
+    "trial_name": "minijinja-v302-release__HXHbnWn",
+    "trial_uri": "file:///home/user/DataOrigin/swe-evo-tb/jobs/mx-wonder-minijinja-v302-release/minijinja-v302-release__HXHbnWn",
+    "task_id": {
+        "path": "tasks/minijinja-v302-release"
+    },
+    "source": null,
+    "task_checksum": "db5fff46f36db216f5c3c23f3404b83b132e35d5d3560bf38b4e4007afb9c9a6",
+    "config": {
+        "task": {
+            "path": "tasks/minijinja-v302-release",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "minijinja-v302-release__HXHbnWn",
+        "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-wonder-minijinja-v302-release",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "muse_agent:MuseAgent",
+            "import_path": null,
+            "model_name": "muse-wonder-1.0",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "harbor_env_unshared:DockerWithoutSharedFolders",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "b59b41df-ca11-4c02-92f1-e93b3ece21fd",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "swe-evo-muse-wonder",
+        "version": "1.1.0",
+        "model_info": {
+            "name": "muse-wonder-1.0",
+            "provider": null
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.6546
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-10-26T12:05:25.353144Z",
+    "finished_at": "2026-10-26T12:48:21.137962Z",
+    "environment_setup": {
+        "started_at": "2026-10-26T12:05:25.424765Z",
+        "finished_at": "2026-10-26T12:05:35.194539Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-10-26T12:05:35.194594Z",
+        "finished_at": "2026-10-26T12:05:35.194681Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-10-26T12:05:35.194779Z",
+        "finished_at": "2026-10-26T12:45:14.840511Z"
+    },
+    "verifier": {
+        "started_at": "2026-10-26T12:45:30.764721Z",
+        "finished_at": "2026-10-26T12:48:21.086860Z"
+    },
+    "step_results": null
+}

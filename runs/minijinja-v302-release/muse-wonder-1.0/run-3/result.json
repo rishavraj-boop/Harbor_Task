@@ -1,0 +1,119 @@
+{
+    "id": "17aba7f9-9ec1-4fff-b14b-d15b87a346e2",
+    "task_name": "swe-evo-tb/minijinja-v302-release",
+    "trial_name": "minijinja-v302-release__whch6Uu",
+    "trial_uri": "file:///home/user/DataOrigin/swe-evo-tb/jobs/mx-wonder-minijinja-v302-release-r2/minijinja-v302-release__whch6Uu",
+    "task_id": {
+        "path": "tasks/minijinja-v302-release"
+    },
+    "source": null,
+    "task_checksum": "db5fff46f36db216f5c3c23f3404b83b132e35d5d3560bf38b4e4007afb9c9a6",
+    "config": {
+        "task": {
+            "path": "tasks/minijinja-v302-release",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "minijinja-v302-release__whch6Uu",
+        "trials_dir": "/home/user/DataOrigin/swe-evo-tb/jobs/mx-wonder-minijinja-v302-release-r2",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "muse_agent:MuseAgent",
+            "import_path": null,
+            "model_name": "muse-wonder-1.0",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "harbor_env_unshared:DockerWithoutSharedFolders",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "880dae04-3b3c-4870-ae5a-6412b83a8864",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "swe-evo-muse-wonder",
+        "version": "1.1.0",
+        "model_info": {
+            "name": "muse-wonder-1.0",
+            "provider": null
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.6823
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-10-26T21:38:35.429631Z",
+    "finished_at": "2026-10-26T22:35:02.502592Z",
+    "environment_setup": {
+        "started_at": "2026-10-26T21:38:35.558130Z",
+        "finished_at": "2026-10-26T21:38:45.352229Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-10-26T21:38:45.352371Z",
+        "finished_at": "2026-10-26T21:38:45.352543Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-10-26T21:38:45.352700Z",
+        "finished_at": "2026-10-26T22:18:59.859870Z"
+    },
+    "verifier": {
+        "started_at": "2026-10-26T22:27:07.059365Z",
+        "finished_at": "2026-10-26T22:35:02.500726Z"
+    },
+    "step_results": null
+}
