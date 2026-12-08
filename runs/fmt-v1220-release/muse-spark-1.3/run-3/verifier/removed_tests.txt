@@ -1,4 +1,0 @@
-compile-test.cc round 0
-format-test.cc round 0
-format-test.cc (could not cut)
-std-test.cc round 0

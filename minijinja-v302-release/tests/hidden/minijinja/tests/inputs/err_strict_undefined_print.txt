@@ -1,3 +1,0 @@
-{"$settings": {"undefined": "strict"}}
----
-{{ undefined_value }}

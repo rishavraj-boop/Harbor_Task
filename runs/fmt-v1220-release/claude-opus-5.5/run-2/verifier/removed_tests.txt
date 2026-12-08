@@ -1,1 +1,0 @@
-format-test.cc round 0

@@ -1,4 +1,0 @@
-{
- "reward": 0.375,
- "checks": {"source_tree": "pass"}, "features": {"ahrefs-profile": 0.375, "default-profile": 0.292, "janestreet-profile": 0.5, "ocamlformat-profile": 0.333}, "regression": 1.0
-}

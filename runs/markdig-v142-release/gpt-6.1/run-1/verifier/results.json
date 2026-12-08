@@ -1,4 +1,0 @@
-{
- "reward": 0.6752,
- "checks": {"source_tree": "pass"}, "features": {"parser-fixes": 0.595, "links-and-html": 0.837, "emphasis-and-emoji": 0.387, "definition-lists": 1.0, "normalize-and-roundtrip": 0.439, "gfm-strict-tables": 0.822}, "regression": 0.9932
-}

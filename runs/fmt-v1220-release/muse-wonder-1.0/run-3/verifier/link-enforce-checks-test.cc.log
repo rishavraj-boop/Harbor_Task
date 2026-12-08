@@ -1,3 +1,0 @@
-/usr/bin/ld: /tmp/fmt-tsk4g6pa/test-main.cc.o: in function `main':
-test-main.cc:(.text+0x0): multiple definition of `main'; /tmp/fmt-tsk4g6pa/enforce-checks-test.cc.o:enforce-checks-test.cc:(.text+0x55b): first defined here
-collect2: error: ld returned 1 exit status

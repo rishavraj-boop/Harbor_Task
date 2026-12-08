@@ -1,3 +1,0 @@
-compile-test.cc round 0
-format-test.cc round 0
-xchar-test.cc round 0

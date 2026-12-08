@@ -1,4 +1,0 @@
-{
- "reward": 0.7241,
- "checks": {"source_tree": "pass"}, "features": {"attributes-and-directives": 0.636, "math-and-autolink": 0.543, "commonmark-html-and-output": 0.763, "obsidian-callouts-comments-wikilinks": 0.514, "plugins-cancel-heex": 0.889, "sourcepos": 1.0}, "regression": 1.0
-}

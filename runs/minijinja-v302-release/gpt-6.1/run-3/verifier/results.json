@@ -1,4 +1,0 @@
-{
- "reward": 0.6812,
- "checks": {"source_tree": "pass"}, "features": {"templates-and-snapshots": 0.92, "value-model": 0.774, "state-and-callbacks": 0.633, "filters-and-formatting": 0.853, "syntax-and-engine": 0.37}, "regression": 0.9592
-}

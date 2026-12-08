@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuites>
-  <testsuite name="/workspace/repo/build/test_user_defined_conversion" errors="0" failures="0" tests="8" time="0.00014" timestamp="2026-11-13T20:43:32Z" doctest_version="2.4.11">
-    <testcase classname="/workspace/repo/tests/test_user_defined_conversion.cpp" name="test_conversion_one_way" time="0.00014" status="run"/>
-  </testsuite>
-</testsuites>

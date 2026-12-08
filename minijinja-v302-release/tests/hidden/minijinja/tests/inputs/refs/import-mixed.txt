@@ -1,2 +1,0 @@
-This is the body {{ x }}
-{%- set output = 42 %}

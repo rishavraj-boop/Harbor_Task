@@ -1,7 +1,0 @@
-color-test.cc round 0
-compile-test.cc round 0
-format-test.cc round 0
-ranges-test.cc round 0
-ranges-test.cc round 1
-std-test.cc round 0
-xchar-test.cc round 0

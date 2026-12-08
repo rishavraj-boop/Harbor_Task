@@ -1,2 +1,0 @@
-compile-test.cc (error in include/fmt/std.h)
-format-test.cc round 0

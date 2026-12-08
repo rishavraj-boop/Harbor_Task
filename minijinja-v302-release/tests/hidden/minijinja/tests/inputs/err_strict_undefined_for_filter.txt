@@ -1,5 +1,0 @@
-{"$settings": {"undefined": "strict"}}
----
-{% for item in [undefined_value] if item %}
-    ...
-{% endfor %}

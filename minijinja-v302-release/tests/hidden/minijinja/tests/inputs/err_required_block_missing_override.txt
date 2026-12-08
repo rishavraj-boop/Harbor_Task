@@ -1,3 +1,0 @@
-{}
----
-{% extends "required_layout.txt" %}

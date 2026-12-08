@@ -1,4 +1,0 @@
-{
- "reward": 0.9277,
- "checks": {"source_tree": "pass"}, "features": {"codec-decode-and-exact": 0.935, "combinators": 1.0, "bimap": 1.0, "parser": 0.8, "toml-type-printer-and-keys": 0.903}, "regression": 1.0
-}

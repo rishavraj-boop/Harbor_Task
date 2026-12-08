@@ -1,4 +1,0 @@
-{
- "reward": 0.8217,
- "checks": {"source_tree": "pass"}, "features": {"validate": 0.833, "json-schema-folding": 0.438, "string-patterns": 0.8, "metadata-getters": 1.0, "size-bounds": 0.75, "lazy-error": 0.667, "recursive-and-defaults": 0.647, "enum-options": 1.0, "from-json-schema": 1.0, "iban": 0.929, "properties": 1.0}, "regression": 0.9973
-}

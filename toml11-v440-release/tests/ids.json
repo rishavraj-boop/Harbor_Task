@@ -116,5 +116,39 @@
    "test_spec::testing the ordering of semantic_version"
   ]
  },
- "p2p": []
+ "p2p": [
+  "test_value::testing default constructor (empty)",
+  "test_value::testing constructor (boolean)",
+  "test_value::testing constructor (integer)",
+  "test_value::testing constructor (floating)",
+  "test_value::testing constructor (string)",
+  "test_value::testing constructor (array)",
+  "test_value::testing constructor (table)",
+  "test_value::testing constructor (u8string)",
+  "test_value::testing array-accessors",
+  "test_value::testing table-accessors",
+  "test_datetime::testing local date",
+  "test_datetime::testing local time",
+  "test_datetime::testing offset datetime",
+  "test_parse::testing toml::parse(file)",
+  "test_result::testing constructor",
+  "test_result::testing assignment op",
+  "test_literal::testing toml value literal",
+  "test_find::testing toml::find with toml type",
+  "test_find::testing toml::find integer conversion",
+  "test_find::testing toml::find string conversion",
+  "test_find::testing toml::find<string-like>",
+  "test_get::testing toml::get with toml types",
+  "test_get::testing toml::get<integer-like>",
+  "test_get::testing toml::get<string-like>",
+  "test_get::testing toml::get<table-like>",
+  "test_get_or::testing get_or with exact types",
+  "test_find_or::testing toml::find_or with toml types",
+  "test_format_integer::testing decimal",
+  "test_format_floating::testing fractional float",
+  "test_serialize::testing serialization",
+  "test_serialize::testing serialization with array of tables",
+  "test_spec::testing constructor of semantic_version",
+  "test_accessed::testing toml::parse(file)"
+ ]
 }

@@ -1,3 +1,0 @@
-{}
----
-before[{% block body required %}{% endblock %}]after

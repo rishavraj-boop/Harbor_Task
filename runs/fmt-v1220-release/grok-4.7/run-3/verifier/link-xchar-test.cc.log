@@ -1,4 +1,0 @@
-/usr/bin/ld: /tmp/fmt-a7aj5mf9/xchar-test.cc.o: in function `xchar_test_format_Test::TestBody()':
-xchar-test.cc:(.text+0x362): undefined reference to `fmt::v12::locale_ref::locale_ref<wchar_t [3]>(wchar_t const (&) [3])'
-/usr/bin/ld: xchar-test.cc:(.text+0xc08): undefined reference to `fmt::v12::locale_ref::locale_ref<wchar_t [6]>(wchar_t const (&) [6])'
-collect2: error: ld returned 1 exit status

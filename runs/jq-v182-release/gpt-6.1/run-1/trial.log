@@ -1,7 +1,0 @@
-no-network: disconnected 2 container(s) from all networks
-Collecting main service artifacts
-no-network: disconnected 2 container(s) from all networks
-compose cp failed; retrying download with engine cp: Docker compose command failed for environment jq-v182-release. Command: docker compose --project-name jq-v182-release__jtktkjh__verifier__trial --project-directory /home/user/DataOrigin/swe-evo-tb/tasks/jq-v182-release/environment -f /tmp/tmpljbkcl8v/jq-v182-release__jtKTkJH__verifier__trial-docker-compose-resources.json -f /home/user/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-prebuilt.yaml -f /tmp/tmpxrqwv4l5/docker-compose-environment.json -f /tmp/tmp2s5ojm9l/docker-compose-mounts.json -f /home/user/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmp9dolas05/docker-compose-egress-control-services.json cp main:/logs/verifier/. /home/user/DataOrigin/swe-evo-tb/jobs/gpt61-jq-v182-release/jq-v182-release__jtKTkJH/verifier. Return code: 1. Stdout:  jq-v182-release__jtktkjh__verifier__trial-main-1 Copying jq-v182-release__jtktkjh__verifier__trial-main-1:/logs/verifier/. to /home/user/DataOrigin/swe-evo-tb/jobs/gpt61-jq-v182-release/jq-v182-release__jtKTkJH/verifier
-fchmodat2 chunks: operation not permitted
-. Stderr: None. 
-Trial jq-v182-release__jtKTkJH failed: Failed to download verifier directory from environment

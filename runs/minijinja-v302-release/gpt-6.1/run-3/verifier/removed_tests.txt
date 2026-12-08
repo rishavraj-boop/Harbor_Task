@@ -1,4 +1,0 @@
-minijinja/tests/test_compiler.rs (2 fns)
-minijinja/tests/test_vm.rs
-minijinja/tests/test_value.rs (4 fns)
-minijinja/tests/test_tuples.rs (5 fns)

@@ -1,4 +1,0 @@
-{
- "reward": 0.7134,
- "checks": {"source_tree": "pass"}, "features": {"value-visit-conversion": 0.241, "datetime-parse-result-errors": 0.923, "find-and-get": 0.745, "format-and-serialize": 0.944}, "regression": 1.0
-}
