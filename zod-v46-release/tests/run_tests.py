@@ -62,7 +62,7 @@ if not os.path.exists(ids_path):
     sys.exit(0)
 ids = json.load(open(ids_path))
 def frac(keys):
-    return sum(status.get(k) == "passed" for k in keys) / len(keys) if keys else 1.0
+    return sum(status.get(k) == "passed" for k in keys) / len(keys) if keys else 0.0
 feature_scores = {k: frac(v) for k, v in ids["features"].items()}
 reg = frac(ids["p2p"])
 reward = sum(feature_scores.values()) / len(feature_scores) * reg

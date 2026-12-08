@@ -238,7 +238,7 @@ ids = json.load(open(ids_path, encoding="utf-8"))
 
 
 def frac(keys):
-    return sum(status.get(k) == "passed" for k in keys) / len(keys) if keys else 1.0
+    return sum(status.get(k) == "passed" for k in keys) / len(keys) if keys else 0.0
 
 
 feature_scores = {k: frac(v) for k, v in ids["features"].items()}
