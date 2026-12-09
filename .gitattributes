@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Patches and diffs must stay byte-exact so `git apply` works
+*.patch -text
+*.diff -text
